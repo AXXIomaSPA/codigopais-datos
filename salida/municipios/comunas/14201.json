@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 8198931195,
-   "monto_real": 11184708639,
+   "monto_real": 11257132531,
    "facturas": 13735,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 8287961337,
+   "monto": 9223413200,
    "monto_real": null,
-   "facturas": 11202,
+   "facturas": 12629,
    "parcial": true,
    "incompleto": false
   }
@@ -226,98 +226,98 @@
  "rubros_2026": [
   {
    "rubro": "Sin rubro informado",
-   "monto": 1506475821,
-   "facturas": 2075
+   "monto": 1757272961,
+   "facturas": 2422
   },
   {
    "rubro": "Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion",
-   "monto": 1472467122,
-   "facturas": 852
+   "monto": 1579000190,
+   "facturas": 972
   },
   {
    "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 1088015820,
-   "facturas": 2738
+   "monto": 1245866280,
+   "facturas": 3054
   },
   {
    "rubro": "Suministro de electricidad; gas; vapor y aire acondicionado",
-   "monto": 918977564,
-   "facturas": 3472
+   "monto": 1027899661,
+   "facturas": 3866
   },
   {
    "rubro": "Otras actividades de servicios",
-   "monto": 827810492,
-   "facturas": 147
+   "monto": 832748996,
+   "facturas": 157
   },
   {
    "rubro": "Industria manufacturera",
-   "monto": 622337649,
-   "facturas": 867
+   "monto": 697269127,
+   "facturas": 954
   },
   {
    "rubro": "Administracion publica y defensa; planes de seguridad social de afiliacion obligatoria",
-   "monto": 419506477,
-   "facturas": 17
+   "monto": 465369771,
+   "facturas": 18
   },
   {
    "rubro": "Informacion y comunicaciones",
-   "monto": 348939232,
-   "facturas": 266
+   "monto": 407078136,
+   "facturas": 299
   },
   {
    "rubro": "Construccion",
-   "monto": 249372573,
-   "facturas": 104
+   "monto": 287301923,
+   "facturas": 121
   },
   {
    "rubro": "Actividades financieras y de seguros",
-   "monto": 187104410,
-   "facturas": 69
+   "monto": 222856290,
+   "facturas": 83
   },
   {
    "rubro": "Actividades de atencion de la salud humana y de asistencia social",
-   "monto": 112538601,
-   "facturas": 53
+   "monto": 126510741,
+   "facturas": 56
   },
   {
    "rubro": "Actividades de servicios administrativos y de apoyo",
-   "monto": 105159663,
-   "facturas": 186
+   "monto": 113209249,
+   "facturas": 202
   },
   {
    "rubro": "Actividades de alojamiento y de servicio de comidas",
-   "monto": 98228707,
-   "facturas": 52
+   "monto": 104038648,
+   "facturas": 59
   },
   {
    "rubro": "Transporte y almacenamiento",
-   "monto": 85024646,
-   "facturas": 112
+   "monto": 94029694,
+   "facturas": 144
   },
   {
    "rubro": "Actividades profesionales; cientificas y tecnicas",
-   "monto": 81819949,
-   "facturas": 106
+   "monto": 90233609,
+   "facturas": 125
   },
   {
    "rubro": "Actividades artisticas; de entretenimiento y recreativas",
-   "monto": 75650814,
-   "facturas": 27
+   "monto": 80224917,
+   "facturas": 30
   },
   {
    "rubro": "Enseñanza",
-   "monto": 51635011,
-   "facturas": 32
+   "monto": 53408736,
+   "facturas": 36
   },
   {
    "rubro": "Agricultura; ganaderia; silvicultura y pesca",
-   "monto": 25308566,
-   "facturas": 20
+   "monto": 27106051,
+   "facturas": 23
   },
   {
    "rubro": "Actividades inmobiliarias",
-   "monto": 11588220,
-   "facturas": 7
+   "monto": 11988220,
+   "facturas": 8
   }
  ],
  "mediana_tramo": 221878,

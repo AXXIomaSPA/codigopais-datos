@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 747078673,
-   "monto_real": 1019139823,
+   "monto_real": 1025739018,
    "facturas": 719,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 974470513,
+   "monto": 993531494,
    "monto_real": null,
-   "facturas": 700,
+   "facturas": 725,
    "parcial": true,
    "incompleto": false
   }
@@ -221,13 +221,13 @@
  "rubros_2026": [
   {
    "rubro": "Sin rubro informado",
-   "monto": 313250346,
-   "facturas": 137
+   "monto": 321742585,
+   "facturas": 142
   },
   {
    "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 190235834,
-   "facturas": 157
+   "monto": 196180453,
+   "facturas": 163
   },
   {
    "rubro": "Actividades artisticas; de entretenimiento y recreativas",
@@ -241,8 +241,8 @@
   },
   {
    "rubro": "Suministro de electricidad; gas; vapor y aire acondicionado",
-   "monto": 66561855,
-   "facturas": 126
+   "monto": 66853247,
+   "facturas": 130
   },
   {
    "rubro": "Actividades profesionales; cientificas y tecnicas",
@@ -251,8 +251,8 @@
   },
   {
    "rubro": "Actividades de servicios administrativos y de apoyo",
-   "monto": 45417357,
-   "facturas": 17
+   "monto": 49371418,
+   "facturas": 18
   },
   {
    "rubro": "Informacion y comunicaciones",
@@ -271,8 +271,8 @@
   },
   {
    "rubro": "Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion",
-   "monto": 10150937,
-   "facturas": 159
+   "monto": 10529607,
+   "facturas": 168
   },
   {
    "rubro": "Transporte y almacenamiento",

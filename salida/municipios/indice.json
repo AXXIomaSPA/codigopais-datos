@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -46,7 +46,7 @@
    "variacion_real": 7.000176354124932,
    "mediana_tramo": 155203,
    "vs_mediana": 1.0464230717189744,
-   "monto_actual": 25545358691
+   "monto_actual": 28039325963
   },
   {
    "codigo": "01107",
@@ -60,7 +60,7 @@
    "variacion_real": -10.910495487297723,
    "mediana_tramo": 155203,
    "vs_mediana": 0.6165344742047512,
-   "monto_actual": 8871498137
+   "monto_actual": 9351835592
   },
   {
    "codigo": "01401",
@@ -74,7 +74,7 @@
    "variacion_real": -15.224757850942272,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1760541995910738,
-   "monto_actual": 4417448605
+   "monto_actual": 4917427001
   },
   {
    "codigo": "01402",
@@ -88,7 +88,7 @@
    "variacion_real": -29.554221323345843,
    "mediana_tramo": 558098,
    "vs_mediana": 3.0173876272625955,
-   "monto_actual": 1460528645
+   "monto_actual": 1657193338
   },
   {
    "codigo": "01403",
@@ -102,7 +102,7 @@
    "variacion_real": -51.33153969317183,
    "mediana_tramo": 558098,
    "vs_mediana": 3.3669373479209743,
-   "monto_actual": 1394578969
+   "monto_actual": 1612318392
   },
   {
    "codigo": "01404",
@@ -116,7 +116,7 @@
    "variacion_real": 26.93150867722749,
    "mediana_tramo": 558098,
    "vs_mediana": 3.1003515511612654,
-   "monto_actual": 2253997093
+   "monto_actual": 2550297897
   },
   {
    "codigo": "01405",
@@ -130,7 +130,7 @@
    "variacion_real": -30.76734129429863,
    "mediana_tramo": 558098,
    "vs_mediana": 0.840631932026275,
-   "monto_actual": 3475031641
+   "monto_actual": 3775217423
   },
   {
    "codigo": "02101",
@@ -144,7 +144,7 @@
    "variacion_real": 25.113109696375922,
    "mediana_tramo": 152218,
    "vs_mediana": 0.9164619164619164,
-   "monto_actual": 39446650400
+   "monto_actual": 43473166372
   },
   {
    "codigo": "02102",
@@ -158,7 +158,7 @@
    "variacion_real": 27.210012049260747,
    "mediana_tramo": 296386,
    "vs_mediana": 2.1264364713582964,
-   "monto_actual": 6105836152
+   "monto_actual": 6787598179
   },
   {
    "codigo": "02103",
@@ -172,7 +172,7 @@
    "variacion_real": -12.012726656269034,
    "mediana_tramo": 558098,
    "vs_mediana": 5.059878372615562,
-   "monto_actual": 2472493491
+   "monto_actual": 2820323055
   },
   {
    "codigo": "02104",
@@ -186,7 +186,7 @@
    "variacion_real": -9.549739295743787,
    "mediana_tramo": 296386,
    "vs_mediana": 1.3409978878894415,
-   "monto_actual": 2928676261
+   "monto_actual": 3173157597
   },
   {
    "codigo": "02201",
@@ -200,7 +200,7 @@
    "variacion_real": 24.52541829862216,
    "mediana_tramo": 155203,
    "vs_mediana": 1.0,
-   "monto_actual": 23648232551
+   "monto_actual": 25861771350
   },
   {
    "codigo": "02202",
@@ -214,7 +214,7 @@
    "variacion_real": 81.96434868347362,
    "mediana_tramo": 558098,
    "vs_mediana": 19.908768710871566,
-   "monto_actual": 1477256783
+   "monto_actual": 1667375439
   },
   {
    "codigo": "02203",
@@ -228,7 +228,7 @@
    "variacion_real": -35.48283494507002,
    "mediana_tramo": 558098,
    "vs_mediana": 1.4549613150378606,
-   "monto_actual": 7720570773
+   "monto_actual": 8446129892
   },
   {
    "codigo": "02301",
@@ -242,7 +242,7 @@
    "variacion_real": -22.411045925573347,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8273501447436789,
-   "monto_actual": 5265440636
+   "monto_actual": 6153376882
   },
   {
    "codigo": "02302",
@@ -256,7 +256,7 @@
    "variacion_real": -67.77190028295072,
    "mediana_tramo": 558098,
    "vs_mediana": 0.37312801694326087,
-   "monto_actual": 2360931022
+   "monto_actual": 2425294342
   },
   {
    "codigo": "03101",
@@ -270,7 +270,7 @@
    "variacion_real": 36.133807957942764,
    "mediana_tramo": 155203,
    "vs_mediana": 1.5406209931509056,
-   "monto_actual": 29863385485
+   "monto_actual": 32608346117
   },
   {
    "codigo": "03102",
@@ -284,7 +284,7 @@
    "variacion_real": 5.241728122793643,
    "mediana_tramo": 296386,
    "vs_mediana": 1.271139662467188,
-   "monto_actual": 4686601990
+   "monto_actual": 5025237311
   },
   {
    "codigo": "03103",
@@ -298,7 +298,7 @@
    "variacion_real": -7.773985862761956,
    "mediana_tramo": 296386,
    "vs_mediana": 1.2162990154730655,
-   "monto_actual": 3448792900
+   "monto_actual": 3843050658
   },
   {
    "codigo": "03201",
@@ -312,7 +312,7 @@
    "variacion_real": 1.2910106786690134,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9747187788896912,
-   "monto_actual": 2415370451
+   "monto_actual": 2803600284
   },
   {
    "codigo": "03202",
@@ -326,7 +326,7 @@
    "variacion_real": 19.465951778005653,
    "mediana_tramo": 296386,
    "vs_mediana": 1.2854689492756068,
-   "monto_actual": 2876830347
+   "monto_actual": 3203579162
   },
   {
    "codigo": "03301",
@@ -340,7 +340,7 @@
    "variacion_real": 29.920546201072938,
    "mediana_tramo": 221878,
    "vs_mediana": 0.809471871929619,
-   "monto_actual": 7360927154
+   "monto_actual": 8298437815
   },
   {
    "codigo": "03302",
@@ -354,7 +354,7 @@
    "variacion_real": 30.167469683793115,
    "mediana_tramo": 558098,
    "vs_mediana": 1.0981834731534605,
-   "monto_actual": 1885781411
+   "monto_actual": 2202551890
   },
   {
    "codigo": "03303",
@@ -368,7 +368,7 @@
    "variacion_real": 18.982108253209894,
    "mediana_tramo": 558098,
    "vs_mediana": 0.9873928951546144,
-   "monto_actual": 2735302788
+   "monto_actual": 2987627775
   },
   {
    "codigo": "03304",
@@ -382,7 +382,7 @@
    "variacion_real": 23.30288860252456,
    "mediana_tramo": 558098,
    "vs_mediana": 1.012608896645392,
-   "monto_actual": 4255989143
+   "monto_actual": 4698048966
   },
   {
    "codigo": "04101",
@@ -396,7 +396,7 @@
    "variacion_real": 44.27308385970128,
    "mediana_tramo": 152218,
    "vs_mediana": 0.7252164658581771,
-   "monto_actual": 21197962521
+   "monto_actual": 23770372514
   },
   {
    "codigo": "04102",
@@ -410,7 +410,7 @@
    "variacion_real": 28.65144716751633,
    "mediana_tramo": 152218,
    "vs_mediana": 1.2540238342377379,
-   "monto_actual": 32562214622
+   "monto_actual": 36213171645
   },
   {
    "codigo": "04103",
@@ -424,7 +424,7 @@
    "variacion_real": 22.24646857064465,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8586910312902769,
-   "monto_actual": 3370527665
+   "monto_actual": 3700000893
   },
   {
    "codigo": "04104",
@@ -438,7 +438,7 @@
    "variacion_real": 30.757404500105135,
    "mediana_tramo": 558098,
    "vs_mediana": 1.558457475210447,
-   "monto_actual": 2201466210
+   "monto_actual": 2334337696
   },
   {
    "codigo": "04105",
@@ -452,7 +452,7 @@
    "variacion_real": -27.1893591097052,
    "mediana_tramo": 558098,
    "vs_mediana": 1.2088414579518292,
-   "monto_actual": 1114619874
+   "monto_actual": 1256988609
   },
   {
    "codigo": "04106",
@@ -466,7 +466,7 @@
    "variacion_real": -8.72813024923862,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9733928053281868,
-   "monto_actual": 5627702802
+   "monto_actual": 6584563584
   },
   {
    "codigo": "04201",
@@ -480,7 +480,7 @@
    "variacion_real": 12.559075858049006,
    "mediana_tramo": 221878,
    "vs_mediana": 1.29899314037444,
-   "monto_actual": 5490717877
+   "monto_actual": 6145931692
   },
   {
    "codigo": "04202",
@@ -494,7 +494,7 @@
    "variacion_real": -0.3153268647833385,
    "mediana_tramo": 558098,
    "vs_mediana": 0.811396923121029,
-   "monto_actual": 3959431455
+   "monto_actual": 4393090945
   },
   {
    "codigo": "04203",
@@ -508,7 +508,7 @@
    "variacion_real": 41.67118901945261,
    "mediana_tramo": 296386,
    "vs_mediana": 1.9977866700856315,
-   "monto_actual": 10290522647
+   "monto_actual": 11395204859
   },
   {
    "codigo": "04204",
@@ -522,7 +522,7 @@
    "variacion_real": -11.426604825222576,
    "mediana_tramo": 296386,
    "vs_mediana": 0.5772168725918229,
-   "monto_actual": 3774619721
+   "monto_actual": 4277087818
   },
   {
    "codigo": "04301",
@@ -536,7 +536,7 @@
    "variacion_real": 15.022028005101662,
    "mediana_tramo": 155203,
    "vs_mediana": 1.982081531929151,
-   "monto_actual": 21201168847
+   "monto_actual": 23515609230
   },
   {
    "codigo": "04302",
@@ -550,7 +550,7 @@
    "variacion_real": -13.791732976844562,
    "mediana_tramo": 296386,
    "vs_mediana": 1.192461857172741,
-   "monto_actual": 2709935012
+   "monto_actual": 3049449012
   },
   {
    "codigo": "04303",
@@ -564,7 +564,7 @@
    "variacion_real": 3.6887916849523528,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9160284223951198,
-   "monto_actual": 5389211415
+   "monto_actual": 6084260462
   },
   {
    "codigo": "04304",
@@ -578,7 +578,7 @@
    "variacion_real": -6.929508017868081,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1627910899975034,
-   "monto_actual": 2849146810
+   "monto_actual": 3170027178
   },
   {
    "codigo": "04305",
@@ -592,7 +592,7 @@
    "variacion_real": 28.051068077341835,
    "mediana_tramo": 558098,
    "vs_mediana": 1.1522653727481553,
-   "monto_actual": 1771186352
+   "monto_actual": 1984541534
   },
   {
    "codigo": "05101",
@@ -606,7 +606,7 @@
    "variacion_real": 17.76574640711166,
    "mediana_tramo": 152218,
    "vs_mediana": 0.7800522934212774,
-   "monto_actual": 27142499811
+   "monto_actual": 30716039547
   },
   {
    "codigo": "05102",
@@ -620,7 +620,7 @@
    "variacion_real": -15.113488824583888,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8274918518418549,
-   "monto_actual": 4961417565
+   "monto_actual": 5534206184
   },
   {
    "codigo": "05103",
@@ -634,7 +634,7 @@
    "variacion_real": -30.518684563704767,
    "mediana_tramo": 221878,
    "vs_mediana": 0.7043825886297875,
-   "monto_actual": 5739262175
+   "monto_actual": 6057181079
   },
   {
    "codigo": "05104",
@@ -648,7 +648,7 @@
    "variacion_real": 46.25301029694084,
    "mediana_tramo": 558098,
    "vs_mediana": 4.065078176234281,
-   "monto_actual": 1431017876
+   "monto_actual": 1535967869
   },
   {
    "codigo": "05105",
@@ -662,7 +662,7 @@
    "variacion_real": 6.483014757591099,
    "mediana_tramo": 296386,
    "vs_mediana": 1.4443495981591574,
-   "monto_actual": 7791042530
+   "monto_actual": 8408933194
   },
   {
    "codigo": "05107",
@@ -676,7 +676,7 @@
    "variacion_real": 27.315967939394724,
    "mediana_tramo": 221878,
    "vs_mediana": 2.01526965269202,
-   "monto_actual": 12000623189
+   "monto_actual": 13524742311
   },
   {
    "codigo": "05109",
@@ -690,7 +690,7 @@
    "variacion_real": 11.143094036879365,
    "mediana_tramo": 152218,
    "vs_mediana": 1.2346503041690207,
-   "monto_actual": 46404175541
+   "monto_actual": 51783767954
   },
   {
    "codigo": "05201",
@@ -704,7 +704,7 @@
    "variacion_real": 5.101584942573245,
    "mediana_tramo": 558098,
    "vs_mediana": 2.7774584391988504,
-   "monto_actual": 5929984791
+   "monto_actual": 6753822919
   },
   {
    "codigo": "05301",
@@ -718,7 +718,7 @@
    "variacion_real": -76.06212217553468,
    "mediana_tramo": 221878,
    "vs_mediana": 0.218800421853451,
-   "monto_actual": 1571982145
+   "monto_actual": 1656342745
   },
   {
    "codigo": "05302",
@@ -732,7 +732,7 @@
    "variacion_real": -9.583457321898248,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0671860344280768,
-   "monto_actual": 4516319933
+   "monto_actual": 4999696746
   },
   {
    "codigo": "05303",
@@ -746,7 +746,7 @@
    "variacion_real": -10.95020755560675,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9576025858171439,
-   "monto_actual": 2005578009
+   "monto_actual": 2201203998
   },
   {
    "codigo": "05304",
@@ -760,7 +760,7 @@
    "variacion_real": 4.978456165083345,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9887511555876458,
-   "monto_actual": 3793936992
+   "monto_actual": 4158151857
   },
   {
    "codigo": "05401",
@@ -774,7 +774,7 @@
    "variacion_real": 17.551214745973432,
    "mediana_tramo": 221878,
    "vs_mediana": 1.2151272320824957,
-   "monto_actual": 6609792638
+   "monto_actual": 7456158970
   },
   {
    "codigo": "05402",
@@ -788,7 +788,7 @@
    "variacion_real": 17.00467613964747,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8155041061318685,
-   "monto_actual": 3136873194
+   "monto_actual": 3434998322
   },
   {
    "codigo": "05403",
@@ -802,7 +802,7 @@
    "variacion_real": 2.4152621817948416,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7912194632483901,
-   "monto_actual": 2252108367
+   "monto_actual": 2521935630
   },
   {
    "codigo": "05404",
@@ -816,7 +816,7 @@
    "variacion_real": 28.191091138137647,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1376482020068424,
-   "monto_actual": 2377157463
+   "monto_actual": 2638532201
   },
   {
    "codigo": "05405",
@@ -830,7 +830,7 @@
    "variacion_real": -0.8406218333821158,
    "mediana_tramo": 558098,
    "vs_mediana": 2.5585864848109114,
-   "monto_actual": 7540323556
+   "monto_actual": 8696090264
   },
   {
    "codigo": "05501",
@@ -844,7 +844,7 @@
    "variacion_real": 3.546598722528249,
    "mediana_tramo": 221878,
    "vs_mediana": 0.5908156734782177,
-   "monto_actual": 9368641772
+   "monto_actual": 10718976943
   },
   {
    "codigo": "05502",
@@ -858,7 +858,7 @@
    "variacion_real": 35.42283062626803,
    "mediana_tramo": 221878,
    "vs_mediana": 1.3223438105625613,
-   "monto_actual": 8597719136
+   "monto_actual": 9734960756
   },
   {
    "codigo": "05503",
@@ -872,7 +872,7 @@
    "variacion_real": -12.175417502505326,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8301033112225273,
-   "monto_actual": 4067110875
+   "monto_actual": 4471337497
   },
   {
    "codigo": "05504",
@@ -886,7 +886,7 @@
    "variacion_real": -9.666905781036794,
    "mediana_tramo": 296386,
    "vs_mediana": 0.6055717881411403,
-   "monto_actual": 3393701711
+   "monto_actual": 3925470358
   },
   {
    "codigo": "05506",
@@ -900,7 +900,7 @@
    "variacion_real": 0.05735228144667648,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8926265073249073,
-   "monto_actual": 4711466270
+   "monto_actual": 5203200992
   },
   {
    "codigo": "05601",
@@ -914,7 +914,7 @@
    "variacion_real": 10.090232309272196,
    "mediana_tramo": 221878,
    "vs_mediana": 0.960676588034866,
-   "monto_actual": 17280731280
+   "monto_actual": 19448326427
   },
   {
    "codigo": "05602",
@@ -928,7 +928,7 @@
    "variacion_real": 43.11389953724121,
    "mediana_tramo": 296386,
    "vs_mediana": 1.8845458287503458,
-   "monto_actual": 5218438150
+   "monto_actual": 6164835440
   },
   {
    "codigo": "05603",
@@ -942,7 +942,7 @@
    "variacion_real": 23.445952210891274,
    "mediana_tramo": 296386,
    "vs_mediana": 1.4490259323989663,
-   "monto_actual": 7977024816
+   "monto_actual": 9040593517
   },
   {
    "codigo": "05604",
@@ -956,7 +956,7 @@
    "variacion_real": 3.021385741572491,
    "mediana_tramo": 296386,
    "vs_mediana": 2.3727267819667595,
-   "monto_actual": 9301510466
+   "monto_actual": 10444716179
   },
   {
    "codigo": "05605",
@@ -970,7 +970,7 @@
    "variacion_real": 40.78323601899814,
    "mediana_tramo": 296386,
    "vs_mediana": 2.2497047768788,
-   "monto_actual": 6385233675
+   "monto_actual": 7377387624
   },
   {
    "codigo": "05606",
@@ -984,7 +984,7 @@
    "variacion_real": -7.344573985390312,
    "mediana_tramo": 296386,
    "vs_mediana": 3.4986504085887997,
-   "monto_actual": 8506762285
+   "monto_actual": 9504628852
   },
   {
    "codigo": "05701",
@@ -998,7 +998,7 @@
    "variacion_real": 22.86553274136358,
    "mediana_tramo": 221878,
    "vs_mediana": 0.9606991229414363,
-   "monto_actual": 11319109487
+   "monto_actual": 12294778253
   },
   {
    "codigo": "05702",
@@ -1012,7 +1012,7 @@
    "variacion_real": 12.657850841940377,
    "mediana_tramo": 296386,
    "vs_mediana": 1.3466627978379546,
-   "monto_actual": 3743159550
+   "monto_actual": 4096532705
   },
   {
    "codigo": "05703",
@@ -1026,7 +1026,7 @@
    "variacion_real": -59.75538885540519,
    "mediana_tramo": 296386,
    "vs_mediana": 0.2755933141241489,
-   "monto_actual": 1527966117
+   "monto_actual": 1643563821
   },
   {
    "codigo": "05704",
@@ -1040,7 +1040,7 @@
    "variacion_real": 33.44998201057798,
    "mediana_tramo": 558098,
    "vs_mediana": 0.6912388146884597,
-   "monto_actual": 1917343651
+   "monto_actual": 2016781936
   },
   {
    "codigo": "05705",
@@ -1054,7 +1054,7 @@
    "variacion_real": -4.432032851163459,
    "mediana_tramo": 296386,
    "vs_mediana": 0.875199908227784,
-   "monto_actual": 3063241081
+   "monto_actual": 3528202093
   },
   {
    "codigo": "05706",
@@ -1068,7 +1068,7 @@
    "variacion_real": 36.326630613911746,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9197769125397286,
-   "monto_actual": 2735099276
+   "monto_actual": 3003713984
   },
   {
    "codigo": "05801",
@@ -1082,7 +1082,7 @@
    "variacion_real": 25.145181624520262,
    "mediana_tramo": 155203,
    "vs_mediana": 0.9523656114894686,
-   "monto_actual": 16296549191
+   "monto_actual": 17990552645
   },
   {
    "codigo": "05802",
@@ -1096,7 +1096,7 @@
    "variacion_real": -0.5453550683219177,
    "mediana_tramo": 221878,
    "vs_mediana": 0.8230784485167525,
-   "monto_actual": 7086681833
+   "monto_actual": 7666716762
   },
   {
    "codigo": "05803",
@@ -1110,7 +1110,7 @@
    "variacion_real": -47.54396087598517,
    "mediana_tramo": 296386,
    "vs_mediana": 0.4077419311303503,
-   "monto_actual": 2262678474
+   "monto_actual": 2361464333
   },
   {
    "codigo": "05804",
@@ -1124,7 +1124,7 @@
    "variacion_real": 23.842566374704855,
    "mediana_tramo": 155203,
    "vs_mediana": 0.8754083361790687,
-   "monto_actual": 15322867771
+   "monto_actual": 17156312397
   },
   {
    "codigo": "06101",
@@ -1138,7 +1138,7 @@
    "variacion_real": 24.073449596776264,
    "mediana_tramo": 152218,
    "vs_mediana": 1.020385236962777,
-   "monto_actual": 31135362076
+   "monto_actual": 33708190910
   },
   {
    "codigo": "06102",
@@ -1152,7 +1152,7 @@
    "variacion_real": 30.347721257056136,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8519397002557476,
-   "monto_actual": 2289131427
+   "monto_actual": 2566214871
   },
   {
    "codigo": "06103",
@@ -1166,7 +1166,7 @@
    "variacion_real": -15.000240213869986,
    "mediana_tramo": 558098,
    "vs_mediana": 0.45736053524649795,
-   "monto_actual": 1868504560
+   "monto_actual": 2029021308
   },
   {
    "codigo": "06104",
@@ -1180,7 +1180,7 @@
    "variacion_real": -10.994120545785414,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0816131666138076,
-   "monto_actual": 4176648199
+   "monto_actual": 4718433028
   },
   {
    "codigo": "06105",
@@ -1194,7 +1194,7 @@
    "variacion_real": -21.56091746651946,
    "mediana_tramo": 296386,
    "vs_mediana": 0.6315952845276093,
-   "monto_actual": 3592144312
+   "monto_actual": 3983159786
   },
   {
    "codigo": "06106",
@@ -1208,7 +1208,7 @@
    "variacion_real": -6.5867289138408,
    "mediana_tramo": 221878,
    "vs_mediana": 0.40958995484004723,
-   "monto_actual": 2433989607
+   "monto_actual": 2832894339
   },
   {
    "codigo": "06107",
@@ -1222,7 +1222,7 @@
    "variacion_real": -7.566441531465462,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7668682056507392,
-   "monto_actual": 4411715556
+   "monto_actual": 5051959539
   },
   {
    "codigo": "06108",
@@ -1236,7 +1236,7 @@
    "variacion_real": -6.404014231207555,
    "mediana_tramo": 221878,
    "vs_mediana": 0.9007066946700439,
-   "monto_actual": 7633487606
+   "monto_actual": 8037350196
   },
   {
    "codigo": "06109",
@@ -1250,7 +1250,7 @@
    "variacion_real": 7.2040867254137275,
    "mediana_tramo": 296386,
    "vs_mediana": 1.167281855418272,
-   "monto_actual": 3033801513
+   "monto_actual": 3502670627
   },
   {
    "codigo": "06110",
@@ -1264,7 +1264,7 @@
    "variacion_real": 5.876320823257997,
    "mediana_tramo": 296386,
    "vs_mediana": 1.15672130262563,
-   "monto_actual": 7818607547
+   "monto_actual": 8860807696
   },
   {
    "codigo": "06111",
@@ -1278,7 +1278,7 @@
    "variacion_real": -0.8086836808011144,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0664640030230848,
-   "monto_actual": 3542911346
+   "monto_actual": 4060020796
   },
   {
    "codigo": "06112",
@@ -1292,7 +1292,7 @@
    "variacion_real": -4.019902764408467,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7259587159987314,
-   "monto_actual": 2315940181
+   "monto_actual": 2583710560
   },
   {
    "codigo": "06113",
@@ -1306,7 +1306,7 @@
    "variacion_real": 20.365391814654686,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7357263838372933,
-   "monto_actual": 2905667695
+   "monto_actual": 3307932387
   },
   {
    "codigo": "06114",
@@ -1320,7 +1320,7 @@
    "variacion_real": 16.651074437680414,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0009413400093121,
-   "monto_actual": 2577401699
+   "monto_actual": 2794692964
   },
   {
    "codigo": "06115",
@@ -1334,7 +1334,7 @@
    "variacion_real": 22.19260004251471,
    "mediana_tramo": 221878,
    "vs_mediana": 1.1188986740460973,
-   "monto_actual": 9816103288
+   "monto_actual": 10983861547
   },
   {
    "codigo": "06116",
@@ -1348,7 +1348,7 @@
    "variacion_real": -14.802845837112887,
    "mediana_tramo": 296386,
    "vs_mediana": 0.776069045096597,
-   "monto_actual": 5122927261
+   "monto_actual": 5652575875
   },
   {
    "codigo": "06117",
@@ -1362,7 +1362,7 @@
    "variacion_real": 4.4577998963209575,
    "mediana_tramo": 221878,
    "vs_mediana": 0.9864925770017757,
-   "monto_actual": 7309645500
+   "monto_actual": 8071513034
   },
   {
    "codigo": "06201",
@@ -1376,7 +1376,7 @@
    "variacion_real": 2.3880018679929504,
    "mediana_tramo": 296386,
    "vs_mediana": 1.370051216994055,
-   "monto_actual": 6983183004
+   "monto_actual": 7532764496
   },
   {
    "codigo": "06202",
@@ -1390,7 +1390,7 @@
    "variacion_real": 19.68902551211864,
    "mediana_tramo": 558098,
    "vs_mediana": 1.0487692125755692,
-   "monto_actual": 1517302190
+   "monto_actual": 1613611894
   },
   {
    "codigo": "06203",
@@ -1404,7 +1404,7 @@
    "variacion_real": 44.685614498620694,
    "mediana_tramo": 558098,
    "vs_mediana": 0.9247909865292475,
-   "monto_actual": 5139930473
+   "monto_actual": 6103757493
   },
   {
    "codigo": "06204",
@@ -1418,7 +1418,7 @@
    "variacion_real": -10.63318861374376,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7822980910162731,
-   "monto_actual": 3564510842
+   "monto_actual": 3919125460
   },
   {
    "codigo": "06205",
@@ -1432,7 +1432,7 @@
    "variacion_real": -14.96918960623469,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7813878566129963,
-   "monto_actual": 2733197196
+   "monto_actual": 3122974563
   },
   {
    "codigo": "06206",
@@ -1446,7 +1446,7 @@
    "variacion_real": 9.321563673627796,
    "mediana_tramo": 558098,
    "vs_mediana": 0.908508899870632,
-   "monto_actual": 2598392380
+   "monto_actual": 2948810544
   },
   {
    "codigo": "06301",
@@ -1460,7 +1460,7 @@
    "variacion_real": 10.426666452694633,
    "mediana_tramo": 221878,
    "vs_mediana": 0.6578344856182227,
-   "monto_actual": 7889256252
+   "monto_actual": 8700433703
   },
   {
    "codigo": "06302",
@@ -1474,7 +1474,7 @@
    "variacion_real": -12.300732475944665,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0813331263959836,
-   "monto_actual": 3669362385
+   "monto_actual": 3994876505
   },
   {
    "codigo": "06303",
@@ -1488,7 +1488,7 @@
    "variacion_real": -50.15659941596526,
    "mediana_tramo": 221878,
    "vs_mediana": 0.2902450896438583,
-   "monto_actual": 484773279
+   "monto_actual": 487692196
   },
   {
    "codigo": "06304",
@@ -1502,7 +1502,7 @@
    "variacion_real": -6.443649324207746,
    "mediana_tramo": 558098,
    "vs_mediana": 0.5995201559582726,
-   "monto_actual": 1764206834
+   "monto_actual": 2113782767
   },
   {
    "codigo": "06305",
@@ -1516,7 +1516,7 @@
    "variacion_real": -17.020628241109137,
    "mediana_tramo": 296386,
    "vs_mediana": 0.6515118797783971,
-   "monto_actual": 2757125195
+   "monto_actual": 3100683889
   },
   {
    "codigo": "06306",
@@ -1530,7 +1530,7 @@
    "variacion_real": 73.80844270064455,
    "mediana_tramo": 296386,
    "vs_mediana": 1.6596161762026547,
-   "monto_actual": 2559165612
+   "monto_actual": 2930480204
   },
   {
    "codigo": "06307",
@@ -1544,7 +1544,7 @@
    "variacion_real": 9.91340150001272,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1535835025945895,
-   "monto_actual": 2177118466
+   "monto_actual": 2381423766
   },
   {
    "codigo": "06308",
@@ -1558,7 +1558,7 @@
    "variacion_real": 17.593533352450663,
    "mediana_tramo": 558098,
    "vs_mediana": 0.4387598593795355,
-   "monto_actual": 2068206481
+   "monto_actual": 2129210622
   },
   {
    "codigo": "06309",
@@ -1572,7 +1572,7 @@
    "variacion_real": 13.443132634850109,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7191299735888679,
-   "monto_actual": 1420993342
+   "monto_actual": 1497602363
   },
   {
    "codigo": "06310",
@@ -1586,7 +1586,7 @@
    "variacion_real": 17.00284253521087,
    "mediana_tramo": 221878,
    "vs_mediana": 1.4564445325809678,
-   "monto_actual": 8984892731
+   "monto_actual": 9964859051
   },
   {
    "codigo": "07101",
@@ -1600,7 +1600,7 @@
    "variacion_real": 17.479576978387446,
    "mediana_tramo": 155203,
    "vs_mediana": 1.0210756235382048,
-   "monto_actual": 26347547030
+   "monto_actual": 29414295157
   },
   {
    "codigo": "07102",
@@ -1614,7 +1614,7 @@
    "variacion_real": 3.2244390220075303,
    "mediana_tramo": 221878,
    "vs_mediana": 1.0885035920641073,
-   "monto_actual": 7911744247
+   "monto_actual": 8786913856
   },
   {
    "codigo": "07103",
@@ -1628,7 +1628,7 @@
    "variacion_real": -16.24536921776294,
    "mediana_tramo": 558098,
    "vs_mediana": 0.4948951617816226,
-   "monto_actual": 1840564851
+   "monto_actual": 2015600105
   },
   {
    "codigo": "07104",
@@ -1642,7 +1642,7 @@
    "variacion_real": 0.3288471255620484,
    "mediana_tramo": 558098,
    "vs_mediana": 1.0287960179036657,
-   "monto_actual": 1971622038
+   "monto_actual": 2090030428
   },
   {
    "codigo": "07105",
@@ -1656,7 +1656,7 @@
    "variacion_real": 8.256387833567459,
    "mediana_tramo": 221878,
    "vs_mediana": 0.7744841759886063,
-   "monto_actual": 8193260866
+   "monto_actual": 9076536473
   },
   {
    "codigo": "07106",
@@ -1670,7 +1670,7 @@
    "variacion_real": null,
    "mediana_tramo": 558098,
    "vs_mediana": null,
-   "monto_actual": 319280763
+   "monto_actual": 322411722
   },
   {
    "codigo": "07107",
@@ -1684,7 +1684,7 @@
    "variacion_real": -3.068585164651627,
    "mediana_tramo": 558098,
    "vs_mediana": 0.6482606997337386,
-   "monto_actual": 2363101584
+   "monto_actual": 2547058043
   },
   {
    "codigo": "07108",
@@ -1698,7 +1698,7 @@
    "variacion_real": 22.661673381849102,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1257583016741681,
-   "monto_actual": 2754383120
+   "monto_actual": 3120647226
   },
   {
    "codigo": "07109",
@@ -1712,7 +1712,7 @@
    "variacion_real": 28.349360090900923,
    "mediana_tramo": 221878,
    "vs_mediana": 1.4686043681662895,
-   "monto_actual": 11358901266
+   "monto_actual": 12850203425
   },
   {
    "codigo": "07110",
@@ -1726,7 +1726,7 @@
    "variacion_real": 14.163571534337894,
    "mediana_tramo": 296386,
    "vs_mediana": 1.3138677265457883,
-   "monto_actual": 3266533669
+   "monto_actual": 3578796111
   },
   {
    "codigo": "07201",
@@ -1740,7 +1740,7 @@
    "variacion_real": -4.937084867544517,
    "mediana_tramo": 221878,
    "vs_mediana": 1.1353401418797717,
-   "monto_actual": 6801491010
+   "monto_actual": 7671868572
   },
   {
    "codigo": "07202",
@@ -1754,7 +1754,7 @@
    "variacion_real": -17.679784521257137,
    "mediana_tramo": 558098,
    "vs_mediana": 0.5501524821805489,
-   "monto_actual": 1982969968
+   "monto_actual": 2319099702
   },
   {
    "codigo": "07203",
@@ -1768,7 +1768,7 @@
    "variacion_real": -3.842331014531597,
    "mediana_tramo": 558098,
    "vs_mediana": 1.1365602456916168,
-   "monto_actual": 4170498840
+   "monto_actual": 4695780823
   },
   {
    "codigo": "07301",
@@ -1782,7 +1782,7 @@
    "variacion_real": 7.952171531858143,
    "mediana_tramo": 155203,
    "vs_mediana": 1.1946676288473805,
-   "monto_actual": 22431313985
+   "monto_actual": 25216771862
   },
   {
    "codigo": "07302",
@@ -1796,7 +1796,7 @@
    "variacion_real": 32.48508638609107,
    "mediana_tramo": 296386,
    "vs_mediana": 1.3981159703899644,
-   "monto_actual": 2539514074
+   "monto_actual": 2998803199
   },
   {
    "codigo": "07303",
@@ -1810,7 +1810,7 @@
    "variacion_real": -19.851189327089635,
    "mediana_tramo": 558098,
    "vs_mediana": 1.036851950732667,
-   "monto_actual": 2656387373
+   "monto_actual": 2979559530
   },
   {
    "codigo": "07304",
@@ -1824,7 +1824,7 @@
    "variacion_real": 0.3070045067627536,
    "mediana_tramo": 221878,
    "vs_mediana": 1.4108564165892967,
-   "monto_actual": 8406225356
+   "monto_actual": 9444786193
   },
   {
    "codigo": "07305",
@@ -1838,7 +1838,7 @@
    "variacion_real": 31.954566154102903,
    "mediana_tramo": 296386,
    "vs_mediana": 1.2523128622809445,
-   "monto_actual": 3087881596
+   "monto_actual": 3432589131
   },
   {
    "codigo": "07306",
@@ -1852,7 +1852,7 @@
    "variacion_real": -12.460085120564079,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8165804052823008,
-   "monto_actual": 3158941181
+   "monto_actual": 3488401081
   },
   {
    "codigo": "07307",
@@ -1866,7 +1866,7 @@
    "variacion_real": -0.9925286640574571,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9732004885520908,
-   "monto_actual": 3391370218
+   "monto_actual": 3879459387
   },
   {
    "codigo": "07308",
@@ -1880,7 +1880,7 @@
    "variacion_real": 29.658824867468514,
    "mediana_tramo": 221878,
    "vs_mediana": 1.4810571575370248,
-   "monto_actual": 6273346491
+   "monto_actual": 6914088731
   },
   {
    "codigo": "07309",
@@ -1894,7 +1894,7 @@
    "variacion_real": 29.790206843353918,
    "mediana_tramo": 558098,
    "vs_mediana": 1.2767076749961477,
-   "monto_actual": 1831441014
+   "monto_actual": 1978592741
   },
   {
    "codigo": "07401",
@@ -1908,7 +1908,7 @@
    "variacion_real": 3.1651085373758825,
    "mediana_tramo": 221878,
    "vs_mediana": 0.5864889714167245,
-   "monto_actual": 10685375773
+   "monto_actual": 11891483762
   },
   {
    "codigo": "07402",
@@ -1922,7 +1922,7 @@
    "variacion_real": 12621.25349933665,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1654194192708158,
-   "monto_actual": 5568656138
+   "monto_actual": 6058404470
   },
   {
    "codigo": "07403",
@@ -1936,7 +1936,7 @@
    "variacion_real": 14.720666392728464,
    "mediana_tramo": 221878,
    "vs_mediana": 1.1622197784367987,
-   "monto_actual": 4045286034
+   "monto_actual": 4447164792
   },
   {
    "codigo": "07404",
@@ -1950,7 +1950,7 @@
    "variacion_real": 34.583744349477776,
    "mediana_tramo": 221878,
    "vs_mediana": 1.3130954849061196,
-   "monto_actual": 8878487015
+   "monto_actual": 9824035617
   },
   {
    "codigo": "07405",
@@ -1964,7 +1964,7 @@
    "variacion_real": 51.92785248544083,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1011451283124034,
-   "monto_actual": 4096751586
+   "monto_actual": 4495164024
   },
   {
    "codigo": "07406",
@@ -1978,7 +1978,7 @@
    "variacion_real": 16.29587243444408,
    "mediana_tramo": 221878,
    "vs_mediana": 1.2382795950927987,
-   "monto_actual": 10428625266
+   "monto_actual": 11813329819
   },
   {
    "codigo": "07407",
@@ -1992,7 +1992,7 @@
    "variacion_real": -27.378671265714605,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7679276349085314,
-   "monto_actual": 3205547672
+   "monto_actual": 3429682730
   },
   {
    "codigo": "07408",
@@ -2006,7 +2006,7 @@
    "variacion_real": 33.050175734266716,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8876633849102185,
-   "monto_actual": 5995731204
+   "monto_actual": 6370945565
   },
   {
    "codigo": "08101",
@@ -2020,7 +2020,7 @@
    "variacion_real": 42.66937444113515,
    "mediana_tramo": 155203,
    "vs_mediana": 1.038555955748278,
-   "monto_actual": 24741816094
+   "monto_actual": 27340777397
   },
   {
    "codigo": "08102",
@@ -2034,7 +2034,7 @@
    "variacion_real": 11.145245574924267,
    "mediana_tramo": 155203,
    "vs_mediana": 1.1841008227933738,
-   "monto_actual": 15893730387
+   "monto_actual": 17434528241
   },
   {
    "codigo": "08103",
@@ -2048,7 +2048,7 @@
    "variacion_real": 17.797480109276332,
    "mediana_tramo": 221878,
    "vs_mediana": 0.8424719891111332,
-   "monto_actual": 12252298958
+   "monto_actual": 13495385532
   },
   {
    "codigo": "08104",
@@ -2062,7 +2062,7 @@
    "variacion_real": 21.99788659766444,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0061102751142093,
-   "monto_actual": 2791107075
+   "monto_actual": 3099058368
   },
   {
    "codigo": "08105",
@@ -2076,7 +2076,7 @@
    "variacion_real": 33.110943523942524,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7025871667352709,
-   "monto_actual": 3709033276
+   "monto_actual": 4129637225
   },
   {
    "codigo": "08106",
@@ -2090,7 +2090,7 @@
    "variacion_real": 8.886805457708435,
    "mediana_tramo": 221878,
    "vs_mediana": 0.9688161962880502,
-   "monto_actual": 4903257295
+   "monto_actual": 5462206807
   },
   {
    "codigo": "08107",
@@ -2104,7 +2104,7 @@
    "variacion_real": 36.19899382596567,
    "mediana_tramo": 221878,
    "vs_mediana": 0.7321861563561958,
-   "monto_actual": 5660005378
+   "monto_actual": 6445093586
   },
   {
    "codigo": "08108",
@@ -2118,7 +2118,7 @@
    "variacion_real": 29.13044387882755,
    "mediana_tramo": 155203,
    "vs_mediana": 0.8040372930935613,
-   "monto_actual": 12764828989
+   "monto_actual": 14187914050
   },
   {
    "codigo": "08109",
@@ -2132,7 +2132,7 @@
    "variacion_real": -32.87397576125449,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7495428259094559,
-   "monto_actual": 3695579649
+   "monto_actual": 4183550600
   },
   {
    "codigo": "08110",
@@ -2146,7 +2146,7 @@
    "variacion_real": -14.585708867051139,
    "mediana_tramo": 155203,
    "vs_mediana": 1.0972017293480152,
-   "monto_actual": 20430977310
+   "monto_actual": 24041734959
   },
   {
    "codigo": "08111",
@@ -2160,7 +2160,7 @@
    "variacion_real": -19.194788687690455,
    "mediana_tramo": 221878,
    "vs_mediana": 1.0452050225799763,
-   "monto_actual": 9915253444
+   "monto_actual": 10939627851
   },
   {
    "codigo": "08112",
@@ -2174,7 +2174,7 @@
    "variacion_real": 16.11961986475301,
    "mediana_tramo": 221878,
    "vs_mediana": 1.12950360107807,
-   "monto_actual": 15383750241
+   "monto_actual": 17144657347
   },
   {
    "codigo": "08201",
@@ -2188,7 +2188,7 @@
    "variacion_real": -11.68481791739463,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0718792385605258,
-   "monto_actual": 4350965947
+   "monto_actual": 5014165919
   },
   {
    "codigo": "08202",
@@ -2202,7 +2202,7 @@
    "variacion_real": 13.004932701820149,
    "mediana_tramo": 221878,
    "vs_mediana": 1.618281217606072,
-   "monto_actual": 8788555235
+   "monto_actual": 9858881625
   },
   {
    "codigo": "08203",
@@ -2216,7 +2216,7 @@
    "variacion_real": 34.982205096123224,
    "mediana_tramo": 221878,
    "vs_mediana": 1.5674650032900963,
-   "monto_actual": 7406163809
+   "monto_actual": 8052576025
   },
   {
    "codigo": "08204",
@@ -2230,7 +2230,7 @@
    "variacion_real": -48.11724456528468,
    "mediana_tramo": 558098,
    "vs_mediana": 0.3202089955527524,
-   "monto_actual": 1268972220
+   "monto_actual": 1343595332
   },
   {
    "codigo": "08205",
@@ -2244,7 +2244,7 @@
    "variacion_real": 41.8085768031488,
    "mediana_tramo": 221878,
    "vs_mediana": 1.03201759525505,
-   "monto_actual": 4740596279
+   "monto_actual": 5325198605
   },
   {
    "codigo": "08206",
@@ -2258,7 +2258,7 @@
    "variacion_real": 20.008341276743646,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7086400842145041,
-   "monto_actual": 2835103383
+   "monto_actual": 3110793502
   },
   {
    "codigo": "08207",
@@ -2272,7 +2272,7 @@
    "variacion_real": 38.90260471591971,
    "mediana_tramo": 296386,
    "vs_mediana": 2.139267711700283,
-   "monto_actual": 3877586482
+   "monto_actual": 4704940444
   },
   {
    "codigo": "08301",
@@ -2286,7 +2286,7 @@
    "variacion_real": 36.887176052598434,
    "mediana_tramo": 155203,
    "vs_mediana": 0.9872876168630761,
-   "monto_actual": 26102948480
+   "monto_actual": 28964042567
   },
   {
    "codigo": "08302",
@@ -2300,7 +2300,7 @@
    "variacion_real": 22.563720254152674,
    "mediana_tramo": 558098,
    "vs_mediana": 0.750568896502048,
-   "monto_actual": 1146161800
+   "monto_actual": 1277356737
   },
   {
    "codigo": "08303",
@@ -2314,7 +2314,7 @@
    "variacion_real": 46.649822843174164,
    "mediana_tramo": 221878,
    "vs_mediana": 1.2454051325503204,
-   "monto_actual": 5768810986
+   "monto_actual": 6470937814
   },
   {
    "codigo": "08304",
@@ -2328,7 +2328,7 @@
    "variacion_real": 18.67644134963349,
    "mediana_tramo": 296386,
    "vs_mediana": 1.64565127907526,
-   "monto_actual": 6788618775
+   "monto_actual": 7551116769
   },
   {
    "codigo": "08305",
@@ -2342,7 +2342,7 @@
    "variacion_real": 15.792202139795485,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8293542879893112,
-   "monto_actual": 5074023568
+   "monto_actual": 5513227153
   },
   {
    "codigo": "08306",
@@ -2356,7 +2356,7 @@
    "variacion_real": 33.9572901626209,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8910677292449711,
-   "monto_actual": 4656784817
+   "monto_actual": 5084614323
   },
   {
    "codigo": "08307",
@@ -2370,7 +2370,7 @@
    "variacion_real": -15.36872417752605,
    "mediana_tramo": 296386,
    "vs_mediana": 1.014997334556963,
-   "monto_actual": 2938243073
+   "monto_actual": 3388096998
   },
   {
    "codigo": "08308",
@@ -2384,7 +2384,7 @@
    "variacion_real": 16.138921780714277,
    "mediana_tramo": 558098,
    "vs_mediana": 1.3350450996061625,
-   "monto_actual": 1575191159
+   "monto_actual": 1800575405
   },
   {
    "codigo": "08309",
@@ -2398,7 +2398,7 @@
    "variacion_real": 123.79316349011917,
    "mediana_tramo": 558098,
    "vs_mediana": 0.8953212518231565,
-   "monto_actual": 1708847185
+   "monto_actual": 1825250018
   },
   {
    "codigo": "08310",
@@ -2412,7 +2412,7 @@
    "variacion_real": 58.17534412560914,
    "mediana_tramo": 558098,
    "vs_mediana": 1.5591598608129755,
-   "monto_actual": 2176586147
+   "monto_actual": 2298165951
   },
   {
    "codigo": "08311",
@@ -2426,7 +2426,7 @@
    "variacion_real": 23.194802310487383,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9259377973318578,
-   "monto_actual": 1852544332
+   "monto_actual": 2158933771
   },
   {
    "codigo": "08312",
@@ -2440,7 +2440,7 @@
    "variacion_real": -20.809586453891647,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7689904381448517,
-   "monto_actual": 1995315957
+   "monto_actual": 2200431275
   },
   {
    "codigo": "08313",
@@ -2454,7 +2454,7 @@
    "variacion_real": -0.0014498292938092128,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8507149460500834,
-   "monto_actual": 5074485402
+   "monto_actual": 5605752554
   },
   {
    "codigo": "08314",
@@ -2468,7 +2468,7 @@
    "variacion_real": -11.535851885063641,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7538747675139492,
-   "monto_actual": 1899617285
+   "monto_actual": 2211375393
   },
   {
    "codigo": "09101",
@@ -2482,7 +2482,7 @@
    "variacion_real": 11.310977062173677,
    "mediana_tramo": 152218,
    "vs_mediana": 1.501727785150245,
-   "monto_actual": 47694332099
+   "monto_actual": 53168866568
   },
   {
    "codigo": "09102",
@@ -2496,7 +2496,7 @@
    "variacion_real": 3.2814863661588367,
    "mediana_tramo": 296386,
    "vs_mediana": 0.879822258811145,
-   "monto_actual": 5431170418
+   "monto_actual": 5944724237
   },
   {
    "codigo": "09103",
@@ -2510,7 +2510,7 @@
    "variacion_real": -20.797876667136116,
    "mediana_tramo": 296386,
    "vs_mediana": 0.6349760110126659,
-   "monto_actual": 3354245389
+   "monto_actual": 3530428588
   },
   {
    "codigo": "09104",
@@ -2524,7 +2524,7 @@
    "variacion_real": 19.854251750646434,
    "mediana_tramo": 558098,
    "vs_mediana": 0.62308053424309,
-   "monto_actual": 3591020707
+   "monto_actual": 3726555524
   },
   {
    "codigo": "09105",
@@ -2538,7 +2538,7 @@
    "variacion_real": 16.520143948827037,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9698602498093702,
-   "monto_actual": 4793706820
+   "monto_actual": 5418923619
   },
   {
    "codigo": "09106",
@@ -2552,7 +2552,7 @@
    "variacion_real": -10.750742212317721,
    "mediana_tramo": 296386,
    "vs_mediana": 1.3100922445729555,
-   "monto_actual": 3804851976
+   "monto_actual": 4276667217
   },
   {
    "codigo": "09107",
@@ -2566,7 +2566,7 @@
    "variacion_real": 13.199828895490473,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0800375186412314,
-   "monto_actual": 2992767450
+   "monto_actual": 3359334775
   },
   {
    "codigo": "09108",
@@ -2580,7 +2580,7 @@
    "variacion_real": 3.5586566603837078,
    "mediana_tramo": 221878,
    "vs_mediana": 1.5343296766691605,
-   "monto_actual": 9759403458
+   "monto_actual": 10986577300
   },
   {
    "codigo": "09109",
@@ -2594,7 +2594,7 @@
    "variacion_real": 26.747269454585943,
    "mediana_tramo": 296386,
    "vs_mediana": 1.2767674586518931,
-   "monto_actual": 5707420512
+   "monto_actual": 6235585941
   },
   {
    "codigo": "09110",
@@ -2608,7 +2608,7 @@
    "variacion_real": 22.24180271624585,
    "mediana_tramo": 558098,
    "vs_mediana": 0.8097610097151396,
-   "monto_actual": 1883757683
+   "monto_actual": 2158728947
   },
   {
    "codigo": "09111",
@@ -2622,7 +2622,7 @@
    "variacion_real": 5.55420513804834,
    "mediana_tramo": 221878,
    "vs_mediana": 1.0672171193178233,
-   "monto_actual": 6505611106
+   "monto_actual": 7351350687
   },
   {
    "codigo": "09112",
@@ -2636,7 +2636,7 @@
    "variacion_real": 4.521109943900448,
    "mediana_tramo": 221878,
    "vs_mediana": 0.9414407917864772,
-   "monto_actual": 15774032377
+   "monto_actual": 18374353023
   },
   {
    "codigo": "09113",
@@ -2650,7 +2650,7 @@
    "variacion_real": 18.722644487342578,
    "mediana_tramo": 558098,
    "vs_mediana": 0.9631731344674233,
-   "monto_actual": 3089433639
+   "monto_actual": 3414290142
   },
   {
    "codigo": "09114",
@@ -2664,7 +2664,7 @@
    "variacion_real": 16.924724593648598,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9618369288697847,
-   "monto_actual": 5314868697
+   "monto_actual": 5847359072
   },
   {
    "codigo": "09115",
@@ -2678,7 +2678,7 @@
    "variacion_real": 56.14379047834426,
    "mediana_tramo": 221878,
    "vs_mediana": 2.2905245224853297,
-   "monto_actual": 11113019488
+   "monto_actual": 11832624427
   },
   {
    "codigo": "09116",
@@ -2692,7 +2692,7 @@
    "variacion_real": 14.705623570389559,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1592821523283825,
-   "monto_actual": 3233169657
+   "monto_actual": 3585898664
   },
   {
    "codigo": "09117",
@@ -2706,7 +2706,7 @@
    "variacion_real": 0.3081250480924558,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0267826415552692,
-   "monto_actual": 3652479756
+   "monto_actual": 4010876923
   },
   {
    "codigo": "09118",
@@ -2720,7 +2720,7 @@
    "variacion_real": 41.327944971047835,
    "mediana_tramo": 296386,
    "vs_mediana": 1.4706868745487305,
-   "monto_actual": 2611775281
+   "monto_actual": 2970295488
   },
   {
    "codigo": "09119",
@@ -2734,7 +2734,7 @@
    "variacion_real": 23.050522733428846,
    "mediana_tramo": 221878,
    "vs_mediana": 1.473431345153643,
-   "monto_actual": 12109721698
+   "monto_actual": 13041156107
   },
   {
    "codigo": "09120",
@@ -2748,7 +2748,7 @@
    "variacion_real": 12.167539966453678,
    "mediana_tramo": 221878,
    "vs_mediana": 1.0592082135227467,
-   "monto_actual": 10613224263
+   "monto_actual": 11915563853
   },
   {
    "codigo": "09121",
@@ -2762,7 +2762,7 @@
    "variacion_real": 17.773212369312375,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8511839290654755,
-   "monto_actual": 4113683425
+   "monto_actual": 4469565203
   },
   {
    "codigo": "09201",
@@ -2776,7 +2776,7 @@
    "variacion_real": 22.326951598765476,
    "mediana_tramo": 221878,
    "vs_mediana": 1.4463308665122274,
-   "monto_actual": 11843134974
+   "monto_actual": 13680158649
   },
   {
    "codigo": "09202",
@@ -2790,7 +2790,7 @@
    "variacion_real": -64.22112351213434,
    "mediana_tramo": 296386,
    "vs_mediana": 0.26737092845141136,
-   "monto_actual": 1359197451
+   "monto_actual": 1671658017
   },
   {
    "codigo": "09203",
@@ -2804,7 +2804,7 @@
    "variacion_real": -6.1174548148725805,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1700316479185926,
-   "monto_actual": 7457648836
+   "monto_actual": 7974355454
   },
   {
    "codigo": "09204",
@@ -2818,7 +2818,7 @@
    "variacion_real": -4.18397376923112,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7727890083820405,
-   "monto_actual": 2770461321
+   "monto_actual": 3208495070
   },
   {
    "codigo": "09205",
@@ -2832,7 +2832,7 @@
    "variacion_real": -11.348804385868561,
    "mediana_tramo": 296386,
    "vs_mediana": 1.4772897505280276,
-   "monto_actual": 3293876684
+   "monto_actual": 3754570136
   },
   {
    "codigo": "09206",
@@ -2846,7 +2846,7 @@
    "variacion_real": 18.838320373566965,
    "mediana_tramo": 558098,
    "vs_mediana": 1.076746377876287,
-   "monto_actual": 3062443313
+   "monto_actual": 3426803680
   },
   {
    "codigo": "09207",
@@ -2860,7 +2860,7 @@
    "variacion_real": 0.2159016463103347,
    "mediana_tramo": 558098,
    "vs_mediana": 0.9187239517074062,
-   "monto_actual": 3648059449
+   "monto_actual": 3969317063
   },
   {
    "codigo": "09208",
@@ -2874,7 +2874,7 @@
    "variacion_real": 2.669779970728814,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0786069517453591,
-   "monto_actual": 2351806742
+   "monto_actual": 2613796841
   },
   {
    "codigo": "09209",
@@ -2888,7 +2888,7 @@
    "variacion_real": 46.59590620960381,
    "mediana_tramo": 296386,
    "vs_mediana": 1.4234444271996654,
-   "monto_actual": 2797577543
+   "monto_actual": 3203492533
   },
   {
    "codigo": "09210",
@@ -2902,7 +2902,7 @@
    "variacion_real": 17.39860880012676,
    "mediana_tramo": 296386,
    "vs_mediana": 1.2796285924436377,
-   "monto_actual": 4894317607
+   "monto_actual": 5339411278
   },
   {
    "codigo": "09211",
@@ -2916,7 +2916,7 @@
    "variacion_real": 10.597590729353733,
    "mediana_tramo": 221878,
    "vs_mediana": 1.7399066153471727,
-   "monto_actual": 8140012397
+   "monto_actual": 9039446695
   },
   {
    "codigo": "10101",
@@ -2930,7 +2930,7 @@
    "variacion_real": 8.118120888145853,
    "mediana_tramo": 152218,
    "vs_mediana": 0.979614763037223,
-   "monto_actual": 22577448703
+   "monto_actual": 24601314145
   },
   {
    "codigo": "10102",
@@ -2944,7 +2944,7 @@
    "variacion_real": 14.622990597925089,
    "mediana_tramo": 221878,
    "vs_mediana": 0.7646950125744779,
-   "monto_actual": 4869586405
+   "monto_actual": 5403944301
   },
   {
    "codigo": "10103",
@@ -2958,7 +2958,7 @@
    "variacion_real": 24.397507963796315,
    "mediana_tramo": 558098,
    "vs_mediana": 0.8452601514429365,
-   "monto_actual": 1481653431
+   "monto_actual": 1549770541
   },
   {
    "codigo": "10104",
@@ -2972,7 +2972,7 @@
    "variacion_real": 8.136138006805126,
    "mediana_tramo": 296386,
    "vs_mediana": 0.6305122374201211,
-   "monto_actual": 1903831673
+   "monto_actual": 2111201339
   },
   {
    "codigo": "10105",
@@ -2986,7 +2986,7 @@
    "variacion_real": 13.893385909262701,
    "mediana_tramo": 296386,
    "vs_mediana": 0.5138468078789147,
-   "monto_actual": 1628185216
+   "monto_actual": 1844481138
   },
   {
    "codigo": "10106",
@@ -3000,7 +3000,7 @@
    "variacion_real": 76.6826497593466,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0981321654868987,
-   "monto_actual": 4384378628
+   "monto_actual": 5120460625
   },
   {
    "codigo": "10107",
@@ -3014,7 +3014,7 @@
    "variacion_real": 14.37269574798834,
    "mediana_tramo": 296386,
    "vs_mediana": 0.39449231745089175,
-   "monto_actual": 1435788443
+   "monto_actual": 1568626529
   },
   {
    "codigo": "10108",
@@ -3028,7 +3028,7 @@
    "variacion_real": 27.215235671716485,
    "mediana_tramo": 296386,
    "vs_mediana": 1.2532272104620326,
-   "monto_actual": 4046662466
+   "monto_actual": 4391549901
   },
   {
    "codigo": "10109",
@@ -3042,7 +3042,7 @@
    "variacion_real": 53.08898728157465,
    "mediana_tramo": 221878,
    "vs_mediana": 1.2998134109735981,
-   "monto_actual": 11101943098
+   "monto_actual": 12652403787
   },
   {
    "codigo": "10201",
@@ -3056,7 +3056,7 @@
    "variacion_real": 18.856903978757412,
    "mediana_tramo": 221878,
    "vs_mediana": 1.0135119299795383,
-   "monto_actual": 8413816842
+   "monto_actual": 9318451136
   },
   {
    "codigo": "10202",
@@ -3070,7 +3070,7 @@
    "variacion_real": 26.096889311946335,
    "mediana_tramo": 221878,
    "vs_mediana": 0.893080882286662,
-   "monto_actual": 6941825041
+   "monto_actual": 7608983590
   },
   {
    "codigo": "10203",
@@ -3084,7 +3084,7 @@
    "variacion_real": 32.70317521921666,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8513087662710115,
-   "monto_actual": 3048625387
+   "monto_actual": 3353681727
   },
   {
    "codigo": "10204",
@@ -3098,7 +3098,7 @@
    "variacion_real": 4.946006784966794,
    "mediana_tramo": 558098,
    "vs_mediana": 1.3846492909847374,
-   "monto_actual": 1877546801
+   "monto_actual": 2091939991
   },
   {
    "codigo": "10205",
@@ -3112,7 +3112,7 @@
    "variacion_real": 51.8985039453016,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9990586599906878,
-   "monto_actual": 3931463868
+   "monto_actual": 4391373671
   },
   {
    "codigo": "10206",
@@ -3126,7 +3126,7 @@
    "variacion_real": 33.73565060773862,
    "mediana_tramo": 558098,
    "vs_mediana": 0.9600285254561027,
-   "monto_actual": 1942381260
+   "monto_actual": 2133636398
   },
   {
    "codigo": "10207",
@@ -3140,7 +3140,7 @@
    "variacion_real": -13.26677144235302,
    "mediana_tramo": 558098,
    "vs_mediana": 0.5843418181036305,
-   "monto_actual": 1835932408
+   "monto_actual": 2004025659
   },
   {
    "codigo": "10208",
@@ -3154,7 +3154,7 @@
    "variacion_real": -2.70654995345212,
    "mediana_tramo": 296386,
    "vs_mediana": 0.42799255025541016,
-   "monto_actual": 4174511825
+   "monto_actual": 4483540097
   },
   {
    "codigo": "10209",
@@ -3168,7 +3168,7 @@
    "variacion_real": 17.479266460595188,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7611046805399768,
-   "monto_actual": 2414599905
+   "monto_actual": 2635864542
   },
   {
    "codigo": "10210",
@@ -3182,7 +3182,7 @@
    "variacion_real": 39.9759764301052,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7927263670538149,
-   "monto_actual": 2194510535
+   "monto_actual": 2342127926
   },
   {
    "codigo": "10301",
@@ -3196,7 +3196,7 @@
    "variacion_real": 12.687511656933893,
    "mediana_tramo": 155203,
    "vs_mediana": 1.6256773387112362,
-   "monto_actual": 27904047656
+   "monto_actual": 30995011403
   },
   {
    "codigo": "10302",
@@ -3210,7 +3210,7 @@
    "variacion_real": -12.187383284466502,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7412837888686217,
-   "monto_actual": 2434805490
+   "monto_actual": 2784125732
   },
   {
    "codigo": "10303",
@@ -3224,7 +3224,7 @@
    "variacion_real": 48.080516830679464,
    "mediana_tramo": 296386,
    "vs_mediana": 1.3098560660759955,
-   "monto_actual": 4872183789
+   "monto_actual": 5365346835
   },
   {
    "codigo": "10304",
@@ -3238,7 +3238,7 @@
    "variacion_real": 12.813831174663237,
    "mediana_tramo": 296386,
    "vs_mediana": 1.3587146491399729,
-   "monto_actual": 3299505165
+   "monto_actual": 3689674220
   },
   {
    "codigo": "10305",
@@ -3252,7 +3252,7 @@
    "variacion_real": 10.949455166496014,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7438610460683028,
-   "monto_actual": 1811795747
+   "monto_actual": 2028934884
   },
   {
    "codigo": "10306",
@@ -3266,7 +3266,7 @@
    "variacion_real": 19.87160515790316,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7995602922784171,
-   "monto_actual": 2710188088
+   "monto_actual": 3039115266
   },
   {
    "codigo": "10307",
@@ -3280,7 +3280,7 @@
    "variacion_real": 4.605615695686627,
    "mediana_tramo": 296386,
    "vs_mediana": 0.797115923154265,
-   "monto_actual": 1985315168
+   "monto_actual": 2210610067
   },
   {
    "codigo": "10401",
@@ -3294,7 +3294,7 @@
    "variacion_real": 48.0656860580656,
    "mediana_tramo": 558098,
    "vs_mediana": 1.4206214679142373,
-   "monto_actual": 2259793927
+   "monto_actual": 2718254389
   },
   {
    "codigo": "10402",
@@ -3308,7 +3308,7 @@
    "variacion_real": -38.4259838362103,
    "mediana_tramo": 558098,
    "vs_mediana": 0.4220566997194041,
-   "monto_actual": 1126350045
+   "monto_actual": 1173453373
   },
   {
    "codigo": "10403",
@@ -3322,7 +3322,7 @@
    "variacion_real": 36.39750344760038,
    "mediana_tramo": 558098,
    "vs_mediana": 0.570068339252246,
-   "monto_actual": 2104756716
+   "monto_actual": 2365155756
   },
   {
    "codigo": "10404",
@@ -3336,7 +3336,7 @@
    "variacion_real": 42.772916163630526,
    "mediana_tramo": 558098,
    "vs_mediana": 1.88871667699938,
-   "monto_actual": 1053401100
+   "monto_actual": 1100241020
   },
   {
    "codigo": "11101",
@@ -3350,7 +3350,7 @@
    "variacion_real": 25.156419742950288,
    "mediana_tramo": 221878,
    "vs_mediana": 1.3363965782997864,
-   "monto_actual": 13644482643
+   "monto_actual": 15675331559
   },
   {
    "codigo": "11102",
@@ -3364,7 +3364,7 @@
    "variacion_real": -11.650868377915579,
    "mediana_tramo": 558098,
    "vs_mediana": 2.633648570681135,
-   "monto_actual": 974470513
+   "monto_actual": 993531494
   },
   {
    "codigo": "11201",
@@ -3378,7 +3378,7 @@
    "variacion_real": 34.00329465653931,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0709952561861897,
-   "monto_actual": 6868412754
+   "monto_actual": 7477048136
   },
   {
    "codigo": "11202",
@@ -3392,7 +3392,7 @@
    "variacion_real": -7.352380230554168,
    "mediana_tramo": 558098,
    "vs_mediana": 1.1500901275403244,
-   "monto_actual": 2440558903
+   "monto_actual": 2865795238
   },
   {
    "codigo": "11203",
@@ -3406,7 +3406,7 @@
    "variacion_real": -11.976268053492278,
    "mediana_tramo": 558098,
    "vs_mediana": 0.825596938172149,
-   "monto_actual": 612964179
+   "monto_actual": 641183679
   },
   {
    "codigo": "11301",
@@ -3420,7 +3420,7 @@
    "variacion_real": 1.582229604159524,
    "mediana_tramo": 558098,
    "vs_mediana": 1.4745421055083516,
-   "monto_actual": 2036077917
+   "monto_actual": 2149822002
   },
   {
    "codigo": "11302",
@@ -3434,7 +3434,7 @@
    "variacion_real": 109.97926474894126,
    "mediana_tramo": 558098,
    "vs_mediana": 8.477593540919337,
-   "monto_actual": 1961784727
+   "monto_actual": 2152047100
   },
   {
    "codigo": "11303",
@@ -3448,7 +3448,7 @@
    "variacion_real": 50.07431130875168,
    "mediana_tramo": 558098,
    "vs_mediana": 6.4875989521553565,
-   "monto_actual": 1091293642
+   "monto_actual": 1221622837
   },
   {
    "codigo": "11401",
@@ -3462,7 +3462,7 @@
    "variacion_real": -26.437272547746115,
    "mediana_tramo": 558098,
    "vs_mediana": 0.8107841275188229,
-   "monto_actual": 2302659868
+   "monto_actual": 2523228881
   },
   {
    "codigo": "11402",
@@ -3476,7 +3476,7 @@
    "variacion_real": 15.722624501838478,
    "mediana_tramo": 558098,
    "vs_mediana": 1.7285620088228233,
-   "monto_actual": 1681866733
+   "monto_actual": 1851094845
   },
   {
    "codigo": "12101",
@@ -3490,7 +3490,7 @@
    "variacion_real": 11.100539550200628,
    "mediana_tramo": 155203,
    "vs_mediana": 0.7384586638144881,
-   "monto_actual": 11803860342
+   "monto_actual": 13369473491
   },
   {
    "codigo": "12102",
@@ -3504,7 +3504,7 @@
    "variacion_real": 44.37293888046652,
    "mediana_tramo": 558098,
    "vs_mediana": 6.249354056097674,
-   "monto_actual": 722948899
+   "monto_actual": 774022489
   },
   {
    "codigo": "12103",
@@ -3518,7 +3518,7 @@
    "variacion_real": 46.90359772154389,
    "mediana_tramo": 558098,
    "vs_mediana": 37.383887775982,
-   "monto_actual": 1264301772
+   "monto_actual": 1426164508
   },
   {
    "codigo": "12104",
@@ -3532,7 +3532,7 @@
    "variacion_real": 2.14834641545647,
    "mediana_tramo": 558098,
    "vs_mediana": 14.3509168640633,
-   "monto_actual": 1412060903
+   "monto_actual": 1654136406
   },
   {
    "codigo": "12201",
@@ -3546,7 +3546,7 @@
    "variacion_real": 19.800380484624803,
    "mediana_tramo": 558098,
    "vs_mediana": 2.1456625897243855,
-   "monto_actual": 1257033604
+   "monto_actual": 1332146298
   },
   {
    "codigo": "12301",
@@ -3560,7 +3560,7 @@
    "variacion_real": null,
    "mediana_tramo": 558098,
    "vs_mediana": null,
-   "monto_actual": 145058905
+   "monto_actual": 301452758
   },
   {
    "codigo": "12302",
@@ -3574,7 +3574,7 @@
    "variacion_real": 5.269185790105668,
    "mediana_tramo": 558098,
    "vs_mediana": 4.109991435195969,
-   "monto_actual": 487575447
+   "monto_actual": 609247675
   },
   {
    "codigo": "12303",
@@ -3588,7 +3588,7 @@
    "variacion_real": 53.655449067358084,
    "mediana_tramo": 558098,
    "vs_mediana": 25.479256331325324,
-   "monto_actual": 1695337553
+   "monto_actual": 1846982096
   },
   {
    "codigo": "12401",
@@ -3602,7 +3602,7 @@
    "variacion_real": 5.414159379071726,
    "mediana_tramo": 296386,
    "vs_mediana": 0.4131301748395673,
-   "monto_actual": 2173624886
+   "monto_actual": 2379445468
   },
   {
    "codigo": "12402",
@@ -3616,7 +3616,7 @@
    "variacion_real": 19.626330472159115,
    "mediana_tramo": 558098,
    "vs_mediana": 14.143415672516296,
-   "monto_actual": 1016842635
+   "monto_actual": 1128992427
   },
   {
    "codigo": "13101",
@@ -3630,7 +3630,7 @@
    "variacion_real": 5.3523752086467535,
    "mediana_tramo": 152218,
    "vs_mediana": 1.037124387391767,
-   "monto_actual": 50592205724
+   "monto_actual": 56661392720
   },
   {
    "codigo": "13102",
@@ -3644,7 +3644,7 @@
    "variacion_real": -6.412629425081883,
    "mediana_tramo": 221878,
    "vs_mediana": 0.6492757281028313,
-   "monto_actual": 11118858430
+   "monto_actual": 12045062928
   },
   {
    "codigo": "13103",
@@ -3658,7 +3658,7 @@
    "variacion_real": 34.908038986439884,
    "mediana_tramo": 155203,
    "vs_mediana": 1.0751854023440268,
-   "monto_actual": 12882289241
+   "monto_actual": 14574627049
   },
   {
    "codigo": "13104",
@@ -3672,7 +3672,7 @@
    "variacion_real": 33.568687402723626,
    "mediana_tramo": 155203,
    "vs_mediana": 0.8771028910523637,
-   "monto_actual": 12144336682
+   "monto_actual": 13915434398
   },
   {
    "codigo": "13105",
@@ -3686,7 +3686,7 @@
    "variacion_real": 31.948173385073343,
    "mediana_tramo": 155203,
    "vs_mediana": 1.3853984781222013,
-   "monto_actual": 21053163018
+   "monto_actual": 23552800156
   },
   {
    "codigo": "13106",
@@ -3700,7 +3700,7 @@
    "variacion_real": 14.085138521760854,
    "mediana_tramo": 155203,
    "vs_mediana": 0.6717009336159739,
-   "monto_actual": 15608238101
+   "monto_actual": 17296820330
   },
   {
    "codigo": "13107",
@@ -3714,7 +3714,7 @@
    "variacion_real": 27.168633216088068,
    "mediana_tramo": 155203,
    "vs_mediana": 2.003891677351598,
-   "monto_actual": 22195148470
+   "monto_actual": 24818094623
   },
   {
    "codigo": "13108",
@@ -3728,7 +3728,7 @@
    "variacion_real": 42.116718268155,
    "mediana_tramo": 155203,
    "vs_mediana": 1.0445030057408684,
-   "monto_actual": 13456709652
+   "monto_actual": 15194291580
   },
   {
    "codigo": "13109",
@@ -3742,7 +3742,7 @@
    "variacion_real": -38.92307773490855,
    "mediana_tramo": 155203,
    "vs_mediana": 0.4549010006249879,
-   "monto_actual": 8789166113
+   "monto_actual": 9393873007
   },
   {
    "codigo": "13110",
@@ -3756,7 +3756,7 @@
    "variacion_real": 6.303252164994633,
    "mediana_tramo": 152218,
    "vs_mediana": 0.8648188781878622,
-   "monto_actual": 37699297980
+   "monto_actual": 41639701356
   },
   {
    "codigo": "13111",
@@ -3770,7 +3770,7 @@
    "variacion_real": -4.658973143563616,
    "mediana_tramo": 155203,
    "vs_mediana": 1.222766312506846,
-   "monto_actual": 15599973870
+   "monto_actual": 17200867459
   },
   {
    "codigo": "13112",
@@ -3784,7 +3784,7 @@
    "variacion_real": 11.184851694546705,
    "mediana_tramo": 155203,
    "vs_mediana": 0.9865530949788341,
-   "monto_actual": 20172310264
+   "monto_actual": 23084635240
   },
   {
    "codigo": "13113",
@@ -3798,7 +3798,7 @@
    "variacion_real": 5.290871921171725,
    "mediana_tramo": 221878,
    "vs_mediana": 0.6712021921957112,
-   "monto_actual": 11172486608
+   "monto_actual": 12219911192
   },
   {
    "codigo": "13114",
@@ -3812,7 +3812,7 @@
    "variacion_real": 5.543634601932768,
    "mediana_tramo": 152218,
    "vs_mediana": 1.65500137960031,
-   "monto_actual": 68091212060
+   "monto_actual": 76663724664
   },
   {
    "codigo": "13115",
@@ -3826,7 +3826,7 @@
    "variacion_real": 17.114256263627215,
    "mediana_tramo": 155203,
    "vs_mediana": 3.759618048620194,
-   "monto_actual": 45621609907
+   "monto_actual": 51201790486
   },
   {
    "codigo": "13116",
@@ -3840,7 +3840,7 @@
    "variacion_real": -1.397925525911603,
    "mediana_tramo": 221878,
    "vs_mediana": 0.8302039859742741,
-   "monto_actual": 11799343021
+   "monto_actual": 13148819511
   },
   {
    "codigo": "13117",
@@ -3854,7 +3854,7 @@
    "variacion_real": -0.38740317304372107,
    "mediana_tramo": 221878,
    "vs_mediana": 0.6520475216109755,
-   "monto_actual": 9171633797
+   "monto_actual": 10421227172
   },
   {
    "codigo": "13118",
@@ -3868,7 +3868,7 @@
    "variacion_real": 46.12750898338058,
    "mediana_tramo": 155203,
    "vs_mediana": 0.7815248416589885,
-   "monto_actual": 9437064405
+   "monto_actual": 10457906200
   },
   {
    "codigo": "13119",
@@ -3882,7 +3882,7 @@
    "variacion_real": 16.709266746305484,
    "mediana_tramo": 152218,
    "vs_mediana": 1.534365186771604,
-   "monto_actual": 91816736653
+   "monto_actual": 101759182940
   },
   {
    "codigo": "13120",
@@ -3896,7 +3896,7 @@
    "variacion_real": -5.538540462191143,
    "mediana_tramo": 155203,
    "vs_mediana": 0.6963009735636554,
-   "monto_actual": 25671347043
+   "monto_actual": 28351148026
   },
   {
    "codigo": "13121",
@@ -3910,7 +3910,7 @@
    "variacion_real": 16.327813791646072,
    "mediana_tramo": 221878,
    "vs_mediana": 0.8470600960888416,
-   "monto_actual": 12472665288
+   "monto_actual": 13694590785
   },
   {
    "codigo": "13122",
@@ -3924,7 +3924,7 @@
    "variacion_real": 24.885977785137502,
    "mediana_tramo": 155203,
    "vs_mediana": 0.9781254228333215,
-   "monto_actual": 30645215854
+   "monto_actual": 33882464449
   },
   {
    "codigo": "13123",
@@ -3938,7 +3938,7 @@
    "variacion_real": 20.236046845026536,
    "mediana_tramo": 155203,
    "vs_mediana": 2.0521639401300233,
-   "monto_actual": 32180671248
+   "monto_actual": 35956574833
   },
   {
    "codigo": "13124",
@@ -3952,7 +3952,7 @@
    "variacion_real": 14.14044512445809,
    "mediana_tramo": 155203,
    "vs_mediana": 1.4533417524145795,
-   "monto_actual": 33968259057
+   "monto_actual": 38006347549
   },
   {
    "codigo": "13125",
@@ -3966,7 +3966,7 @@
    "variacion_real": 18.047150075815765,
    "mediana_tramo": 155203,
    "vs_mediana": 1.2368059895749437,
-   "monto_actual": 25537005832
+   "monto_actual": 28253774062
   },
   {
    "codigo": "13126",
@@ -3980,7 +3980,7 @@
    "variacion_real": 52.43690167543071,
    "mediana_tramo": 155203,
    "vs_mediana": 0.8977597082530622,
-   "monto_actual": 11681766734
+   "monto_actual": 12963005048
   },
   {
    "codigo": "13127",
@@ -3994,7 +3994,7 @@
    "variacion_real": 31.912485054489714,
    "mediana_tramo": 155203,
    "vs_mediana": 1.159558771415501,
-   "monto_actual": 21598850528
+   "monto_actual": 23789566207
   },
   {
    "codigo": "13128",
@@ -4008,7 +4008,7 @@
    "variacion_real": 12.232804249300688,
    "mediana_tramo": 155203,
    "vs_mediana": 0.9581773548191723,
-   "monto_actual": 16774448153
+   "monto_actual": 18706357685
   },
   {
    "codigo": "13129",
@@ -4022,7 +4022,7 @@
    "variacion_real": 23.79918820156528,
    "mediana_tramo": 221878,
    "vs_mediana": 0.6418166740280695,
-   "monto_actual": 9690026701
+   "monto_actual": 10460714289
   },
   {
    "codigo": "13130",
@@ -4036,7 +4036,7 @@
    "variacion_real": 17.52017332614937,
    "mediana_tramo": 155203,
    "vs_mediana": 0.4021571747968789,
-   "monto_actual": 12789930522
+   "monto_actual": 13659504084
   },
   {
    "codigo": "13131",
@@ -4050,7 +4050,7 @@
    "variacion_real": 10.839492742864731,
    "mediana_tramo": 221878,
    "vs_mediana": 0.6964142456665374,
-   "monto_actual": 10461947797
+   "monto_actual": 11547068214
   },
   {
    "codigo": "13132",
@@ -4064,7 +4064,7 @@
    "variacion_real": 14.760182722375891,
    "mediana_tramo": 221878,
    "vs_mediana": 2.7923002731230677,
-   "monto_actual": 39467700585
+   "monto_actual": 43195924517
   },
   {
    "codigo": "13201",
@@ -4078,7 +4078,7 @@
    "variacion_real": 2.3771316307327206,
    "mediana_tramo": 152218,
    "vs_mediana": 0.7427242507456411,
-   "monto_actual": 47633500941
+   "monto_actual": 51462283903
   },
   {
    "codigo": "13202",
@@ -4092,7 +4092,7 @@
    "variacion_real": -0.6497153626993102,
    "mediana_tramo": 296386,
    "vs_mediana": 0.4916426551861424,
-   "monto_actual": 3545266877
+   "monto_actual": 3773891866
   },
   {
    "codigo": "13203",
@@ -4106,7 +4106,7 @@
    "variacion_real": -3.3599175942361725,
    "mediana_tramo": 296386,
    "vs_mediana": 0.5355246199213188,
-   "monto_actual": 3567978725
+   "monto_actual": 3914696024
   },
   {
    "codigo": "13301",
@@ -4120,7 +4120,7 @@
    "variacion_real": 28.902659391749896,
    "mediana_tramo": 155203,
    "vs_mediana": 1.208694419566632,
-   "monto_actual": 23847723411
+   "monto_actual": 26241494035
   },
   {
    "codigo": "13302",
@@ -4134,7 +4134,7 @@
    "variacion_real": -2.859254367496067,
    "mediana_tramo": 155203,
    "vs_mediana": 0.668717743858044,
-   "monto_actual": 11689284694
+   "monto_actual": 13033218809
   },
   {
    "codigo": "13303",
@@ -4148,7 +4148,7 @@
    "variacion_real": 21.821944193544283,
    "mediana_tramo": 296386,
    "vs_mediana": 0.31362480009177224,
-   "monto_actual": 2204446760
+   "monto_actual": 2349018753
   },
   {
    "codigo": "13401",
@@ -4162,7 +4162,7 @@
    "variacion_real": 8.689915768679235,
    "mediana_tramo": 152218,
    "vs_mediana": 0.8734643734643734,
-   "monto_actual": 30182917417
+   "monto_actual": 33193146081
   },
   {
    "codigo": "13402",
@@ -4176,7 +4176,7 @@
    "variacion_real": 5.700708035476265,
    "mediana_tramo": 155203,
    "vs_mediana": 0.5447446247817375,
-   "monto_actual": 8312355546
+   "monto_actual": 9260980574
   },
   {
    "codigo": "13403",
@@ -4190,7 +4190,7 @@
    "variacion_real": 64.79798416619803,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7764806704770131,
-   "monto_actual": 3388730816
+   "monto_actual": 3659624228
   },
   {
    "codigo": "13404",
@@ -4204,7 +4204,7 @@
    "variacion_real": 14.024936201038107,
    "mediana_tramo": 221878,
    "vs_mediana": 1.3749222545723325,
-   "monto_actual": 18221263938
+   "monto_actual": 20132341981
   },
   {
    "codigo": "13501",
@@ -4218,7 +4218,7 @@
    "variacion_real": 19.31154638005148,
    "mediana_tramo": 155203,
    "vs_mediana": 0.7300116621457059,
-   "monto_actual": 11582979407
+   "monto_actual": 12991826146
   },
   {
    "codigo": "13502",
@@ -4232,7 +4232,7 @@
    "variacion_real": 31.690613409207245,
    "mediana_tramo": 558098,
    "vs_mediana": 1.8121781479238412,
-   "monto_actual": 7357132580
+   "monto_actual": 7984972141
   },
   {
    "codigo": "13503",
@@ -4246,7 +4246,7 @@
    "variacion_real": -19.327215872127045,
    "mediana_tramo": 221878,
    "vs_mediana": 0.773163630463588,
-   "monto_actual": 4610397839
+   "monto_actual": 5027566169
   },
   {
    "codigo": "13504",
@@ -4260,7 +4260,7 @@
    "variacion_real": 40.302580686860146,
    "mediana_tramo": 296386,
    "vs_mediana": 0.6545349645394857,
-   "monto_actual": 1766619292
+   "monto_actual": 1965476722
   },
   {
    "codigo": "13505",
@@ -4274,7 +4274,7 @@
    "variacion_real": 7.524285102013972,
    "mediana_tramo": 296386,
    "vs_mediana": 1.4725999203741067,
-   "monto_actual": 3360351205
+   "monto_actual": 3693919107
   },
   {
    "codigo": "13601",
@@ -4288,7 +4288,7 @@
    "variacion_real": 1.9874782312965245,
    "mediana_tramo": 221878,
    "vs_mediana": 0.48158447435076934,
-   "monto_actual": 4611437265
+   "monto_actual": 4821110501
   },
   {
    "codigo": "13602",
@@ -4302,7 +4302,7 @@
    "variacion_real": 23.391309179458442,
    "mediana_tramo": 221878,
    "vs_mediana": 0.49644399174321024,
-   "monto_actual": 3747686244
+   "monto_actual": 4113494870
   },
   {
    "codigo": "13603",
@@ -4316,7 +4316,7 @@
    "variacion_real": 1.0726469626941348,
    "mediana_tramo": 221878,
    "vs_mediana": 0.3795734592884378,
-   "monto_actual": 2939952815
+   "monto_actual": 3251375562
   },
   {
    "codigo": "13604",
@@ -4330,7 +4330,7 @@
    "variacion_real": 31.978363741106296,
    "mediana_tramo": 221878,
    "vs_mediana": 0.8023643623973535,
-   "monto_actual": 10057685833
+   "monto_actual": 11190767441
   },
   {
    "codigo": "13605",
@@ -4344,7 +4344,7 @@
    "variacion_real": 11.792004579027648,
    "mediana_tramo": 221878,
    "vs_mediana": 0.7164793264767124,
-   "monto_actual": 11309128035
+   "monto_actual": 12608140188
   },
   {
    "codigo": "14101",
@@ -4358,7 +4358,7 @@
    "variacion_real": 2.48601420294543,
    "mediana_tramo": 155203,
    "vs_mediana": 1.1352357879680162,
-   "monto_actual": 24674960623
+   "monto_actual": 25879255389
   },
   {
    "codigo": "14102",
@@ -4372,7 +4372,7 @@
    "variacion_real": -13.755280727838793,
    "mediana_tramo": 558098,
    "vs_mediana": 0.612345860404445,
-   "monto_actual": 1120884421
+   "monto_actual": 1304163188
   },
   {
    "codigo": "14103",
@@ -4386,7 +4386,7 @@
    "variacion_real": -8.587457422672173,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8290337600291512,
-   "monto_actual": 3181890459
+   "monto_actual": 3491372296
   },
   {
    "codigo": "14104",
@@ -4400,7 +4400,7 @@
    "variacion_real": -17.632733931236842,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7774321324219092,
-   "monto_actual": 4265142488
+   "monto_actual": 4747510588
   },
   {
    "codigo": "14105",
@@ -4414,7 +4414,7 @@
    "variacion_real": 12.840593732619565,
    "mediana_tramo": 558098,
    "vs_mediana": 0.7479904962927658,
-   "monto_actual": 2114752023
+   "monto_actual": 2323817335
   },
   {
    "codigo": "14106",
@@ -4428,7 +4428,7 @@
    "variacion_real": 19.387565020040643,
    "mediana_tramo": 296386,
    "vs_mediana": 1.073650577287726,
-   "monto_actual": 5095322719
+   "monto_actual": 5655413976
   },
   {
    "codigo": "14107",
@@ -4442,7 +4442,7 @@
    "variacion_real": -5.35559143502653,
    "mediana_tramo": 296386,
    "vs_mediana": 0.9601263217560884,
-   "monto_actual": 4517939693
+   "monto_actual": 5005467504
   },
   {
    "codigo": "14108",
@@ -4456,7 +4456,7 @@
    "variacion_real": 30.935065331118317,
    "mediana_tramo": 221878,
    "vs_mediana": 0.9673559343422962,
-   "monto_actual": 4622125106
+   "monto_actual": 5255740379
   },
   {
    "codigo": "14201",
@@ -4470,7 +4470,7 @@
    "variacion_real": 15.853421178495953,
    "mediana_tramo": 221878,
    "vs_mediana": 1.436041428172239,
-   "monto_actual": 8287961337
+   "monto_actual": 9223413200
   },
   {
    "codigo": "14202",
@@ -4484,7 +4484,7 @@
    "variacion_real": 27.44745622429148,
    "mediana_tramo": 296386,
    "vs_mediana": 1.4930259863826227,
-   "monto_actual": 3873760512
+   "monto_actual": 4400671227
   },
   {
    "codigo": "14203",
@@ -4498,7 +4498,7 @@
    "variacion_real": 14.597922590843272,
    "mediana_tramo": 296386,
    "vs_mediana": 2.5168159089835553,
-   "monto_actual": 5443386374
+   "monto_actual": 5953316996
   },
   {
    "codigo": "14204",
@@ -4512,7 +4512,7 @@
    "variacion_real": 16.953939024168683,
    "mediana_tramo": 221878,
    "vs_mediana": 1.3981016594705198,
-   "monto_actual": 7757502091
+   "monto_actual": 8566662557
   },
   {
    "codigo": "15101",
@@ -4526,7 +4526,7 @@
    "variacion_real": 12.70367181569776,
    "mediana_tramo": 155203,
    "vs_mediana": 0.9456260510428278,
-   "monto_actual": 25246618590
+   "monto_actual": 28209224931
   },
   {
    "codigo": "15102",
@@ -4540,7 +4540,7 @@
    "variacion_real": 21.285286498259516,
    "mediana_tramo": 558098,
    "vs_mediana": 5.645435031123566,
-   "monto_actual": 1405165239
+   "monto_actual": 1556202999
   },
   {
    "codigo": "15201",
@@ -4554,7 +4554,7 @@
    "variacion_real": 50.55701299350632,
    "mediana_tramo": 558098,
    "vs_mediana": 2.7874190554347087,
-   "monto_actual": 1932796922
+   "monto_actual": 2378039452
   },
   {
    "codigo": "15202",
@@ -4568,7 +4568,7 @@
    "variacion_real": 5.265431307458046,
    "mediana_tramo": 558098,
    "vs_mediana": 5.554651691996746,
-   "monto_actual": 1077514136
+   "monto_actual": 1131526278
   },
   {
    "codigo": "16101",
@@ -4582,7 +4582,7 @@
    "variacion_real": 4.4222350800267485,
    "mediana_tramo": 155203,
    "vs_mediana": 0.8106930922727009,
-   "monto_actual": 14881919488
+   "monto_actual": 16785197385
   },
   {
    "codigo": "16102",
@@ -4596,7 +4596,7 @@
    "variacion_real": 30.59074273907956,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0654821752714365,
-   "monto_actual": 3971646805
+   "monto_actual": 4502634717
   },
   {
    "codigo": "16103",
@@ -4610,7 +4610,7 @@
    "variacion_real": 7.354821944988155,
    "mediana_tramo": 221878,
    "vs_mediana": 1.211724461190384,
-   "monto_actual": 6184807680
+   "monto_actual": 6931849657
   },
   {
    "codigo": "16104",
@@ -4624,7 +4624,7 @@
    "variacion_real": 30.958691635217917,
    "mediana_tramo": 296386,
    "vs_mediana": 1.1734933498883213,
-   "monto_actual": 2829764289
+   "monto_actual": 3091404078
   },
   {
    "codigo": "16105",
@@ -4638,7 +4638,7 @@
    "variacion_real": 14.425501203191725,
    "mediana_tramo": 558098,
    "vs_mediana": 0.4614386720611792,
-   "monto_actual": 1291783413
+   "monto_actual": 1506457564
   },
   {
    "codigo": "16106",
@@ -4652,7 +4652,7 @@
    "variacion_real": -0.6520362602513874,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7730898220563724,
-   "monto_actual": 2269709599
+   "monto_actual": 2535175607
   },
   {
    "codigo": "16107",
@@ -4666,7 +4666,7 @@
    "variacion_real": -14.857339809611492,
    "mediana_tramo": 296386,
    "vs_mediana": 1.0182194840512035,
-   "monto_actual": 5301284418
+   "monto_actual": 6294247326
   },
   {
    "codigo": "16108",
@@ -4680,7 +4680,7 @@
    "variacion_real": -4.046909495236061,
    "mediana_tramo": 296386,
    "vs_mediana": 0.7975680362770171,
-   "monto_actual": 2166062757
+   "monto_actual": 2404614087
   },
   {
    "codigo": "16109",
@@ -4694,7 +4694,7 @@
    "variacion_real": 39.811892105792566,
    "mediana_tramo": 296386,
    "vs_mediana": 1.3037964006397063,
-   "monto_actual": 8920890670
+   "monto_actual": 9927222395
   },
   {
    "codigo": "16201",
@@ -4708,7 +4708,7 @@
    "variacion_real": -37.90668485756693,
    "mediana_tramo": 296386,
    "vs_mediana": 0.4304218147955706,
-   "monto_actual": 882723053
+   "monto_actual": 1097235628
   },
   {
    "codigo": "16202",
@@ -4722,7 +4722,7 @@
    "variacion_real": -0.3834507058670056,
    "mediana_tramo": 558098,
    "vs_mediana": 0.8454017036434461,
-   "monto_actual": 3078925709
+   "monto_actual": 3238959689
   },
   {
    "codigo": "16203",
@@ -4736,7 +4736,7 @@
    "variacion_real": 4.837861380264896,
    "mediana_tramo": 296386,
    "vs_mediana": 1.2841362277570465,
-   "monto_actual": 4484396113
+   "monto_actual": 5384945347
   },
   {
    "codigo": "16204",
@@ -4750,7 +4750,7 @@
    "variacion_real": 53.15588464788743,
    "mediana_tramo": 558098,
    "vs_mediana": 1.1449154091216955,
-   "monto_actual": 1651451588
+   "monto_actual": 1785013166
   },
   {
    "codigo": "16205",
@@ -4764,7 +4764,7 @@
    "variacion_real": -27.776987932747144,
    "mediana_tramo": 558098,
    "vs_mediana": 0.5388193471397497,
-   "monto_actual": 1297723373
+   "monto_actual": 1383376249
   },
   {
    "codigo": "16206",
@@ -4778,7 +4778,7 @@
    "variacion_real": 3.364908858162874,
    "mediana_tramo": 558098,
    "vs_mediana": 1.1545051227562184,
-   "monto_actual": 2342907807
+   "monto_actual": 2662687734
   },
   {
    "codigo": "16207",
@@ -4792,7 +4792,7 @@
    "variacion_real": -37.40162651038441,
    "mediana_tramo": 558098,
    "vs_mediana": 0.3562618034825425,
-   "monto_actual": 1432369151
+   "monto_actual": 1527340903
   },
   {
    "codigo": "16301",
@@ -4806,7 +4806,7 @@
    "variacion_real": 0.005597378224853067,
    "mediana_tramo": 221878,
    "vs_mediana": 0.8031485771459992,
-   "monto_actual": 8133015456
+   "monto_actual": 9119787979
   },
   {
    "codigo": "16302",
@@ -4820,7 +4820,7 @@
    "variacion_real": 42.185085866838065,
    "mediana_tramo": 296386,
    "vs_mediana": 0.8587888766675889,
-   "monto_actual": 5316899513
+   "monto_actual": 5996151766
   },
   {
    "codigo": "16303",
@@ -4834,7 +4834,7 @@
    "variacion_real": 36.43887993727923,
    "mediana_tramo": 296386,
    "vs_mediana": 1.2929220678439601,
-   "monto_actual": 2806019483
+   "monto_actual": 3165800847
   },
   {
    "codigo": "16304",
@@ -4848,7 +4848,7 @@
    "variacion_real": 10.114206400437165,
    "mediana_tramo": 558098,
    "vs_mediana": 0.5137466896494881,
-   "monto_actual": 1034062105
+   "monto_actual": 1081830947
   },
   {
    "codigo": "16305",
@@ -4862,7 +4862,7 @@
    "variacion_real": -16.574354470668474,
    "mediana_tramo": 296386,
    "vs_mediana": 0.734616344901581,
-   "monto_actual": 1418491999
+   "monto_actual": 1589727621
   }
  ]
 }

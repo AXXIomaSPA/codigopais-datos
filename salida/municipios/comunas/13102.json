@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 10002587758,
-   "monto_real": 13645196800,
+   "monto_real": 13733552992,
    "facturas": 11976,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 11118858430,
+   "monto": 12045062928,
    "monto_real": null,
-   "facturas": 7555,
+   "facturas": 8397,
    "parcial": true,
    "incompleto": false
   }
@@ -231,73 +231,73 @@
  "rubros_2026": [
   {
    "rubro": "Construccion",
-   "monto": 2234004319,
-   "facturas": 118
+   "monto": 2255273743,
+   "facturas": 128
   },
   {
    "rubro": "Suministro de electricidad; gas; vapor y aire acondicionado",
-   "monto": 1595942852,
-   "facturas": 207
+   "monto": 1779146919,
+   "facturas": 237
   },
   {
    "rubro": "Sin rubro informado",
-   "monto": 1440138162,
-   "facturas": 409
+   "monto": 1580766746,
+   "facturas": 463
   },
   {
    "rubro": "Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion",
-   "monto": 1437302786,
-   "facturas": 111
-  },
-  {
-   "rubro": "Actividades de servicios administrativos y de apoyo",
-   "monto": 1217305585,
-   "facturas": 95
+   "monto": 1570612624,
+   "facturas": 121
   },
   {
    "rubro": "Informacion y comunicaciones",
-   "monto": 927612279,
-   "facturas": 244
+   "monto": 1241078815,
+   "facturas": 270
+  },
+  {
+   "rubro": "Actividades de servicios administrativos y de apoyo",
+   "monto": 1238478641,
+   "facturas": 109
   },
   {
    "rubro": "Transporte y almacenamiento",
-   "monto": 852150836,
-   "facturas": 89
+   "monto": 861937156,
+   "facturas": 99
   },
   {
    "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 563643610,
-   "facturas": 1255
+   "monto": 602594674,
+   "facturas": 1375
   },
   {
    "rubro": "Administracion publica y defensa; planes de seguridad social de afiliacion obligatoria",
-   "monto": 384924781,
-   "facturas": 4470
+   "monto": 426061986,
+   "facturas": 4984
   },
   {
    "rubro": "Industria manufacturera",
-   "monto": 247415186,
-   "facturas": 361
+   "monto": 261420139,
+   "facturas": 390
   },
   {
    "rubro": "Actividades financieras y de seguros",
-   "monto": 64398916,
-   "facturas": 44
+   "monto": 70598062,
+   "facturas": 49
   },
   {
    "rubro": "Actividades profesionales; cientificas y tecnicas",
-   "monto": 53004206,
-   "facturas": 27
+   "monto": 53621567,
+   "facturas": 33
   },
   {
    "rubro": "Actividades de atencion de la salud humana y de asistencia social",
-   "monto": 41982264,
-   "facturas": 46
+   "monto": 43058874,
+   "facturas": 57
   },
   {
    "rubro": "Otras actividades de servicios",
-   "monto": 22472550,
-   "facturas": 17
+   "monto": 23543550,
+   "facturas": 19
   },
   {
    "rubro": "Actividades artisticas; de entretenimiento y recreativas",
@@ -321,8 +321,8 @@
   },
   {
    "rubro": "Enseñanza",
-   "monto": 4254328,
-   "facturas": 31
+   "monto": 4563662,
+   "facturas": 32
   }
  ],
  "mediana_tramo": 221878,

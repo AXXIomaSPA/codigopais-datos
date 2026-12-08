@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 403571041,
-   "monto_real": 550538162,
+   "monto_real": 554103039,
    "facturas": 584,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 612964179,
+   "monto": 641183679,
    "monto_real": null,
-   "facturas": 323,
+   "facturas": 355,
    "parcial": true,
    "incompleto": false
   }
@@ -196,13 +196,13 @@
  "rubros_2026": [
   {
    "rubro": "Sin rubro informado",
-   "monto": 364990851,
-   "facturas": 78
+   "monto": 385197643,
+   "facturas": 95
   },
   {
    "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 94513290,
-   "facturas": 117
+   "monto": 100229311,
+   "facturas": 123
   },
   {
    "rubro": "Suministro de electricidad; gas; vapor y aire acondicionado",
@@ -211,13 +211,13 @@
   },
   {
    "rubro": "Transporte y almacenamiento",
-   "monto": 32027224,
-   "facturas": 31
+   "monto": 32351544,
+   "facturas": 37
   },
   {
    "rubro": "Informacion y comunicaciones",
-   "monto": 27081604,
-   "facturas": 21
+   "monto": 28833226,
+   "facturas": 23
   },
   {
    "rubro": "Actividades de alojamiento y de servicio de comidas",
@@ -241,8 +241,8 @@
   },
   {
    "rubro": "Industria manufacturera",
-   "monto": 3151190,
-   "facturas": 8
+   "monto": 3371935,
+   "facturas": 9
   },
   {
    "rubro": "Agricultura; ganaderia; silvicultura y pesca",

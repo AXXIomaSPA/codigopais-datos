@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 1857897560,
-   "monto_real": 2534481921,
+   "monto_real": 2550893350,
    "facturas": 1553,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 2363101584,
+   "monto": 2547058043,
    "monto_real": null,
-   "facturas": 2679,
+   "facturas": 2943,
    "parcial": true,
    "incompleto": false
   }

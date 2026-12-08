@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 707921553,
-   "monto_real": 965722985,
+   "monto_real": 971976292,
    "facturas": 574,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 1091293642,
+   "monto": 1221622837,
    "monto_real": null,
-   "facturas": 699,
+   "facturas": 768,
    "parcial": true,
    "incompleto": false
   }
@@ -216,28 +216,28 @@
  "rubros_2026": [
   {
    "rubro": "Industria manufacturera",
-   "monto": 393481184,
-   "facturas": 42
+   "monto": 449769446,
+   "facturas": 47
   },
   {
    "rubro": "Sin rubro informado",
-   "monto": 295510061,
-   "facturas": 230
+   "monto": 345302452,
+   "facturas": 260
   },
   {
    "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 170132389,
-   "facturas": 192
+   "monto": 174920778,
+   "facturas": 205
   },
   {
    "rubro": "Construccion",
-   "monto": 93951400,
-   "facturas": 10
+   "monto": 103335740,
+   "facturas": 11
   },
   {
    "rubro": "Actividades de servicios administrativos y de apoyo",
-   "monto": 57290436,
-   "facturas": 6
+   "monto": 66179289,
+   "facturas": 7
   },
   {
    "rubro": "Transporte y almacenamiento",
@@ -246,13 +246,13 @@
   },
   {
    "rubro": "Actividades profesionales; cientificas y tecnicas",
-   "monto": 13605687,
-   "facturas": 11
+   "monto": 13950787,
+   "facturas": 12
   },
   {
    "rubro": "Informacion y comunicaciones",
-   "monto": 7749680,
-   "facturas": 15
+   "monto": 8344680,
+   "facturas": 16
   },
   {
    "rubro": "Actividades inmobiliarias",
@@ -276,8 +276,8 @@
   },
   {
    "rubro": "Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion",
-   "monto": 3448157,
-   "facturas": 164
+   "monto": 3695017,
+   "facturas": 181
   },
   {
    "rubro": "Suministro de electricidad; gas; vapor y aire acondicionado",

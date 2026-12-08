@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 1223118234,
-   "monto_real": 1668537124,
+   "monto_real": 1679341335,
    "facturas": 1070,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 1651451588,
+   "monto": 1785013166,
    "monto_real": null,
-   "facturas": 1177,
+   "facturas": 1327,
    "parcial": true,
    "incompleto": false
   }
@@ -211,43 +211,43 @@
  "rubros_2026": [
   {
    "rubro": "Construccion",
-   "monto": 723727706,
-   "facturas": 36
+   "monto": 765679106,
+   "facturas": 39
   },
   {
    "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 394318442,
-   "facturas": 380
+   "monto": 434104271,
+   "facturas": 421
   },
   {
    "rubro": "Sin rubro informado",
-   "monto": 188595539,
-   "facturas": 100
+   "monto": 205755817,
+   "facturas": 112
   },
   {
    "rubro": "Suministro de electricidad; gas; vapor y aire acondicionado",
-   "monto": 108208634,
-   "facturas": 84
+   "monto": 110263441,
+   "facturas": 93
   },
   {
    "rubro": "Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion",
-   "monto": 81271568,
-   "facturas": 159
+   "monto": 89830168,
+   "facturas": 177
   },
   {
    "rubro": "Informacion y comunicaciones",
-   "monto": 56470539,
-   "facturas": 236
-  },
-  {
-   "rubro": "Actividades financieras y de seguros",
-   "monto": 26510961,
-   "facturas": 50
+   "monto": 59524902,
+   "facturas": 255
   },
   {
    "rubro": "Enseñanza",
-   "monto": 24050000,
-   "facturas": 3
+   "monto": 30050000,
+   "facturas": 4
+  },
+  {
+   "rubro": "Actividades financieras y de seguros",
+   "monto": 29711648,
+   "facturas": 60
   },
   {
    "rubro": "Industria manufacturera",
@@ -255,24 +255,24 @@
    "facturas": 16
   },
   {
+   "rubro": "Agricultura; ganaderia; silvicultura y pesca",
+   "monto": 12143237,
+   "facturas": 94
+  },
+  {
+   "rubro": "Actividades profesionales; cientificas y tecnicas",
+   "monto": 10871451,
+   "facturas": 11
+  },
+  {
    "rubro": "Transporte y almacenamiento",
-   "monto": 9971902,
-   "facturas": 24
+   "monto": 10082783,
+   "facturas": 26
   },
   {
    "rubro": "Otras actividades de servicios",
    "monto": 9523291,
    "facturas": 4
-  },
-  {
-   "rubro": "Actividades profesionales; cientificas y tecnicas",
-   "monto": 5673902,
-   "facturas": 9
-  },
-  {
-   "rubro": "Agricultura; ganaderia; silvicultura y pesca",
-   "monto": 5656053,
-   "facturas": 61
   },
   {
    "rubro": "Actividades de servicios administrativos y de apoyo",

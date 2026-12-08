@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 637127890,
-   "monto_real": 869148630,
+   "monto_real": 874776593,
    "facturas": 692,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 487575447,
+   "monto": 609247675,
    "monto_real": null,
-   "facturas": 345,
+   "facturas": 406,
    "parcial": true,
    "incompleto": false
   }
@@ -211,48 +211,48 @@
  "rubros_2026": [
   {
    "rubro": "Sin rubro informado",
-   "monto": 170625487,
-   "facturas": 60
+   "monto": 221879635,
+   "facturas": 80
   },
   {
    "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 99583734,
-   "facturas": 69
+   "monto": 114303586,
+   "facturas": 85
   },
   {
    "rubro": "Construccion",
-   "monto": 48488824,
-   "facturas": 3
-  },
-  {
-   "rubro": "Explotacion de minas y canteras",
-   "monto": 44036801,
-   "facturas": 79
+   "monto": 74972062,
+   "facturas": 4
   },
   {
    "rubro": "Industria manufacturera",
-   "monto": 36500167,
-   "facturas": 15
+   "monto": 50500167,
+   "facturas": 17
+  },
+  {
+   "rubro": "Explotacion de minas y canteras",
+   "monto": 50123859,
+   "facturas": 89
   },
   {
    "rubro": "Actividades financieras y de seguros",
-   "monto": 34667239,
-   "facturas": 22
+   "monto": 36051318,
+   "facturas": 26
   },
   {
    "rubro": "Informacion y comunicaciones",
-   "monto": 25402340,
-   "facturas": 61
+   "monto": 27100374,
+   "facturas": 67
+  },
+  {
+   "rubro": "Actividades profesionales; cientificas y tecnicas",
+   "monto": 11387488,
+   "facturas": 10
   },
   {
    "rubro": "Transporte y almacenamiento",
    "monto": 6902994,
    "facturas": 16
-  },
-  {
-   "rubro": "Actividades profesionales; cientificas y tecnicas",
-   "monto": 5341669,
-   "facturas": 8
   },
   {
    "rubro": "Enseñanza",

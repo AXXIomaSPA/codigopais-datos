@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 1193195101,
-   "monto_real": 1627716984,
+   "monto_real": 1638256874,
    "facturas": 2720,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 1034062105,
+   "monto": 1081830947,
    "monto_real": null,
-   "facturas": 1765,
+   "facturas": 1934,
    "parcial": true,
    "incompleto": false
   }
@@ -226,48 +226,48 @@
  "rubros_2026": [
   {
    "rubro": "Sin rubro informado",
-   "monto": 260353316,
-   "facturas": 359
+   "monto": 269629616,
+   "facturas": 400
   },
   {
    "rubro": "Construccion",
-   "monto": 195575976,
-   "facturas": 54
-  },
-  {
-   "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 176099120,
-   "facturas": 694
-  },
-  {
-   "rubro": "Informacion y comunicaciones",
-   "monto": 83036740,
-   "facturas": 80
-  },
-  {
-   "rubro": "Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion",
-   "monto": 71030350,
-   "facturas": 165
-  },
-  {
-   "rubro": "Industria manufacturera",
-   "monto": 61441563,
-   "facturas": 189
-  },
-  {
-   "rubro": "Actividades de atencion de la salud humana y de asistencia social",
-   "monto": 54580206,
-   "facturas": 24
-  },
-  {
-   "rubro": "Transporte y almacenamiento",
-   "monto": 28403252,
+   "monto": 201062156,
    "facturas": 56
   },
   {
+   "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
+   "monto": 184308114,
+   "facturas": 764
+  },
+  {
+   "rubro": "Informacion y comunicaciones",
+   "monto": 88900939,
+   "facturas": 87
+  },
+  {
+   "rubro": "Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion",
+   "monto": 72981925,
+   "facturas": 182
+  },
+  {
+   "rubro": "Industria manufacturera",
+   "monto": 63588267,
+   "facturas": 204
+  },
+  {
+   "rubro": "Actividades de atencion de la salud humana y de asistencia social",
+   "monto": 62035967,
+   "facturas": 27
+  },
+  {
+   "rubro": "Transporte y almacenamiento",
+   "monto": 32401142,
+   "facturas": 60
+  },
+  {
    "rubro": "Suministro de electricidad; gas; vapor y aire acondicionado",
-   "monto": 27498321,
-   "facturas": 29
+   "monto": 29244720,
+   "facturas": 30
   },
   {
    "rubro": "Actividades artisticas; de entretenimiento y recreativas",
@@ -276,18 +276,18 @@
   },
   {
    "rubro": "Actividades financieras y de seguros",
-   "monto": 26493893,
-   "facturas": 33
+   "monto": 26967523,
+   "facturas": 37
   },
   {
    "rubro": "Actividades de servicios administrativos y de apoyo",
-   "monto": 7959293,
-   "facturas": 21
+   "monto": 8093882,
+   "facturas": 22
   },
   {
    "rubro": "Actividades profesionales; cientificas y tecnicas",
-   "monto": 5681994,
-   "facturas": 18
+   "monto": 5951172,
+   "facturas": 20
   },
   {
    "rubro": "Otras actividades de servicios",
@@ -296,8 +296,8 @@
   },
   {
    "rubro": "Agricultura; ganaderia; silvicultura y pesca",
-   "monto": 2481308,
-   "facturas": 24
+   "monto": 3238751,
+   "facturas": 26
   },
   {
    "rubro": "Enseñanza",

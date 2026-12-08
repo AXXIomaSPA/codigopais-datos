@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 546055538,
-   "monto_real": 744910763,
+   "monto_real": 749734254,
    "facturas": 714,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 1766619292,
+   "monto": 1965476722,
    "monto_real": null,
-   "facturas": 1216,
+   "facturas": 1357,
    "parcial": true,
    "incompleto": false
   }
@@ -215,54 +215,54 @@
  ],
  "rubros_2026": [
   {
+   "rubro": "Construccion",
+   "monto": 392615305,
+   "facturas": 125
+  },
+  {
    "rubro": "Sin rubro informado",
-   "monto": 361433234,
-   "facturas": 183
+   "monto": 385008569,
+   "facturas": 203
   },
   {
    "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 306386595,
-   "facturas": 304
-  },
-  {
-   "rubro": "Construccion",
-   "monto": 304727198,
-   "facturas": 117
+   "monto": 326560242,
+   "facturas": 347
   },
   {
    "rubro": "Actividades de servicios administrativos y de apoyo",
-   "monto": 197588201,
-   "facturas": 37
+   "monto": 198704001,
+   "facturas": 40
   },
   {
    "rubro": "Informacion y comunicaciones",
-   "monto": 166118584,
-   "facturas": 61
-  },
-  {
-   "rubro": "Actividades financieras y de seguros",
-   "monto": 98965065,
-   "facturas": 58
+   "monto": 185020285,
+   "facturas": 66
   },
   {
    "rubro": "Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion",
-   "monto": 83490760,
-   "facturas": 196
+   "monto": 117358137,
+   "facturas": 224
+  },
+  {
+   "rubro": "Actividades financieras y de seguros",
+   "monto": 107867729,
+   "facturas": 64
   },
   {
    "rubro": "Industria manufacturera",
-   "monto": 79241073,
-   "facturas": 56
+   "monto": 80439865,
+   "facturas": 63
   },
   {
    "rubro": "Transporte y almacenamiento",
-   "monto": 72983866,
-   "facturas": 86
+   "monto": 73217740,
+   "facturas": 95
   },
   {
    "rubro": "Actividades profesionales; cientificas y tecnicas",
-   "monto": 34496621,
-   "facturas": 17
+   "monto": 36346331,
+   "facturas": 19
   },
   {
    "rubro": "Actividades artisticas; de entretenimiento y recreativas",
@@ -271,13 +271,13 @@
   },
   {
    "rubro": "Suministro de electricidad; gas; vapor y aire acondicionado",
-   "monto": 14310985,
-   "facturas": 67
+   "monto": 15111408,
+   "facturas": 73
   },
   {
    "rubro": "Otras actividades de servicios",
-   "monto": 13784430,
-   "facturas": 14
+   "monto": 14134430,
+   "facturas": 18
   },
   {
    "rubro": "Explotacion de minas y canteras",

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T04:23:04Z",
+ "generado": "2026-12-08T03:18:14Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -69,7 +69,7 @@
   {
    "anio": 2020,
    "monto": 2952016508,
-   "monto_real": 4027042520,
+   "monto_real": 4053118665,
    "facturas": 2359,
    "parcial": false,
    "incompleto": false
@@ -116,9 +116,9 @@
   },
   {
    "anio": 2026,
-   "monto": 2269709599,
+   "monto": 2535175607,
    "monto_real": null,
-   "facturas": 1657,
+   "facturas": 1833,
    "parcial": true,
    "incompleto": false
   }
@@ -221,33 +221,38 @@
  "rubros_2026": [
   {
    "rubro": "Sin rubro informado",
-   "monto": 914474510,
-   "facturas": 510
+   "monto": 981489437,
+   "facturas": 573
   },
   {
    "rubro": "Construccion",
-   "monto": 361729312,
-   "facturas": 75
-  },
-  {
-   "rubro": "Actividades de servicios administrativos y de apoyo",
-   "monto": 289938896,
-   "facturas": 17
+   "monto": 366541227,
+   "facturas": 80
   },
   {
    "rubro": "Comercio al por mayor y al por menor; reparacion de vehiculos automotores y motocicletas",
-   "monto": 234982188,
-   "facturas": 393
+   "monto": 352616092,
+   "facturas": 435
+  },
+  {
+   "rubro": "Actividades de servicios administrativos y de apoyo",
+   "monto": 322090810,
+   "facturas": 18
   },
   {
    "rubro": "Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion",
-   "monto": 228349782,
-   "facturas": 251
+   "monto": 247921980,
+   "facturas": 273
   },
   {
    "rubro": "Agricultura; ganaderia; silvicultura y pesca",
-   "monto": 41287758,
-   "facturas": 74
+   "monto": 51038359,
+   "facturas": 84
+  },
+  {
+   "rubro": "Informacion y comunicaciones",
+   "monto": 36311481,
+   "facturas": 33
   },
   {
    "rubro": "Actividades artisticas; de entretenimiento y recreativas",
@@ -255,19 +260,19 @@
    "facturas": 4
   },
   {
-   "rubro": "Informacion y comunicaciones",
-   "monto": 33379997,
-   "facturas": 32
-  },
-  {
    "rubro": "Industria manufacturera",
-   "monto": 27111600,
-   "facturas": 45
+   "monto": 31285686,
+   "facturas": 52
   },
   {
    "rubro": "Transporte y almacenamiento",
-   "monto": 26156771,
-   "facturas": 70
+   "monto": 28274717,
+   "facturas": 77
+  },
+  {
+   "rubro": "Actividades financieras y de seguros",
+   "monto": 25956451,
+   "facturas": 33
   },
   {
    "rubro": "Actividades de alojamiento y de servicio de comidas",
@@ -275,19 +280,14 @@
    "facturas": 7
   },
   {
-   "rubro": "Actividades financieras y de seguros",
-   "monto": 22658742,
-   "facturas": 29
-  },
-  {
    "rubro": "Actividades profesionales; cientificas y tecnicas",
-   "monto": 14748258,
-   "facturas": 47
+   "monto": 16042978,
+   "facturas": 52
   },
   {
    "rubro": "Actividades de atencion de la salud humana y de asistencia social",
-   "monto": 4103170,
-   "facturas": 48
+   "monto": 4483170,
+   "facturas": 52
   },
   {
    "rubro": "Explotacion de minas y canteras",
@@ -296,8 +296,8 @@
   },
   {
    "rubro": "Suministro de electricidad; gas; vapor y aire acondicionado",
-   "monto": 3061161,
-   "facturas": 45
+   "monto": 3395765,
+   "facturas": 50
   },
   {
    "rubro": "Otras actividades de servicios",
