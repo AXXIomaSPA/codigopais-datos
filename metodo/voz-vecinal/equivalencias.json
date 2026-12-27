@@ -101,7 +101,18 @@
        "CECOSF",
        "POSTA",
        "SAPU",
-       "CONSULTORIO"
+       "CONSULTORIO",
+       "CENTRO DE SALUD",
+       "REHABILITACION",
+       "HOSPITAL"
+      ]
+     },
+     {
+      "palabras": [
+       "LENTES OPTICOS",
+       "AUDIFONOS",
+       "ATENCION PRIMARIA DE SALUD",
+       "PRESTACIONES DE SALUD"
       ]
      },
      {
@@ -212,6 +223,27 @@
      },
      {
       "n1": "Servicios medioambientales"
+     },
+     {
+      "palabras": [
+       "RESIDUOS SOLIDOS",
+       "RESIDUOS DOMICILIARIOS",
+       "RECOLECCION DE BASURA",
+       "RECOLECCION DE RESIDUOS",
+       "CONTENEDORES PARA RESIDUOS",
+       "CONTENEDORES DE RESIDUOS",
+       "CONTENEDORES DE BASURA",
+       "RELLENO SANITARIO",
+       "PUNTO LIMPIO",
+       "PUNTOS LIMPIOS",
+       "RECICLAJE",
+       "MICROBASURAL",
+       "ESCOMBROS",
+       "CAMION RECOLECTOR",
+       "RECOLECTOR DE RSD",
+       "RSD ",
+       "ASEO Y ORNATO"
+      ]
      }
     ]
    },
@@ -262,6 +294,25 @@
        "PUENTE",
        "PASARELA",
        "CICLOVIA"
+      ]
+     },
+     {
+      "palabras": [
+       "CAMINOS RURALES",
+       "CAMINO RURAL",
+       "MANTENCION VIAL",
+       "MANTENIMIENTO VIAL",
+       "CONSERVACION VIAL",
+       "MANTENCION DE CAMINOS",
+       "PAVIMENTOS PARTICIPATIVOS",
+       "SEMAFORO",
+       "SENALES DE TRANSITO",
+       "SENALETICA",
+       "SENALIZACION VIAL",
+       "CALLES Y ACERAS",
+       "CALLES Y VEREDAS",
+       "REPARACION DE CALLES",
+       "BACHEO"
       ]
      }
     ],
@@ -444,6 +495,18 @@
        "ALJIBE",
        "AGUA POTABLE"
       ]
+     },
+     {
+      "palabras": [
+       "AGUA POTABLE",
+       "CAMION ALJIBE",
+       "CAMIONES ALJIBE",
+       "DISTRIBUCION DE AGUA",
+       "MEDIDORES DE AGUA",
+       "ALCANTARILLADO",
+       "AGUAS SERVIDAS",
+       "AGUAS LLUVIA"
+      ]
      }
     ]
    },
@@ -480,6 +543,16 @@
        "COLEGIO",
        "JARDIN",
        "JARDÍN"
+      ]
+     },
+     {
+      "palabras": [
+       "PARADERO",
+       "PUNTOS DE PARADA",
+       "PUNTO DE PARADA",
+       "REFUGIOS PEATONALES",
+       "TERMINAL DE BUSES",
+       "TRANSPORTE PUBLICO"
       ]
      }
     ]
@@ -550,6 +623,19 @@
      },
      {
       "n1": "Servicios de cuidado personal y domésticos"
+     },
+     {
+      "palabras": [
+       "AYUDA SOCIAL",
+       "AYUDAS SOCIALES",
+       "CANASTA FAMILIAR",
+       "CANASTAS FAMILIARES",
+       "PANALES PARA ADULTO",
+       "ASISTENCIA SOCIAL",
+       "PROGRAMA SOCIAL",
+       " DIDECO",
+       "DESARROLLO COMUNITARIO"
+      ]
      }
     ]
    },
@@ -582,7 +668,28 @@
        "GIMNASIO",
        "BIBLIOTECA",
        "CENTRO CULTURAL",
-       "SKATEPARK"
+       "SKATEPARK",
+       "PISCINA",
+       "TEATRO",
+       "MUSEO"
+      ]
+     },
+     {
+      "palabras": [
+       "PUESTA EN VALOR",
+       "MONUMENTO HISTORICO",
+       "INMUEBLE PATRIMONIAL",
+       "PATRIMONIO CULTURAL",
+       "FUEGOS ARTIFICIALES",
+       "PIROTECN",
+       "PIROMUSICAL",
+       "FIESTAS PATRIAS",
+       "FESTIVAL",
+       "ANO NUEVO",
+       "ESPECTACULO",
+       "EVENTO CULTURAL",
+       "ACTIVIDADES DEPORTIVAS",
+       "ESCUELAS DEPORTIVAS"
       ]
      },
      {
@@ -635,6 +742,16 @@
        "Alimento para animales",
        "Productos para el control de plagas",
        "Casas y jaulas para animales"
+      ]
+     },
+     {
+      "palabras": [
+       "VETERINARI",
+       "ESTERILIZACION",
+       " CANIL ",
+       " CANILES ",
+       "TENENCIA RESPONSABLE",
+       "ZOONOSIS"
       ]
      }
     ]

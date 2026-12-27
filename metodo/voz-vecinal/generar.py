@@ -389,7 +389,8 @@ FUNCIONAMIENTO = [
 EQUIVALENCIAS = {
     "salud": {
         "chilecompra": {"precision": "directa", "reglas": [
-            {"n1": OBRAS, "palabras": ["CESFAM", "CECOSF", "POSTA", "SAPU", "CONSULTORIO"]},
+            {"n1": OBRAS, "palabras": ["CESFAM", "CECOSF", "POSTA", "SAPU", "CONSULTORIO", "CENTRO DE SALUD", "REHABILITACION", "HOSPITAL"]},
+            {"palabras": ["LENTES OPTICOS", "AUDIFONOS", "ATENCION PRIMARIA DE SALUD", "PRESTACIONES DE SALUD"]},
             {"unidad": UNIDAD_SALUD},
             {"n1": "Medicamentos y productos farmacéuticos"},
             {"n1": "Equipamiento y suministros médicos"},
@@ -414,6 +415,7 @@ EQUIVALENCIAS = {
         "chilecompra": {"precision": "directa", "reglas": [
             {"n1": "Servicios de limpieza industrial", "n2": ["Eliminación y tratamiento de desechos", "Limpieza de residuos o desechos tóxicos y peligrosos"]},
             {"n1": "Servicios medioambientales"},
+            {"palabras": ["RESIDUOS SOLIDOS", "RESIDUOS DOMICILIARIOS", "RECOLECCION DE BASURA", "RECOLECCION DE RESIDUOS", "CONTENEDORES PARA RESIDUOS", "CONTENEDORES DE RESIDUOS", "CONTENEDORES DE BASURA", "RELLENO SANITARIO", "PUNTO LIMPIO", "PUNTOS LIMPIOS", "RECICLAJE", "MICROBASURAL", "ESCOMBROS", "CAMION RECOLECTOR", "RECOLECTOR DE RSD", "RSD ", "ASEO Y ORNATO"]},
         ]},
         "monitor_municipal": {"precision": "aproximada", "rubros": ["Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion"],
                               "nota": "El rubro mezcla basura con agua; en la práctica municipal es casi todo basura."},
@@ -424,6 +426,8 @@ EQUIVALENCIAS = {
             {"n1": "Artículos para estructuras, obras y construcciones", "n2": ["Pavimento para carreteras y caminos"]},
             {"n1": OBRAS,
              "palabras": ["PAVIMENT", "VEREDA", "BACHE", "CALZADA", "ACERA", "ASFALT", "CALLE", "PASAJE", "SOLERA", "SENALETICA", "SENALIZACION", "DEMARCACION", "RESALTO", "LOMO DE TORO", "CAMINO", "AVENIDA", "PUENTE", "PASARELA", "CICLOVIA"]},
+            {"palabras": ["CAMINOS RURALES", "CAMINO RURAL", "MANTENCION VIAL", "MANTENIMIENTO VIAL", "CONSERVACION VIAL", "MANTENCION DE CAMINOS", "PAVIMENTOS PARTICIPATIVOS", "SEMAFORO",
+                          "SENALES DE TRANSITO", "SENALETICA", "SENALIZACION VIAL", "CALLES Y ACERAS", "CALLES Y VEREDAS", "REPARACION DE CALLES", "BACHEO"]},
         ], "nota": "La categoría de construcción no separa calles de edificios; se usan palabras del nombre de la orden."},
         "monitor_municipal": {"precision": "aproximada", "rubros": ["Construccion"], "nota": "Mezcla calles, edificios y obras."},
         "presupuesto_estado": {"precision": "directa", "partidas": ["18", "12"], "nota": "Vivienda (pavimentos participativos) y Obras Públicas (vialidad)."},
@@ -461,6 +465,7 @@ EQUIVALENCIAS = {
             {"n1": "Servicios agrícolas, pesqueros, forestales y relacionados con la fauna", "n2": ["Desarrollo y vigilancia de recursos hidráulicos"]},
             {"n1": "Equipamiento para el acondicionamiento, distribución y filtrado de fluidos"},
             {"n1": "Servicios de transporte, almacenaje y correo", "palabras": ["ALJIBE", "AGUA POTABLE"]},
+            {"palabras": ["AGUA POTABLE", "CAMION ALJIBE", "CAMIONES ALJIBE", "DISTRIBUCION DE AGUA", "MEDIDORES DE AGUA", "ALCANTARILLADO", "AGUAS SERVIDAS", "AGUAS LLUVIA"]},
         ]},
         "monitor_municipal": {"precision": "aproximada", "rubros": ["Suministro de agua; evacuacion de aguas residuales; gestion de desechos y descontaminacion"]},
         "presupuesto_estado": {"precision": "directa", "partidas": ["12"], "nota": "Obras Públicas: agua potable rural y aguas lluvia."},
@@ -468,6 +473,7 @@ EQUIVALENCIAS = {
     "transporte": {
         "chilecompra": {"precision": "aproximada", "reglas": [
             {"n1": "Servicios de transporte, almacenaje y correo", "n2": ["Transporte de pasajeros"], "excepto_unidad": UNIDAD_EDUCACION},
+            {"palabras": ["PARADERO", "PUNTOS DE PARADA", "PUNTO DE PARADA", "REFUGIOS PEATONALES", "TERMINAL DE BUSES", "TRANSPORTE PUBLICO"]},
         ]},
         "monitor_municipal": {"precision": "aproximada", "rubros": ["Transporte y almacenamiento"]},
         "presupuesto_estado": {"precision": "directa", "partidas": ["19"]},
@@ -485,13 +491,15 @@ EQUIVALENCIAS = {
         "chilecompra": {"precision": "aproximada", "reglas": [
             {"n1": "Organizaciones y consultorías políticas, demográficas, económicas, sociales y de administración pública", "n2": ["Ayuda y asistencia humanitaria", "Desarrollo social, demográfico y comunitario"]},
             {"n1": "Servicios de cuidado personal y domésticos"},
+            {"palabras": ["AYUDA SOCIAL", "AYUDAS SOCIALES", "CANASTA FAMILIAR", "CANASTAS FAMILIARES", "PANALES PARA ADULTO", "ASISTENCIA SOCIAL", "PROGRAMA SOCIAL", " DIDECO", "DESARROLLO COMUNITARIO"]},
         ]},
         "monitor_municipal": {"precision": "aproximada", "rubros": ["Actividades de atencion de la salud humana y de asistencia social"]},
         "presupuesto_estado": {"precision": "directa", "partidas": ["21"]},
     },
     "cultura_deporte": {
         "chilecompra": {"precision": "directa", "reglas": [
-            {"n1": OBRAS, "palabras": ["MULTICANCHA", "CANCHA", "ESTADIO", "GIMNASIO", "BIBLIOTECA", "CENTRO CULTURAL", "SKATEPARK"]},
+            {"n1": OBRAS, "palabras": ["MULTICANCHA", "CANCHA", "ESTADIO", "GIMNASIO", "BIBLIOTECA", "CENTRO CULTURAL", "SKATEPARK", "PISCINA", "TEATRO", "MUSEO"]},
+            {"palabras": ["PUESTA EN VALOR", "MONUMENTO HISTORICO", "INMUEBLE PATRIMONIAL", "PATRIMONIO CULTURAL", "FUEGOS ARTIFICIALES", "PIROTECN", "PIROMUSICAL", "FIESTAS PATRIAS", "FESTIVAL", "ANO NUEVO", "ESPECTACULO", "EVENTO CULTURAL", "ACTIVIDADES DEPORTIVAS", "ESCUELAS DEPORTIVAS"]},
             {"n1": "Equipos, suministros y accesorios deportivos y recreativos"},
             {"n1": "Servicios de Viajes, alimentación, alojamiento y entretenimiento", "n2": ["Entretenimiento", "Artes interpretativas", "Deportes comerciales"]},
             {"n1": "Servicios básicos y de información pública", "n2": ["Bibliotecas y otros centros de información pública"]},
@@ -503,6 +511,7 @@ EQUIVALENCIAS = {
         "chilecompra": {"precision": "directa", "reglas": [
             {"n1": "Servicios agrícolas, pesqueros, forestales y relacionados con la fauna", "n2": ["Servicios de ganadería"]},
             {"n1": "Artículos para plantas y animales", "n2": ["Artículos para mascotas", "Alimento para animales", "Productos para el control de plagas", "Casas y jaulas para animales"]},
+            {"palabras": ["VETERINARI", "ESTERILIZACION", " CANIL ", " CANILES ", "TENENCIA RESPONSABLE", "ZOONOSIS"]},
         ]},
         "monitor_municipal": {"precision": "sin_dato", "rubros": []},
         "presupuesto_estado": {"precision": "sin_dato", "partidas": []},
