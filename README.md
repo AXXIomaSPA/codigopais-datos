@@ -17,7 +17,9 @@
 | Ley de Presupuestos y ejecución del Gobierno Central | Dirección de Presupuestos (DIPRES), en [datos.gob.cl](https://datos.gob.cl/organization/direccion_de_presupuestos) | CC0 1.0 |
 | IPC (para comparar en pesos de hoy) | Instituto Nacional de Estadísticas (INE) | Datos públicos |
 
-Próximamente: gasto municipal (Presupuesto Abierto), compras públicas (ChileCompra) y población por comuna (Censo 2024).
+Desde fines de noviembre de 2026, datos.gob.cl pide una verificación antibots en las descargas directas de archivos. La cocina del presupuesto no la salta: lee el mismo recurso desde la API de datos del portal (`/datastore/dump/<id>`). Si un mes pasado no está en la API, ese mes queda en blanco en la serie mensual.
+
+Además: compras con factura de los municipios (Presupuesto Abierto), población por comuna (Censo 2024, INE) y órdenes de compra de los municipios (ChileCompra, ver más abajo).
 
 ## Reglas de cálculo
 
@@ -41,7 +43,7 @@ Antes de publicar, la cocina verifica que:
 - la ejecución no supere el presupuesto;
 - la suma de ministerios esté entre 1,00 y 1,08 veces el total consolidado;
 - la serie mensual cuadre;
-- ningún ministerio supere el 120 % de ejecución;
+- ningún ministerio supere el 120 % de ejecución, sin contar los íntegros al Fisco (subtítulo 25). Cuando un ministerio recibe más ingresos de los previstos, los traspasa enteros al Tesoro y su ejecución pasa del 100 % sin que gaste más; en ese caso se publica con un aviso que explica el traspaso;
 - haya al menos 20 ministerios y 300 programas;
 - al menos el 90 % de los programas con presupuesto tenga ejecución (los códigos de ley y ejecución coinciden);
 - los programas de cada ministerio sumen entre 0,98 y 3,5 veces su total. Salud ronda 2,5, porque FONASA transfiere a los Servicios de Salud.
@@ -67,3 +69,29 @@ Código: MIT. Datos procesados en `salida/`: CC BY 4.0, citando a Código País 
 ## Voz vecinal (método)
 
 La carpeta `metodo/voz-vecinal/` publica las reglas de la sección Voz vecinal de Código País: temas, preguntas cerradas y la tabla que une cada tema ciudadano con el gasto público, con su prueba sobre un mes real de compras municipales. Ver `metodo/voz-vecinal/README.md`.
+
+## Compras públicas de los municipios (ChileCompra)
+
+`cocina/chilecompra.py` procesa las **órdenes de compra** que publica la Dirección ChileCompra como datos abiertos (`transparenciachc.blob.core.windows.net/oc-da/AAAA-M.zip`, sin clave). Corre cada martes, rehace los dos meses más recientes y publica los **últimos 12 meses completos** en `salida/compras/`: `indice.json` (una fila por comuna), `comunas/<código>.json` (ficha), `resumen.json` y `control.json`.
+
+- **Son órdenes de compra: compromisos, no pagos.** Un contrato de varios años puede emitirse en una sola orden. Por eso se publican 12 meses y no un mes suelto.
+- **Monto neto, sin IVA, sumando cada ítem.** No se usa el total del encabezado de la orden, que a veces viene mal digitado. Ejemplo de septiembre de 2026: un seguro de $472.739 con un encabezado de $23.000 millones.
+- **Moneda extranjera (UF, dólares, euros, UTM):** se convierte con la mediana del tipo de cambio de todas las órdenes del mes en esa moneda, no con la de cada orden. Septiembre de 2026: UF $40.884, dólar $937, UTM $71.721.
+- **Comuna de cada compra:** se asignan a la comuna la municipalidad y sus corporaciones (educación, salud, desarrollo social). Algunos compradores escriben el nombre distinto (Coyhaique, Til Til, Paihuano) y se resuelven con la tabla `ALIAS`. Control: menos del 3 % del monto municipal puede quedar sin comuna.
+- **Tema de cada compra:** se usa la tabla pública `metodo/voz-vecinal/equivalencias.json`, en este orden: unidad compradora, palabras del nombre, categoría del producto, funcionamiento del municipio y, al final, sin clasificar. El porcentaje sin clasificar siempre se informa y nunca se reparte. En septiembre de 2026 fue 26 %, sobre todo obras cuyo nombre no dice qué se construye.
+- **Tipo de compra:** licitación pública o privada, compra ágil, convenio marco y trato directo, este último con su causal.
+- **Personas naturales:** los proveedores con RUT bajo 50 millones se publican como "Persona natural", sin nombre.
+- **Revisión editorial:** toda orden de $1.000 millones o más queda listada en `control.json`, con su enlace oficial, antes de destacarse en el sitio. Un valor atípico puede ser un error o una práctica que merece investigarse.
+- **Comparación justa:** monto por habitante (Censo 2024) contra la mediana de las comunas del mismo tramo de población.
+
+**Controles:** el total del mes debe ser plausible, al menos 330 comunas deben tener compras y menos del 3 % del monto municipal puede quedar sin comuna. **Si un control falla, no se publica nada.**
+
+## Compras municipales · modelo v2 (`cocina/compras_modelo.py`)
+
+Cada orden de compra municipal de los últimos 12 meses con sus dimensiones: para qué (función, con método, evidencia y confianza), cuenta presupuestaria, quién paga, cómo se compró, competencia, horizonte y equivalente anual, naturaleza, ejecución y marcas de calidad. Modelo descrito en `codigo-pais/modelo-datos-compras/MODELO-DATOS-COMPRAS.md` (repositorio del sitio).
+
+- `python cocina/compras_modelo.py actualizar`: flujo semanal. Baja de ChileCompra solo lo que falta (licitaciones desde 2023, órdenes de 12 meses), procesa y publica si pasan los controles.
+- Salida en `salida/compras/v2/`: `resumen.json` (país), `indice.json` (comunas), `comunas/<CUT>.json` (consolidado por comuna) y `control.json`.
+- Las órdenes por comuna (`ordenes/<CUT>.json.gz`, ~37 MB) no van a `main`. Se publican en la rama `publicacion`, que se reemplaza cada semana sin historia.
+- Cachés en `actions/cache` (no van al repositorio): `datos/compras/v2/licitaciones` y `datos/compras/v2/ordenes`.
+- Automatización: `.github/workflows/cocina-compras-v2.yml` (martes). La primera ejecución baja todo y toma cerca de una hora.

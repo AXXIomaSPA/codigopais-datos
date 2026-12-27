@@ -45,6 +45,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 CKAN = "https://datos.gob.cl/api/3/action/package_search"
+DATASTORE = "https://datos.gob.cl/datastore/dump/"
 ORG = "direccion_de_presupuestos"
 INE = "https://api-calculadora.ine.cl/ServiciosCalculadoraVariacion"
 UA = {"User-Agent": "CodigoPais-cocina/1.0 (+https://codigopais.cl)"}
@@ -59,6 +60,8 @@ FINANCIERO = {"30": "Adquisición de activos financieros", "32": "Préstamos oto
 DEUDA_FIN = {"01": "Amortización de la deuda interna", "02": "Amortización de la deuda externa",
              "07": "Deuda flotante (pago de obligaciones de años anteriores)"}
 UMBRAL_COMPARABLE = 40.0                          # % de variación real que exige revisión editorial
+TOPE_EJECUCION = 120.0                            # % de ejecución de un ministerio que frena la publicación
+INTEGROS = "25"                                   # íntegros al Fisco: traspaso de ingresos al Tesoro, no gasto propio
 
 
 # ---------------------------------------------------------------- utilidades
@@ -90,13 +93,21 @@ def cod(x: str) -> str:
     return x.zfill(2) if x.isdigit() else x
 
 
+# La API de datos (datastore) de datos.gob.cl entrega las mismas columnas, pero sin tildes y separadas por coma.
+CANON = {sin_tildes(c): c for c in ("Año", "Subtítulo", "Nombre Subtítulo", "Capítulo", "Nombre Capítulo",
+                                    "Asignación", "Nombre Asignación", "Ítem", "Nombre Ítem")}
+
+
 def leer_csv(b: bytes) -> list[dict]:
     """Lee el CSV y normaliza: columnas sin espacios, moneda en mayúsculas, códigos con dos dígitos
     y la columna del ítem siempre como 'Ítem' (en un archivo viene como 'Item')."""
-    filas = csv.DictReader(io.StringIO(b.decode("utf-8-sig", errors="replace")), delimiter=";")
+    texto = b.decode("utf-8-sig", errors="replace")
+    primera = texto.split("\n", 1)[0]
+    filas = csv.DictReader(io.StringIO(texto), delimiter=";" if primera.count(";") >= primera.count(",") else ",")
     out = []
     for f in filas:
-        g = {(k or "").strip(): (v or "").strip() for k, v in f.items()}
+        g = {CANON.get(sin_tildes((k or "").strip()), (k or "").strip()): (v or "").strip() for k, v in f.items()}
+        g.pop("_id", None)
         if "Item" in g and "Ítem" not in g:
             g["Ítem"] = g.pop("Item")
             g["Nombre Ítem"] = g.pop("Nombre Item", "")
@@ -159,7 +170,14 @@ def bajar(paquete: dict, nivel: str) -> tuple[list[dict], str]:
     for r in paquete.get("resources", []):
         if sin_tildes(r.get("name", "")) == sin_tildes(f"A nivel {nivel}"):
             if r["url"] not in _cache:
-                _cache[r["url"]] = leer_csv(http(r["url"]))
+                filas = leer_csv(http(r["url"]))
+                if not filas and r.get("datastore_active"):
+                    # Desde fines de noviembre de 2026 el portal responde 202 vacío (verificación antibots)
+                    # a las descargas directas; la API de datos oficial entrega el mismo archivo.
+                    filas = leer_csv(http(f"{DATASTORE}{r['id']}"))
+                if not filas:
+                    raise RuntimeError(f"{paquete['title']}: el recurso 'A nivel {nivel}' llegó vacío")
+                _cache[r["url"]] = filas
             return _cache[r["url"]], r["url"]
     raise KeyError(f"{paquete['title']}: falta el recurso 'A nivel {nivel}'")
 
@@ -306,7 +324,11 @@ def main() -> int:
     mensual = []
     for m in range(1, mes + 1):
         p = idx.get(("ejec", anio, m))
-        g = gasto_de_mes(p) if p else {"mes": None, "acumulado": None}
+        try:
+            g = gasto_de_mes(p) if p else {"mes": None, "acumulado": None}
+        except RuntimeError as e:  # un mes pasado sin archivo disponible queda en blanco, no frena el mes actual
+            print(f"Aviso: {e}")
+            g = {"mes": None, "acumulado": None}
         mensual.append({"mes": m, "nombre": MESES[m - 1], "ejecutado_mes": g["mes"], "acumulado": g["acumulado"]})
 
     # --- comparación con el mismo mes del año anterior
@@ -346,17 +368,30 @@ def main() -> int:
         eje = sumar(ep, c_ep, lambda f, c=c: gasto_sub(f) and f["Partida"] == c) + int_part_e.get(c, 0)
         if not (vig or eje):
             continue
+        # Íntegros al Fisco: si el ministerio recibe más ingresos de los previstos, los traspasa enteros al
+        # Tesoro y su "ejecución" pasa del 100 % sin que gaste más. El tope del 120 % se mide sin ellos.
+        int_v = sumar(lp, c_lpv, lambda f, c=c: es_pesos(f) and f["Partida"] == c and f["Subtítulo"] == INTEGROS)
+        int_e = sumar(ep, c_ep, lambda f, c=c: es_pesos(f) and f["Partida"] == c and f["Subtítulo"] == INTEGROS)
+        pct_sin = (eje - int_e) / (vig - int_v) * 100 if vig - int_v > 0 else None
         ant = ant_part.get(c)
         real = ((eje / (ant * (1 + ipc / 100))) - 1) * 100 if (ant and ant > 0 and ipc is not None) else None
         comparable = real is not None and abs(real) <= UMBRAL_COMPARABLE
+        pct = eje / vig * 100 if vig else None
+        avisos = []
+        if not (comparable or real is None):
+            avisos.append("Variación mayor a ±40 %: puede deberse a cambios de estructura (un servicio nuevo, traspasado o "
+                          "fusionado). Requiere revisión editorial antes de mostrarse.")
+        if pct is not None and pct > TOPE_EJECUCION and pct_sin is not None and pct_sin <= TOPE_EJECUCION:
+            avisos.append(f"Supera lo presupuestado porque traspasó al Tesoro más ingresos de los previstos (íntegros al "
+                          f"Fisco); sin ese traspaso lleva el {pct_sin:.0f} % de su presupuesto.")
         ministerios.append({
             "codigo": c, "nombre": titulo(nombres[c]),
             "ley_inicial": ini, "vigente": vig, "ejecutado": eje,
-            "porcentaje": eje / vig * 100 if vig else None,
+            "porcentaje": pct,
+            "porcentaje_sin_integros": pct_sin,
+            "integros_al_fisco": {"vigente": int_v, "ejecutado": int_e},
             "ejecutado_anterior": ant, "variacion_real": real, "comparable": comparable,
-            "aviso": None if comparable or real is None else
-            "Variación mayor a ±40 %: puede deberse a cambios de estructura (un servicio nuevo, traspasado o "
-            "fusionado). Requiere revisión editorial antes de mostrarse.",
+            "aviso": " ".join(avisos) or None,
         })
     ministerios.sort(key=lambda x: -x["vigente"])
 
@@ -372,6 +407,11 @@ def main() -> int:
         bruto = sum(p["vigente"] for k, p in prog.items() if k[0] == m["codigo"])
         if m["vigente"] and not (0.98 <= bruto / m["vigente"] <= 3.5):
             fuera_rango.append(f'{m["codigo"]}:{bruto / m["vigente"]:.2f}')
+    def ejec_control(m):
+        """Ejecución para el tope: sin íntegros al Fisco; si sin ellos no queda presupuesto, la ejecución total."""
+        v = m["porcentaje_sin_integros"] if m["porcentaje_sin_integros"] is not None else m["porcentaje"]
+        return v or 0
+
     controles = [
         ("gasto vigente plausible (entre $50 y $300 billones)", 50e12 <= tot_vig <= 300e12, tot_vig),
         ("gasto ejecutado entre 0 % y 105 % del vigente", 0 <= tot_eje <= tot_vig * 1.05,
@@ -379,8 +419,9 @@ def main() -> int:
         ("ministerios suman entre 1,00 y 1,08 veces el total consolidado", 1.0 <= razon <= 1.08, round(razon, 4)),
         ("serie mensual: acumulado del último mes = total ejecutado", mensual[-1]["acumulado"] == tot_eje,
          mensual[-1]["acumulado"]),
-        ("ningún ministerio supera el 120 % de ejecución", all((m["porcentaje"] or 0) <= 120 for m in ministerios),
-         [m["codigo"] for m in ministerios if (m["porcentaje"] or 0) > 120]),
+        ("ningún ministerio supera el 120 % de ejecución, sin contar los íntegros al Fisco",
+         all(ejec_control(m) <= TOPE_EJECUCION for m in ministerios),
+         [m["codigo"] for m in ministerios if ejec_control(m) > TOPE_EJECUCION]),
         ("hay al menos 20 ministerios", len(ministerios) >= 20, len(ministerios)),
         ("hay al menos 300 programas", len(prog) >= 300, len(prog)),
         ("al menos 90 % de los programas con presupuesto tiene ejecución (códigos coinciden)", coinciden >= 0.90,

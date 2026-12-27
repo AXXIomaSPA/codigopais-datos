@@ -1,0 +1,130 @@
+{
+ "generado": "2026-12-27T05:57:00+00:00",
+ "version": "2026.10.1",
+ "periodo": [
+  "2025-12",
+  "2026-1",
+  "2026-2",
+  "2026-3",
+  "2026-4",
+  "2026-5",
+  "2026-6",
+  "2026-7",
+  "2026-8",
+  "2026-9",
+  "2026-10",
+  "2026-11"
+ ],
+ "ok": true,
+ "errores": [],
+ "meses_licitaciones": 47,
+ "cobertura": {
+  "cuenta_pct": 38.7,
+  "fuente_pct": 76.0,
+  "sin_determinar_pct": 6.9,
+  "funcion_alta_pct": 49.7
+ },
+ "excluidas": {
+  "monto": 142195395482,
+  "ordenes": 1
+ },
+ "carga": {
+  "id": "20261227-055700",
+  "generado": "2026-12-27T05:57:00+00:00",
+  "metodo": "2026.10.1",
+  "periodo": [
+   "2025-12",
+   "2026-1",
+   "2026-2",
+   "2026-3",
+   "2026-4",
+   "2026-5",
+   "2026-6",
+   "2026-7",
+   "2026-8",
+   "2026-9",
+   "2026-10",
+   "2026-11"
+  ],
+  "corte_datos": "2026-11-30",
+  "fuente_publicada": "2026-12-26T11:39:06+00:00",
+  "fuentes": {
+   "2025-12": {
+    "publicado": "2026-12-26T11:39:06+00:00",
+    "bytes": 99081472,
+    "procesado": "2026-12-27T05:44:31+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2025-12.zip"
+   },
+   "2026-1": {
+    "publicado": "2026-12-26T11:33:33+00:00",
+    "bytes": 81228894,
+    "procesado": "2026-12-27T05:45:19+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-1.zip"
+   },
+   "2026-2": {
+    "publicado": "2026-12-26T11:27:36+00:00",
+    "bytes": 80166586,
+    "procesado": "2026-12-27T05:46:14+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-2.zip"
+   },
+   "2026-3": {
+    "publicado": "2026-12-26T11:22:05+00:00",
+    "bytes": 93535715,
+    "procesado": "2026-12-27T05:47:17+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-3.zip"
+   },
+   "2026-4": {
+    "publicado": "2026-12-26T11:13:59+00:00",
+    "bytes": 97903019,
+    "procesado": "2026-12-27T05:48:27+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-4.zip"
+   },
+   "2026-5": {
+    "publicado": "2026-12-26T11:08:08+00:00",
+    "bytes": 90632886,
+    "procesado": "2026-12-27T05:49:31+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-5.zip"
+   },
+   "2026-6": {
+    "publicado": "2026-12-26T11:02:47+00:00",
+    "bytes": 99310080,
+    "procesado": "2026-12-27T05:50:42+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-6.zip"
+   },
+   "2026-7": {
+    "publicado": "2026-12-26T10:56:12+00:00",
+    "bytes": 98623817,
+    "procesado": "2026-12-27T05:51:49+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-7.zip"
+   },
+   "2026-8": {
+    "publicado": "2026-12-26T10:50:19+00:00",
+    "bytes": 100326292,
+    "procesado": "2026-12-27T05:52:58+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-8.zip"
+   },
+   "2026-9": {
+    "publicado": "2026-12-26T10:42:24+00:00",
+    "bytes": 95978121,
+    "procesado": "2026-12-27T05:54:06+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-9.zip"
+   },
+   "2026-10": {
+    "publicado": "2026-12-26T10:38:23+00:00",
+    "bytes": 106735510,
+    "procesado": "2026-12-27T05:55:21+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-10.zip"
+   },
+   "2026-11": {
+    "publicado": "2026-12-26T10:30:52+00:00",
+    "bytes": 110696483,
+    "procesado": "2026-12-27T05:56:46+00:00",
+    "archivo": "https://transparenciachc.blob.core.windows.net/oc-da/2026-11.zip"
+   }
+  },
+  "ordenes": 520018,
+  "monto": 3500453956598,
+  "anual": 2751261534922,
+  "comunas": 345
+ }
+}

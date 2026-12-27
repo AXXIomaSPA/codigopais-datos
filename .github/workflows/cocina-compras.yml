@@ -1,0 +1,44 @@
+name: Cocina · compras públicas de los municipios (ChileCompra)
+
+on:
+  schedule:
+    - cron: "0 15 * * 2"   # cada martes, ~12:00 en Chile. ChileCompra actualiza a diario; se rehacen los 2 meses más recientes
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cocina-compras
+  cancel-in-progress: false
+
+jobs:
+  compras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Caché de licitaciones municipales (se usan para clasificar por tema; no van al repositorio)
+        uses: actions/cache@v4
+        with:
+          path: datos/compras/licitaciones
+          key: licitaciones-${{ github.run_id }}
+          restore-keys: licitaciones-
+      - name: Procesar órdenes de compra de los últimos 12 meses (solo publica si pasan los controles)
+        run: python cocina/chilecompra.py
+      - name: Guardar resultados si cambiaron
+        run: |
+          git config user.name "cocina-codigopais"
+          git config user.email "cocina@users.noreply.github.com"
+          for intento in 1 2 3; do
+            git fetch origin main && git reset --mixed origin/main
+            git add datos/compras/ salida/compras/
+            if git diff --cached --quiet; then echo "Sin cambios en los datos."; exit 0; fi
+            git commit -m "Datos: compras públicas de los municipios ($(date -u +%Y-%m-%d))"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Choque con otra ejecución; reintento $intento"; sleep 10
+          done
+          exit 1

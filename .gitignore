@@ -1,3 +1,9 @@
 __pycache__/
 *.pyc
 .DS_Store
+datos/compras/licitaciones/
+datos/compras/v2/licitaciones/
+datos/compras/v2/_lic_todas.json.gz
+salida/compras/v2/ordenes/
+datos/compras/v2/ordenes/
+datos/compras/v2/fuentes.json

@@ -1,0 +1,66 @@
+name: Cocina · compras municipales, modelo v2 (ChileCompra)
+
+# Cada orden municipal de los últimos 12 meses con sus dimensiones (función con evidencia, cuenta presupuestaria, quién paga,
+# horizonte, competencia, calidad). Ver codigo-pais/modelo-datos-compras/MODELO-DATOS-COMPRAS.md.
+# - Resúmenes (salida/compras/v2: resumen, indice, comunas/, control) se guardan en main.
+# - Las órdenes por comuna (salida/compras/v2/ordenes/, ~37 MB) se publican en la rama "publicacion", que se reemplaza
+#   cada semana (sin historia), para que el repositorio no crezca.
+# - Licitaciones y órdenes procesadas viven en actions/cache: cada semana solo se baja lo nuevo.
+
+on:
+  schedule:
+    - cron: "0 16 * * 2"   # martes, una hora después de la cocina v1
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cocina-compras-v2
+  cancel-in-progress: false
+
+jobs:
+  compras-v2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Caché de licitaciones y órdenes procesadas
+        uses: actions/cache@v4
+        with:
+          path: |
+            datos/compras/v2/licitaciones
+            datos/compras/v2/ordenes
+            datos/compras/v2/fuentes.json
+          key: compras-v2-${{ github.run_id }}
+          restore-keys: compras-v2-
+      - name: Procesar y publicar (solo si pasan los controles)
+        run: python cocina/compras_modelo.py actualizar
+      - name: Guardar resúmenes en main
+        run: |
+          git config user.name "cocina-codigopais"
+          git config user.email "cocina@users.noreply.github.com"
+          for intento in 1 2 3; do
+            git fetch origin main && git reset --mixed origin/main
+            git add salida/compras/v2/resumen.json salida/compras/v2/indice.json salida/compras/v2/control.json salida/compras/v2/revision.json salida/compras/v2/cargas.json salida/compras/v2/comunas/
+            if git diff --cached --quiet; then echo "Sin cambios en los resúmenes."; break; fi
+            git commit -m "Datos: compras municipales v2 ($(date -u +%Y-%m-%d))"
+            if git push origin HEAD:main; then break; fi
+            echo "Choque con otra ejecución; reintento $intento"; sleep 10
+          done
+      - name: Publicar las órdenes por comuna en la rama "publicacion" (se reemplaza, sin historia)
+        run: |
+          mkdir -p /tmp/pub/compras
+          cp -r salida/compras/v2/ordenes /tmp/pub/compras/
+          cp salida/compras/v2/control.json /tmp/pub/compras/
+          cd /tmp/pub
+          git init -q
+          git checkout -q -b publicacion
+          git config user.name "cocina-codigopais"
+          git config user.email "cocina@users.noreply.github.com"
+          git add .
+          git commit -qm "Órdenes por comuna ($(date -u +%Y-%m-%d))"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" publicacion
