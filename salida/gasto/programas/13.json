@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 7,
- "mes_nombre": "julio",
- "publicado_fuente": "2026-08-31",
- "generado": "2026-11-15T19:15:21Z",
+ "mes": 10,
+ "mes_nombre": "octubre",
+ "publicado_fuente": "2026-11-30",
+ "generado": "2026-12-27T20:55:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-julio-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-julio-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/82a0f9d2-e1a4-477c-a150-666e5f1fc3f4/download/ejecucion-presupuestaria_nivel-nacional_a-julio-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/bc4bc03b-61aa-4680-b781-3ca025424011/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-julio-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/38672a31-cc2c-47bc-97a0-e84bc01932a0/download/ejecucion-presupuestaria_nivel-partida_a-julio-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/b1b56dd9-695c-47d1-b811-6d205a2f73d1/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-julio-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/eda1fe01-35ba-44de-9183-b40ff535f585/download/ejecucion-presupuestaria_nivel-programa_a-julio-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/737eccc6-d1be-4fae-8d7e-9b4874658916/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-julio-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,128 +29,128 @@
    "nombre_capitulo": "INSTITUTO DE DESARROLLO AGROPECUARIO",
    "programa": "01",
    "nombre_programa": "INSTITUTO DE DESARROLLO AGROPECUARIO",
-   "vigente": 265758194000,
-   "ejecutado": 158589135000
+   "vigente": 269467887000,
+   "ejecutado": 216804893000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "CORPORACIÓN NACIONAL FORESTAL",
    "programa": "03",
    "nombre_programa": "PROGRAMA DE MANEJO DEL FUEGO",
-   "vigente": 152472503000,
-   "ejecutado": 98789521000
+   "vigente": 172318741000,
+   "ejecutado": 119159393000
   },
   {
    "capitulo": "06",
    "nombre_capitulo": "COMISIÓN NACIONAL DE RIEGO",
    "programa": "01",
    "nombre_programa": "COMISIÓN NACIONAL DE RIEGO",
-   "vigente": 121115022000,
-   "ejecutado": 67675061000
+   "vigente": 121542482000,
+   "ejecutado": 99736468000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "SERVICIO AGRÍCOLA Y GANADERO",
    "programa": "01",
    "nombre_programa": "SERVICIO AGRÍCOLA Y GANADERO",
-   "vigente": 50125023000,
-   "ejecutado": 40514881000
-  },
-  {
-   "capitulo": "01",
-   "nombre_capitulo": "SUBSECRETARÍA DE AGRICULTURA",
-   "programa": "02",
-   "nombre_programa": "INVESTIGACIÓN E INNOVACIÓN TECNOLÓGICA SILVOAGROPECUARIA",
-   "vigente": 41352236000,
-   "ejecutado": 23090221000
+   "vigente": 88992987000,
+   "ejecutado": 67437169000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "SERVICIO AGRÍCOLA Y GANADERO",
    "programa": "04",
    "nombre_programa": "INSPECCIONES EXPORTACIONES SILVOAGROPECUARIAS",
-   "vigente": 41283875000,
-   "ejecutado": 18255410000
+   "vigente": 42856279000,
+   "ejecutado": 28234555000
+  },
+  {
+   "capitulo": "01",
+   "nombre_capitulo": "SUBSECRETARÍA DE AGRICULTURA",
+   "programa": "02",
+   "nombre_programa": "INVESTIGACIÓN E INNOVACIÓN TECNOLÓGICA SILVOAGROPECUARIA",
+   "vigente": 42402217000,
+   "ejecutado": 33761509000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "SERVICIO AGRÍCOLA Y GANADERO",
    "programa": "06",
    "nombre_programa": "VIGILANCIA Y CONTROL SILVOAGRÍCOLA",
-   "vigente": 40275731000,
-   "ejecutado": 21534303000
+   "vigente": 41817101000,
+   "ejecutado": 34281048000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "CORPORACIÓN NACIONAL FORESTAL",
    "programa": "05",
    "nombre_programa": "GESTIÓN FORESTAL",
-   "vigente": 32579402000,
-   "ejecutado": 15112803000
-  },
-  {
-   "capitulo": "04",
-   "nombre_capitulo": "SERVICIO AGRÍCOLA Y GANADERO",
-   "programa": "07",
-   "nombre_programa": "PROGRAMA DE CONTROLES FRONTERIZOS",
-   "vigente": 30724866000,
-   "ejecutado": 15037540000
+   "vigente": 34144987000,
+   "ejecutado": 23522915000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE AGRICULTURA",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE AGRICULTURA",
-   "vigente": 30414804000,
-   "ejecutado": 13586764000
+   "vigente": 31292732000,
+   "ejecutado": 22904396000
+  },
+  {
+   "capitulo": "04",
+   "nombre_capitulo": "SERVICIO AGRÍCOLA Y GANADERO",
+   "programa": "07",
+   "nombre_programa": "PROGRAMA DE CONTROLES FRONTERIZOS",
+   "vigente": 31290031000,
+   "ejecutado": 22151103000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "CORPORACIÓN NACIONAL FORESTAL",
    "programa": "01",
    "nombre_programa": "CORPORACIÓN NACIONAL FORESTAL",
-   "vigente": 27623336000,
-   "ejecutado": 14915101000
+   "vigente": 29790921000,
+   "ejecutado": 22547762000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "CORPORACIÓN NACIONAL FORESTAL",
    "programa": "04",
    "nombre_programa": "ÁREAS SILVESTRES PROTEGIDAS",
-   "vigente": 23038518000,
-   "ejecutado": 11781402000
-  },
-  {
-   "capitulo": "04",
-   "nombre_capitulo": "SERVICIO AGRÍCOLA Y GANADERO",
-   "programa": "05",
-   "nombre_programa": "PROGRAMA DESARROLLO GANADERO",
-   "vigente": 18589667000,
-   "ejecutado": 10324007000
+   "vigente": 23629384000,
+   "ejecutado": 17090776000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "CORPORACIÓN NACIONAL FORESTAL",
    "programa": "07",
    "nombre_programa": "PROGRAMAS DE EMPLEOS",
-   "vigente": 17078511000,
-   "ejecutado": 6923357000
+   "vigente": 23059461000,
+   "ejecutado": 13306009000
+  },
+  {
+   "capitulo": "04",
+   "nombre_capitulo": "SERVICIO AGRÍCOLA Y GANADERO",
+   "programa": "05",
+   "nombre_programa": "PROGRAMA DESARROLLO GANADERO",
+   "vigente": 19111757000,
+   "ejecutado": 15080122000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "SERVICIO AGRÍCOLA Y GANADERO",
    "programa": "09",
    "nombre_programa": "LABORATORIOS",
-   "vigente": 9835438000,
-   "ejecutado": 4934746000
+   "vigente": 10058896000,
+   "ejecutado": 7284897000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "SERVICIO AGRÍCOLA Y GANADERO",
    "programa": "08",
    "nombre_programa": "PROGRAMA GESTIÓN Y CONSERVACIÓN DE RECURSOS NATURALES RENOVABLES",
-   "vigente": 9704658000,
-   "ejecutado": 4808966000
+   "vigente": 9991252000,
+   "ejecutado": 7233172000
   },
   {
    "capitulo": "02",
@@ -158,23 +158,23 @@
    "programa": "01",
    "nombre_programa": "OFICINA DE ESTUDIOS Y POLÍTICAS AGRARIAS",
    "vigente": 8387428000,
-   "ejecutado": 4285296000
+   "ejecutado": 6896841000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE AGRICULTURA",
    "programa": "04",
    "nombre_programa": "INNOVACIÓN Y FORTALECIMIENTO INSTITUCIONAL PARA LA SEGURIDAD ALIMENTARIA",
-   "vigente": 5029073000,
-   "ejecutado": 438260000
+   "vigente": 5260324000,
+   "ejecutado": 1036493000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "CORPORACIÓN NACIONAL FORESTAL",
    "programa": "06",
    "nombre_programa": "PROGRAMA  DE ARBORIZACIÓN URBANA",
-   "vigente": 2874184000,
-   "ejecutado": 1242246000
+   "vigente": 2957002000,
+   "ejecutado": 1970649000
   }
  ],
  "nota": "Montos brutos: incluyen transferencias entre servicios del mismo ministerio."

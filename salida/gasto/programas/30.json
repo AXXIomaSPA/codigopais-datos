@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 7,
- "mes_nombre": "julio",
- "publicado_fuente": "2026-08-31",
- "generado": "2026-11-15T19:15:21Z",
+ "mes": 10,
+ "mes_nombre": "octubre",
+ "publicado_fuente": "2026-11-30",
+ "generado": "2026-12-27T20:55:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-julio-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-julio-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/82a0f9d2-e1a4-477c-a150-666e5f1fc3f4/download/ejecucion-presupuestaria_nivel-nacional_a-julio-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/bc4bc03b-61aa-4680-b781-3ca025424011/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-julio-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/38672a31-cc2c-47bc-97a0-e84bc01932a0/download/ejecucion-presupuestaria_nivel-partida_a-julio-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/b1b56dd9-695c-47d1-b811-6d205a2f73d1/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-julio-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/eda1fe01-35ba-44de-9183-b40ff535f585/download/ejecucion-presupuestaria_nivel-programa_a-julio-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/737eccc6-d1be-4fae-8d7e-9b4874658916/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-julio-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,24 +29,24 @@
    "nombre_capitulo": "AGENCIA NACIONAL DE INVESTIGACIÓN Y DESARROLLO",
    "programa": "01",
    "nombre_programa": "AGENCIA NACIONAL DE INVESTIGACIÓN Y DESARROLLO",
-   "vigente": 463903845000,
-   "ejecutado": 244339302000
+   "vigente": 461183845000,
+   "ejecutado": 340871875000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
    "programa": "02",
    "nombre_programa": "FONDO DE INNOVACIÓN, CIENCIA Y TECNOLOGÍA",
-   "vigente": 198931308000,
-   "ejecutado": 13793116000
+   "vigente": 196081308000,
+   "ejecutado": 75668062000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "AGENCIA NACIONAL DE INVESTIGACIÓN Y DESARROLLO",
    "programa": "03",
    "nombre_programa": "CAPACIDADES TECNOLÓGICAS",
-   "vigente": 52383275000,
-   "ejecutado": 13817414000
+   "vigente": 52228140000,
+   "ejecutado": 23080519000
   },
   {
    "capitulo": "01",
@@ -54,15 +54,15 @@
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
    "vigente": 23494699000,
-   "ejecutado": 12621543000
+   "ejecutado": 18370941000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "AGENCIA NACIONAL DE INVESTIGACIÓN Y DESARROLLO",
    "programa": "02",
    "nombre_programa": "INICIATIVA CIENTÍFICA MILENIO",
-   "vigente": 22336119000,
-   "ejecutado": 5750801000
+   "vigente": 22361254000,
+   "ejecutado": 11286498000
   },
   {
    "capitulo": "01",
@@ -70,7 +70,7 @@
    "programa": "03",
    "nombre_programa": "SECRETARÍA EJECUTIVA CONSEJO NACIONAL DE CTCI",
    "vigente": 666050000,
-   "ejecutado": 258742000
+   "ejecutado": 376988000
   }
  ],
  "nota": "Montos brutos: incluyen transferencias entre servicios del mismo ministerio."

@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 7,
- "mes_nombre": "julio",
- "publicado_fuente": "2026-08-31",
- "generado": "2026-11-15T19:15:21Z",
+ "mes": 10,
+ "mes_nombre": "octubre",
+ "publicado_fuente": "2026-11-30",
+ "generado": "2026-12-27T20:55:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-julio-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-julio-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/82a0f9d2-e1a4-477c-a150-666e5f1fc3f4/download/ejecucion-presupuestaria_nivel-nacional_a-julio-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/bc4bc03b-61aa-4680-b781-3ca025424011/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-julio-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/38672a31-cc2c-47bc-97a0-e84bc01932a0/download/ejecucion-presupuestaria_nivel-partida_a-julio-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/b1b56dd9-695c-47d1-b811-6d205a2f73d1/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-julio-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/eda1fe01-35ba-44de-9183-b40ff535f585/download/ejecucion-presupuestaria_nivel-programa_a-julio-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/737eccc6-d1be-4fae-8d7e-9b4874658916/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-julio-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -24,122 +24,122 @@
  "definicion": "Gasto del Gobierno Central consolidado: personal, bienes y servicios, prestaciones, transferencias, inversión e intereses de la deuda. No incluye operaciones financieras (activos financieros, préstamos, amortización de la deuda ni deuda flotante), que se informan aparte.",
  "totales": {
   "ley_inicial": 84381379740000,
-  "vigente": 83651827221000,
-  "ejecutado": 47496494147000,
-  "porcentaje": 56.77878861093958
+  "vigente": 85207327708000,
+  "ejecutado": 68998189390000,
+  "porcentaje": 80.97682587400503
  },
  "por_tipo": [
   {
    "codigo": "24",
    "nombre": "Transferencias corrientes",
-   "vigente": 28688992152000,
-   "ejecutado": 15497772931000
+   "vigente": 28212024448000,
+   "ejecutado": 22528297678000
   },
   {
    "codigo": "21",
    "nombre": "Gastos en personal",
-   "vigente": 17114030487000,
-   "ejecutado": 10648301907000
+   "vigente": 18048140570000,
+   "ejecutado": 15227963572000
   },
   {
    "codigo": "23",
    "nombre": "Prestaciones de seguridad social",
-   "vigente": 15935259825000,
-   "ejecutado": 9590689079000
+   "vigente": 16249015306000,
+   "ejecutado": 13870576515000
   },
   {
    "codigo": "33",
    "nombre": "Transferencias de capital",
-   "vigente": 7330061411000,
-   "ejecutado": 3547947886000
+   "vigente": 7493015108000,
+   "ejecutado": 5385160951000
   },
   {
    "codigo": "22",
    "nombre": "Bienes y servicios de consumo",
-   "vigente": 6762874110000,
-   "ejecutado": 4228056636000
+   "vigente": 7439740317000,
+   "ejecutado": 6091039586000
   },
   {
    "codigo": "31",
    "nombre": "Iniciativas de inversión",
-   "vigente": 4444823383000,
-   "ejecutado": 1919382408000
+   "vigente": 4381448697000,
+   "ejecutado": 2782824087000
   },
   {
    "codigo": "34.int",
    "nombre": "Intereses de la deuda",
-   "vigente": 2983680334000,
-   "ejecutado": 1840904269000
+   "vigente": 2983661025000,
+   "ejecutado": 2768958664000
   },
   {
    "codigo": "29",
    "nombre": "Adquisición de activos no financieros",
-   "vigente": 324049978000,
-   "ejecutado": 71087392000
+   "vigente": 330514750000,
+   "ejecutado": 126338587000
   },
   {
    "codigo": "26",
    "nombre": "Otros gastos corrientes",
-   "vigente": 34443731000,
-   "ejecutado": 137018228000
+   "vigente": 37654677000,
+   "ejecutado": 194888982000
   },
   {
    "codigo": "25",
    "nombre": "Integros al fisco",
-   "vigente": 33611810000,
-   "ejecutado": 15333411000
+   "vigente": 32112810000,
+   "ejecutado": 22140768000
   }
  ],
  "operaciones_financieras": [
   {
    "codigo": "30",
    "nombre": "Adquisición de activos financieros",
-   "vigente": 1534837127000,
-   "ejecutado": 3659434740000
+   "vigente": 1531140753000,
+   "ejecutado": 2751205708000
   },
   {
    "codigo": "32",
    "nombre": "Préstamos otorgados",
-   "vigente": 2460633165000,
-   "ejecutado": 1324571803000
+   "vigente": 2487141136000,
+   "ejecutado": 1775382942000
   },
   {
    "codigo": "34.01",
    "nombre": "Amortización de la deuda interna",
-   "vigente": 5314501044000,
-   "ejecutado": 5699509084000
+   "vigente": 5314408050000,
+   "ejecutado": 9731557451000
   },
   {
    "codigo": "34.02",
    "nombre": "Amortización de la deuda externa",
    "vigente": 50754975000,
-   "ejecutado": 42909755000
+   "ejecutado": 45131206000
   },
   {
    "codigo": "34.07",
    "nombre": "Deuda flotante (pago de obligaciones de años anteriores)",
-   "vigente": 2876592924000,
-   "ejecutado": 2803018141000
+   "vigente": 3080604180000,
+   "ejecutado": 2980478518000
   }
  ],
  "mensual": [
   {
    "mes": 1,
    "nombre": "enero",
-   "ejecutado_mes": null,
-   "acumulado": null
+   "ejecutado_mes": 5726177621000,
+   "acumulado": 5726177621000
   },
   {
    "mes": 2,
    "nombre": "febrero",
-   "ejecutado_mes": null,
-   "acumulado": null
+   "ejecutado_mes": 6591541015000,
+   "acumulado": 12317718636000
   },
   {
    "mes": 3,
    "nombre": "marzo",
-   "ejecutado_mes": null,
-   "acumulado": null
+   "ejecutado_mes": 7747162781000,
+   "acumulado": 20064881417000
   },
   {
    "mes": 4,
@@ -150,8 +150,8 @@
   {
    "mes": 5,
    "nombre": "mayo",
-   "ejecutado_mes": null,
-   "acumulado": null
+   "ejecutado_mes": 6553994190000,
+   "acumulado": 33913170180000
   },
   {
    "mes": 6,
@@ -164,14 +164,32 @@
    "nombre": "julio",
    "ejecutado_mes": 6605890609000,
    "acumulado": 47496494147000
+  },
+  {
+   "mes": 8,
+   "nombre": "agosto",
+   "ejecutado_mes": 6376823753000,
+   "acumulado": 53873317900000
+  },
+  {
+   "mes": 9,
+   "nombre": "septiembre",
+   "ejecutado_mes": null,
+   "acumulado": null
+  },
+  {
+   "mes": 10,
+   "nombre": "octubre",
+   "ejecutado_mes": 7527552056000,
+   "acumulado": 68998189390000
   }
  ],
  "comparacion": {
   "anio_anterior": 2025,
-  "ejecutado_anterior": 45866698140000,
-  "variacion_nominal": 3.5533318793197877,
-  "ipc_12_meses": 3.5,
-  "variacion_real": 0.0515283858162352,
-  "fuente_anterior": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-julio-de-2025-del-gobierno-central-total"
+  "ejecutado_anterior": 65908669972000,
+  "variacion_nominal": 4.6875766409981034,
+  "ipc_12_meses": 4.5,
+  "variacion_real": 0.17949917798862902,
+  "fuente_anterior": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2025-del-gobierno-central-total"
  }
 }

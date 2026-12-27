@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 7,
- "mes_nombre": "julio",
- "publicado_fuente": "2026-08-31",
- "generado": "2026-11-15T19:15:21Z",
+ "mes": 10,
+ "mes_nombre": "octubre",
+ "publicado_fuente": "2026-11-30",
+ "generado": "2026-12-27T20:55:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-julio-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-julio-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/82a0f9d2-e1a4-477c-a150-666e5f1fc3f4/download/ejecucion-presupuestaria_nivel-nacional_a-julio-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/bc4bc03b-61aa-4680-b781-3ca025424011/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-julio-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/38672a31-cc2c-47bc-97a0-e84bc01932a0/download/ejecucion-presupuestaria_nivel-partida_a-julio-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/b1b56dd9-695c-47d1-b811-6d205a2f73d1/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-julio-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/eda1fe01-35ba-44de-9183-b40ff535f585/download/ejecucion-presupuestaria_nivel-programa_a-julio-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/737eccc6-d1be-4fae-8d7e-9b4874658916/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-julio-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,136 +29,136 @@
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "04",
    "nombre_programa": "DIRECCIÓN DE VIALIDAD",
-   "vigente": 1911191643000,
-   "ejecutado": 973857876000
+   "vigente": 1906937641000,
+   "ejecutado": 1372001212000
   },
   {
    "capitulo": "03",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE CONCESIONES DE OBRAS PÚBLICAS",
    "programa": "01",
    "nombre_programa": "DIRECCIÓN GENERAL DE CONCESIONES DE OBRAS PÚBLICAS",
-   "vigente": 1000278452000,
-   "ejecutado": 424065283000
+   "vigente": 1001718829000,
+   "ejecutado": 750948130000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "14",
    "nombre_programa": "INFRAESTRUCTURA PARA EL BUEN VIVIR",
-   "vigente": 337150898000,
-   "ejecutado": 110899629000
+   "vigente": 337080301000,
+   "ejecutado": 162561958000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "12",
    "nombre_programa": "SUBDIRECCIÓN DE SERVICIOS SANITARIOS RURALES",
-   "vigente": 300397052000,
-   "ejecutado": 132130489000
+   "vigente": 301013746000,
+   "ejecutado": 194220402000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "03",
    "nombre_programa": "DIRECCIÓN DE OBRAS HIDRÁULICAS",
-   "vigente": 232290398000,
-   "ejecutado": 91053135000
+   "vigente": 233899697000,
+   "ejecutado": 137022506000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "34",
    "nombre_programa": "CONSERVACIONES POR ADMINISTRACIÓN DIRECTA - DIRECCIÓN DE VIALIDAD",
-   "vigente": 190318206000,
-   "ejecutado": 87362309000
+   "vigente": 207503125000,
+   "ejecutado": 137854932000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "07",
    "nombre_programa": "DIRECCIÓN DE AEROPUERTOS",
-   "vigente": 133760511000,
-   "ejecutado": 60982808000
+   "vigente": 134407216000,
+   "ejecutado": 82186288000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "06",
    "nombre_programa": "DIRECCIÓN DE OBRAS PORTUARIAS",
-   "vigente": 123450849000,
-   "ejecutado": 72506392000
+   "vigente": 124083724000,
+   "ejecutado": 94954503000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "02",
    "nombre_programa": "DIRECCIÓN DE ARQUITECTURA",
-   "vigente": 46057934000,
-   "ejecutado": 26995718000
+   "vigente": 57049082000,
+   "ejecutado": 41364658000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE AGUAS",
    "programa": "01",
    "nombre_programa": "DIRECCIÓN GENERAL DE AGUAS",
-   "vigente": 35210341000,
-   "ejecutado": 13647701000
+   "vigente": 36736517000,
+   "ejecutado": 21983736000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SECRETARÍA Y ADMINISTRACIÓN GENERAL",
    "programa": "01",
    "nombre_programa": "SECRETARÍA Y ADMINISTRACIÓN GENERAL",
-   "vigente": 33409093000,
-   "ejecutado": 17096632000
+   "vigente": 34564503000,
+   "ejecutado": 25712117000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "22",
    "nombre_programa": "MANDATOS MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO",
-   "vigente": 23252200000,
-   "ejecutado": 5473407000
+   "vigente": 22326653000,
+   "ejecutado": 6843942000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "09",
    "nombre_programa": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
-   "vigente": 19340790000,
-   "ejecutado": 5455246000
-  },
-  {
-   "capitulo": "02",
-   "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
-   "programa": "26",
-   "nombre_programa": "CONSTRUCCIÓN, REPARACIÓN Y MANTENCIÓN DE TRANSBORDADORES",
-   "vigente": 17275534000,
-   "ejecutado": 5392661000
+   "vigente": 19678764000,
+   "ejecutado": 8549426000
   },
   {
    "capitulo": "07",
    "nombre_capitulo": "SUPERINTENDENCIA DE SERVICIOS SANITARIOS",
    "programa": "01",
    "nombre_programa": "SUPERINTENDENCIA DE SERVICIOS SANITARIOS",
-   "vigente": 17249820000,
-   "ejecutado": 9810266000
+   "vigente": 18544987000,
+   "ejecutado": 14298800000
+  },
+  {
+   "capitulo": "02",
+   "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
+   "programa": "26",
+   "nombre_programa": "CONSTRUCCIÓN, REPARACIÓN Y MANTENCIÓN DE TRANSBORDADORES",
+   "vigente": 17292849000,
+   "ejecutado": 9197254000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "24",
    "nombre_programa": "ADMINISTRACIÓN DE INFRAESTRUCTURAS - DIRECCIÓN DE VIALIDAD",
-   "vigente": 15376138000,
-   "ejecutado": 7412803000
+   "vigente": 16597603000,
+   "ejecutado": 11131359000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "13",
    "nombre_programa": "DIRECCIÓN DE CONTABILIDAD Y FINANZAS",
-   "vigente": 11671437000,
-   "ejecutado": 7219355000
+   "vigente": 12493693000,
+   "ejecutado": 10483803000
   },
   {
    "capitulo": "02",
@@ -166,39 +166,47 @@
    "programa": "23",
    "nombre_programa": "ADMINISTRACIÓN DE INFRAESTRUCTURAS - DIRECCIÓN DE OBRAS HIDRÁULICAS",
    "vigente": 10954062000,
-   "ejecutado": 5535806000
+   "ejecutado": 9096095000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "11",
    "nombre_programa": "DIRECCIÓN DE PLANEAMIENTO",
-   "vigente": 8336313000,
-   "ejecutado": 4484431000
+   "vigente": 8736663000,
+   "ejecutado": 7546117000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE AGUAS",
    "programa": "04",
    "nombre_programa": "PROGRAMA TRAMITACIÓN DE EXPEDIENTES",
-   "vigente": 6038309000,
-   "ejecutado": 3512935000
+   "vigente": 6494795000,
+   "ejecutado": 5121284000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE AGUAS",
    "programa": "03",
    "nombre_programa": "GESTIÓN HÍDRICA Y ORGANIZACIONES",
-   "vigente": 5575335000,
-   "ejecutado": 1929110000
+   "vigente": 5750884000,
+   "ejecutado": 2759907000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
    "programa": "10",
    "nombre_programa": "FISCALÍA MINISTERIO DE OBRAS PÚBLICAS",
-   "vigente": 4495840000,
-   "ejecutado": 2875687000
+   "vigente": 4934967000,
+   "ejecutado": 4097454000
+  },
+  {
+   "capitulo": "02",
+   "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
+   "programa": "37",
+   "nombre_programa": "CONSERVACIONES POR ADMINISTRACIÓN DIRECTA - DIRECCIÓN DE AEROPUERTOS",
+   "vigente": 3368360000,
+   "ejecutado": 2284095000
   },
   {
    "capitulo": "04",
@@ -206,23 +214,15 @@
    "programa": "02",
    "nombre_programa": "ADMINISTRACIÓN DE INFRAESTRUCTURAS - DIRECCIÓN GENERAL DE AGUAS",
    "vigente": 3358194000,
-   "ejecutado": 1123110000
-  },
-  {
-   "capitulo": "02",
-   "nombre_capitulo": "DIRECCIÓN GENERAL DE OBRAS PÚBLICAS",
-   "programa": "37",
-   "nombre_programa": "CONSERVACIONES POR ADMINISTRACIÓN DIRECTA - DIRECCIÓN DE AEROPUERTOS",
-   "vigente": 3306745000,
-   "ejecutado": 1336359000
+   "ejecutado": 2164350000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "INSTITUTO NACIONAL DE HIDRÁULICA",
    "programa": "01",
    "nombre_programa": "INSTITUTO NACIONAL DE HIDRÁULICA",
-   "vigente": 3169676000,
-   "ejecutado": 1331733000
+   "vigente": 3256077000,
+   "ejecutado": 2102846000
   },
   {
    "capitulo": "02",
@@ -230,7 +230,7 @@
    "programa": "64",
    "nombre_programa": "DIRECCIÓN DE VIALIDAD - FET - INCENDIOS",
    "vigente": 1000000,
-   "ejecutado": 0
+   "ejecutado": 97000
   }
  ],
  "nota": "Montos brutos: incluyen transferencias entre servicios del mismo ministerio."

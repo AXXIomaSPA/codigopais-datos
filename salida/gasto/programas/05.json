@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 7,
- "mes_nombre": "julio",
- "publicado_fuente": "2026-08-31",
- "generado": "2026-11-15T19:15:21Z",
+ "mes": 10,
+ "mes_nombre": "octubre",
+ "publicado_fuente": "2026-11-30",
+ "generado": "2026-12-27T20:55:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-julio-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-julio-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/82a0f9d2-e1a4-477c-a150-666e5f1fc3f4/download/ejecucion-presupuestaria_nivel-nacional_a-julio-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/bc4bc03b-61aa-4680-b781-3ca025424011/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-julio-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/38672a31-cc2c-47bc-97a0-e84bc01932a0/download/ejecucion-presupuestaria_nivel-partida_a-julio-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/b1b56dd9-695c-47d1-b811-6d205a2f73d1/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-julio-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/b27debcc-267b-4a3e-a388-ff9e4e6e695f/resource/eda1fe01-35ba-44de-9183-b40ff535f585/download/ejecucion-presupuestaria_nivel-programa_a-julio-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/ff2a4bb4-ab38-4278-9509-cf0e0234fe9a/resource/737eccc6-d1be-4fae-8d7e-9b4874658916/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-julio-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,24 +29,24 @@
    "nombre_capitulo": "SUBSECRETARÍA DEL INTERIOR",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DEL INTERIOR",
-   "vigente": 329482356000,
-   "ejecutado": 257573188000
+   "vigente": 394849890000,
+   "ejecutado": 368531600000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
    "programa": "03",
    "nombre_programa": "PROGRAMAS DE DESARROLLO LOCAL",
-   "vigente": 235032618000,
-   "ejecutado": 108164036000
+   "vigente": 367372836000,
+   "ejecutado": 229117290000
   },
   {
    "capitulo": "09",
    "nombre_capitulo": "SERVICIO NACIONAL PARA PREVENCIÓN Y REHABILITACIÓN CONSUMO DE DROGAS Y ALCOHOL",
    "programa": "01",
    "nombre_programa": "SERVICIO NACIONAL PARA PREVENCIÓN Y REHABILITACIÓN CONSUMO DE DROGAS Y ALCOHOL",
-   "vigente": 93761818000,
-   "ejecutado": 50065316000
+   "vigente": 94505405000,
+   "ejecutado": 73253150000
   },
   {
    "capitulo": "10",
@@ -54,23 +54,31 @@
    "programa": "04",
    "nombre_programa": "BOMBEROS DE CHILE",
    "vigente": 59651069000,
-   "ejecutado": 29810548000
+   "ejecutado": 41197715000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "SERVICIO DE GOBIERNO INTERIOR",
    "programa": "01",
    "nombre_programa": "SERVICIO DE GOBIERNO INTERIOR",
-   "vigente": 52681398000,
-   "ejecutado": 30202998000
+   "vigente": 54111715000,
+   "ejecutado": 44086492000
+  },
+  {
+   "capitulo": "35",
+   "nombre_capitulo": "SERVICIO NACIONAL DE MIGRACIONES",
+   "programa": "01",
+   "nombre_programa": "SERVICIO NACIONAL DE MIGRACIONES",
+   "vigente": 40459041000,
+   "ejecutado": 34951753000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "SERVICIO DE GOBIERNO INTERIOR",
    "programa": "03",
    "nombre_programa": "ADMINISTRACIÓN DE COMPLEJOS FRONTERIZOS",
-   "vigente": 31939410000,
-   "ejecutado": 16117345000
+   "vigente": 39027385000,
+   "ejecutado": 24093797000
   },
   {
    "capitulo": "04",
@@ -78,23 +86,23 @@
    "programa": "01",
    "nombre_programa": "SERVICIO NACIONAL DE PREVENCIÓN Y RESPUESTA ANTE DESASTRES",
    "vigente": 29686276000,
-   "ejecutado": 17226449000
+   "ejecutado": 25810886000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
-   "vigente": 25882063000,
-   "ejecutado": 15249742000
+   "vigente": 26329723000,
+   "ejecutado": 21517275000
   },
   {
-   "capitulo": "35",
-   "nombre_capitulo": "SERVICIO NACIONAL DE MIGRACIONES",
-   "programa": "01",
-   "nombre_programa": "SERVICIO NACIONAL DE MIGRACIONES",
-   "vigente": 25795636000,
-   "ejecutado": 15856589000
+   "capitulo": "05",
+   "nombre_capitulo": "SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
+   "programa": "05",
+   "nombre_programa": "TRANSFERENCIAS A GOBIERNOS REGIONALES",
+   "vigente": 22009608000,
+   "ejecutado": 16795350000
   },
   {
    "capitulo": "07",
@@ -102,15 +110,7 @@
    "programa": "01",
    "nombre_programa": "AGENCIA NACIONAL DE INTELIGENCIA",
    "vigente": 10510409000,
-   "ejecutado": 5930718000
-  },
-  {
-   "capitulo": "05",
-   "nombre_capitulo": "SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
-   "programa": "05",
-   "nombre_programa": "TRANSFERENCIAS A GOBIERNOS REGIONALES",
-   "vigente": 8974011000,
-   "ejecutado": 14963836000
+   "ejecutado": 8660251000
   },
   {
    "capitulo": "05",
@@ -118,7 +118,7 @@
    "programa": "02",
    "nombre_programa": "FORTALECIMIENTO DE LA GESTIÓN SUBNACIONAL",
    "vigente": 5761902000,
-   "ejecutado": 596018000
+   "ejecutado": 1890842000
   },
   {
    "capitulo": "10",
@@ -126,7 +126,7 @@
    "programa": "02",
    "nombre_programa": "RED DE CONECTIVIDAD SEGURA DEL ESTADO",
    "vigente": 4765371000,
-   "ejecutado": 1752614000
+   "ejecutado": 3237920000
   },
   {
    "capitulo": "10",
@@ -134,7 +134,7 @@
    "programa": "07",
    "nombre_programa": "PROGRAMA DE ASUNTOS INDÍGENAS",
    "vigente": 2647801000,
-   "ejecutado": 768629000
+   "ejecutado": 1099030000
   },
   {
    "capitulo": "10",
@@ -142,7 +142,7 @@
    "programa": "03",
    "nombre_programa": "FONDO SOCIAL",
    "vigente": 2528084000,
-   "ejecutado": 351736000
+   "ejecutado": 887022000
   }
  ],
  "nota": "Montos brutos: incluyen transferencias entre servicios del mismo ministerio."
