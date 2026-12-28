@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T21:54:57Z",
+ "generado": "2026-12-28T23:36:07Z",
  "anio_base": 2025,
  "anio_actual": 2026,
  "unidad": "pesos chilenos",
@@ -43,7 +43,7 @@
   {
    "anio": 2018,
    "monto": 2197064385687,
-   "monto_real": 3167251400667,
+   "monto_real": 3161575651004,
    "parcial": false
   },
   {
