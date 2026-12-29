@@ -1,8 +1,6 @@
 {
- "generado": "2026-10-23T16:10:39+00:00",
+ "generado": "2026-12-29T21:47:46+00:00",
  "periodo": [
-  "2025-10",
-  "2025-11",
   "2025-12",
   "2026-1",
   "2026-2",
@@ -12,39 +10,12 @@
   "2026-6",
   "2026-7",
   "2026-8",
-  "2026-9"
+  "2026-9",
+  "2026-10",
+  "2026-11"
  ],
- "encabezados_corregidos": 14,
+ "encabezados_corregidos": 18,
  "ejemplos_encabezados": [
-  {
-   "codigo": "3833-784-SE25",
-   "encabezado": 173338172940,
-   "items": 4387643,
-   "organismo": "I MUNICIPALIDAD DE RIO BUENO",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3833-784-SE25"
-  },
-  {
-   "codigo": "765967-8-SE25",
-   "encabezado": 3007679874,
-   "items": 75868,
-   "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=765967-8-SE25"
-  },
-  {
-   "codigo": "2594-1088-TD25",
-   "encabezado": 127731092,
-   "items": 15000,
-   "organismo": "I MUNICIPALIDAD DE CONCON",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2594-1088-TD25"
-  },
-  {
-   "codigo": "528208-238-SE25",
-   "moneda_corregida": true,
-   "encabezado": 1515784,
-   "items": 1515784,
-   "organismo": "I.MUNICIPALIDAD DE CERRO NAVIA",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=528208-238-SE25"
-  },
   {
    "codigo": "3833-1046-SE25",
    "encabezado": 174958629384,
@@ -115,6 +86,62 @@
    "items": 472739,
    "organismo": "I MUNICIPALIDAD DE LONQUIMAY",
    "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4058-225-SE26"
+  },
+  {
+   "codigo": "1076403-40-SE26",
+   "encabezado": 1729391933,
+   "items": 1762743,
+   "organismo": "SUBSECRETARIA DE RELACIONES EXTERIORES",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1076403-40-SE26"
+  },
+  {
+   "codigo": "1070620-9757-TD26",
+   "encabezado": 58614286,
+   "items": 5136000,
+   "organismo": "HOSPITAL DOCTOR ERNESTO TORRES GALDAMES",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1070620-9757-TD26"
+  },
+  {
+   "codigo": "766406-4-SE26",
+   "encabezado": 4063504683,
+   "items": 98319,
+   "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=766406-4-SE26"
+  },
+  {
+   "codigo": "766406-5-SE26",
+   "encabezado": 3266252826,
+   "items": 79029,
+   "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=766406-5-SE26"
+  },
+  {
+   "codigo": "1003-167-SE26",
+   "encabezado": 240336134,
+   "items": 7173200,
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1003-167-SE26"
+  },
+  {
+   "codigo": "1220190-1051-SE26",
+   "encabezado": 224833239,
+   "items": 226537,
+   "organismo": "SERVICIO NACIONAL DE MIGRACIONES",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1220190-1051-SE26"
+  },
+  {
+   "codigo": "1220190-1093-SE26",
+   "encabezado": 206765538,
+   "items": 208332,
+   "organismo": "SERVICIO NACIONAL DE MIGRACIONES",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1220190-1093-SE26"
+  },
+  {
+   "codigo": "4809-103-TD26",
+   "encabezado": 168067227,
+   "items": 1,
+   "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4809-103-TD26"
   }
  ],
  "ordenes_sin_tipo_de_cambio": 0,
@@ -164,45 +191,6 @@
    "comuna": "Ñuñoa"
   },
   {
-   "codigo": "2359-179-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2359-179-SE25",
-   "nombre": "CONCESIÓN DEL SERVICIO DE ASEO Y ORNATO DE LA COMUNA DE TALCAHUANO DESDE 2359-12-LR25",
-   "proveedor": "Preserva Ltda",
-   "monto": 25709243697,
-   "fecha": "2025-10-01",
-   "tipo": "licitacion_publica",
-   "tema": "basura",
-   "unidad": "DEPTO.  ADMINISTRATIVO",
-   "revisar": true,
-   "comuna": "Talcahuano"
-  },
-  {
-   "codigo": "2560-105-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2560-105-SE25",
-   "nombre": "ORDEN DE COMPRA DESDE 2560-1-LR25",
-   "proveedor": "BITACORA",
-   "monto": 23731282114,
-   "fecha": "2025-11-28",
-   "tipo": "licitacion_publica",
-   "tema": "basura",
-   "unidad": "COMITÉ DE PROPUESTAS PÚBLICAS",
-   "revisar": true,
-   "comuna": "Las Condes"
-  },
-  {
-   "codigo": "2560-81-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2560-81-SE25",
-   "nombre": "ORDEN DE COMPRA DESDE 2560-1-LR25",
-   "proveedor": "BITACORA",
-   "monto": 23561716733,
-   "fecha": "2025-11-27",
-   "tipo": "licitacion_publica",
-   "tema": "basura",
-   "unidad": "COMITÉ DE PROPUESTAS PÚBLICAS",
-   "revisar": true,
-   "comuna": "Las Condes"
-  },
-  {
    "codigo": "1658-5201-SE25",
    "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1658-5201-SE25",
    "nombre": "ORDEN DE COMPRA DESDE 1658-313-LR25",
@@ -229,12 +217,38 @@
    "comuna": "Arica"
   },
   {
-   "codigo": "2490-285-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2490-285-SE25",
-   "nombre": "ORDEN DE COMPRA DESDE 2490-66-LR25",
-   "proveedor": "Persona natural o empresa individual",
-   "monto": 18072538000,
-   "fecha": "2025-10-02",
+   "codigo": "4058-318-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4058-318-SE26",
+   "nombre": "SEGUROS BIENES INMUEBLES Y DE VEHICULOS DSM,",
+   "proveedor": "HDI SEGUROS S.A.",
+   "monto": 19736941552,
+   "fecha": "2026-11-18",
+   "tipo": "licitacion_publica",
+   "tema": "salud",
+   "unidad": "4058-Salud",
+   "revisar": true,
+   "comuna": "Lonquimay"
+  },
+  {
+   "codigo": "4058-278-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4058-278-SE26",
+   "nombre": "SEGUROS BIENES INMUEBLES Y DE VEHICULOS DSM, CUOTA 2 DE 12,",
+   "proveedor": "HDI SEGUROS S.A.",
+   "monto": 19582191157,
+   "fecha": "2026-10-20",
+   "tipo": "licitacion_publica",
+   "tema": "salud",
+   "unidad": "4058-Salud",
+   "revisar": true,
+   "comuna": "Lonquimay"
+  },
+  {
+   "codigo": "2490-128-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2490-128-SE26",
+   "nombre": "ORDEN DE COMPRA DESDE 2490-26-LR26",
+   "proveedor": "DEMARCO S.A.",
+   "monto": 17568000000,
+   "fecha": "2026-10-07",
    "tipo": "licitacion_publica",
    "tema": "basura",
    "unidad": "Dirección de Secpla",
@@ -255,17 +269,17 @@
    "comuna": "La Florida"
   },
   {
-   "codigo": "1431841-410-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1431841-410-SE25",
-   "nombre": "SERV. RESIDUOS SOLIDOS COMUNAL ID 143184-19-LR25",
-   "proveedor": "Servitrans",
-   "monto": 16717536000,
-   "fecha": "2025-10-08",
+   "codigo": "4459-14-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4459-14-SE26",
+   "nombre": "CONSTRUCCIÓN CASETAS SANITARIAS ZONA URBANA- COMUNA DE PICHILEMU ZONA 1",
+   "proveedor": "MONTAJES INDUSTRIALES MONTEC S.A.",
+   "monto": 17099981231,
+   "fecha": "2026-11-27",
    "tipo": "licitacion_publica",
-   "tema": "basura",
-   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
+   "tema": "calles",
+   "unidad": "Departamento de Proyectos",
    "revisar": true,
-   "comuna": "Recoleta"
+   "comuna": "Pichilemu"
   },
   {
    "codigo": "2378-80-SE26",
@@ -307,6 +321,32 @@
    "comuna": "Copiapó"
   },
   {
+   "codigo": "2735-1277-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2735-1277-SE26",
+   "nombre": "ORDEN DE COMPRA DESDE 2735-109-LR26",
+   "proveedor": "NUCLEO PAISAJISMO S.A.",
+   "monto": 12502326613,
+   "fecha": "2026-10-02",
+   "tipo": "licitacion_publica",
+   "tema": "areas_verdes",
+   "unidad": "Municipalidad de lo Barnechea - Adquisiciones - Consistorial",
+   "revisar": true,
+   "comuna": "Lo Barnechea"
+  },
+  {
+   "codigo": "2735-1088-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2735-1088-SE26",
+   "nombre": "ORDEN DE COMPRA DESDE 2735-109-LR26",
+   "proveedor": "NUCLEO PAISAJISMO S.A.",
+   "monto": 12144843948,
+   "fecha": "2026-10-01",
+   "tipo": "licitacion_publica",
+   "tema": "areas_verdes",
+   "unidad": "Municipalidad de lo Barnechea - Adquisiciones - Consistorial",
+   "revisar": true,
+   "comuna": "Lo Barnechea"
+  },
+  {
    "codigo": "2560-27-SE26",
    "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2560-27-SE26",
    "nombre": "ORDEN DE COMPRA DESDE 2560-94-LR25",
@@ -318,6 +358,19 @@
    "unidad": "COMITÉ DE PROPUESTAS PÚBLICAS",
    "revisar": true,
    "comuna": "Las Condes"
+  },
+  {
+   "codigo": "2735-1278-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2735-1278-SE26",
+   "nombre": "ORDEN DE COMPRA DESDE 2735-109-LR26",
+   "proveedor": "NUCLEO PAISAJISMO S.A.",
+   "monto": 11548904062,
+   "fecha": "2026-10-01",
+   "tipo": "licitacion_publica",
+   "tema": "areas_verdes",
+   "unidad": "Municipalidad de lo Barnechea - Adquisiciones - Consistorial",
+   "revisar": true,
+   "comuna": "Lo Barnechea"
   },
   {
    "codigo": "5482-1-SE26",
@@ -359,6 +412,19 @@
    "comuna": "Maipú"
   },
   {
+   "codigo": "2667-459-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2667-459-SE26",
+   "nombre": "ORDEN DE COMPRA ID 2667-64-LR26",
+   "proveedor": "CLEAR CHANNEL CHILE PUBLICIDAD LIMITADA",
+   "monto": 11056633104,
+   "fecha": "2026-11-02",
+   "tipo": "licitacion_publica",
+   "tema": "(funcionamiento general)",
+   "unidad": "SECPLA",
+   "revisar": true,
+   "comuna": "Vitacura"
+  },
+  {
    "codigo": "1197594-3-SE26",
    "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1197594-3-SE26",
    "nombre": "ORDEN DE COMPRA DESDE 1197594-21-I225",
@@ -370,6 +436,19 @@
    "unidad": "SECPLA",
    "revisar": true,
    "comuna": "Cochrane"
+  },
+  {
+   "codigo": "2667-460-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2667-460-SE26",
+   "nombre": "ORDEN DE COMPRA ID 2667-64-LR26",
+   "proveedor": "JCDecaux Comunicación Exterior Chile S.A.",
+   "monto": 10810615213,
+   "fecha": "2026-10-22",
+   "tipo": "licitacion_publica",
+   "tema": "(funcionamiento general)",
+   "unidad": "SECPLA",
+   "revisar": true,
+   "comuna": "Vitacura"
   },
   {
    "codigo": "2402-147-SE26",
@@ -411,19 +490,6 @@
    "comuna": "Peñaflor"
   },
   {
-   "codigo": "1431841-418-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1431841-418-SE25",
-   "nombre": "SERV. MAN. DE RESIDUOS CALLES, FERIAS N°1431841-26-LR25",
-   "proveedor": "Servitrans",
-   "monto": 9398304000,
-   "fecha": "2025-10-08",
-   "tipo": "licitacion_publica",
-   "tema": "basura",
-   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
-   "revisar": true,
-   "comuna": "Recoleta"
-  },
-  {
    "codigo": "2282-84-SE26",
    "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2282-84-SE26",
    "nombre": "ORDEN DE COMPRA DESDE 2282-14-LR26",
@@ -437,17 +503,17 @@
    "comuna": "Valdivia"
   },
   {
-   "codigo": "5482-136-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=5482-136-SE25",
-   "nombre": "ORDEN DE COMPRA LICITACIÓN PÚBLICA ID 5482-104-LR25 / CONCESIÓN SERVICIO DE BARRIDO Y LIMPIEZA URBANA",
-   "proveedor": "DEMARCO S.A.",
-   "monto": 8596320000,
-   "fecha": "2025-11-25",
+   "codigo": "2963-104-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2963-104-SE26",
+   "nombre": "ORDEN DE COMPRA DESDE 2963-83-LR25",
+   "proveedor": "SCP",
+   "monto": 8362387256,
+   "fecha": "2026-11-17",
    "tipo": "licitacion_publica",
-   "tema": "basura",
-   "unidad": "SECPLANUNOA",
+   "tema": "(sin clasificar)",
+   "unidad": "SECPLA",
    "revisar": true,
-   "comuna": "Ñuñoa"
+   "comuna": "La Granja"
   },
   {
    "codigo": "3506-413-SE26",
@@ -619,19 +685,6 @@
    "comuna": "Maipú"
   },
   {
-   "codigo": "3625-16-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3625-16-SE25",
-   "nombre": "ORDEN DE COMPRA DESDE 3625-11-LR24",
-   "proveedor": "INGENIERIA Y CONSTRUCCION MTV SPA",
-   "monto": 5881158423,
-   "fecha": "2025-10-06",
-   "tipo": "licitacion_publica",
-   "tema": "cultura_deporte",
-   "unidad": "Secretaria Comunal De Planificación",
-   "revisar": true,
-   "comuna": "San José de Maipo"
-  },
-  {
    "codigo": "3520-17-SE26",
    "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3520-17-SE26",
    "nombre": "ORDEN DE COMPRA DESDE 3520-24-LR25",
@@ -721,19 +774,6 @@
    "unidad": "Dep. Gestion Medioambiente y Servic",
    "revisar": true,
    "comuna": "Coihaique"
-  },
-  {
-   "codigo": "4295-34-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4295-34-SE25",
-   "nombre": "ORDEN DE COMPRA DESDE 4295-26-LR25",
-   "proveedor": "CDN SpA",
-   "monto": 5392020480,
-   "fecha": "2025-10-22",
-   "tipo": "licitacion_publica",
-   "tema": "(funcionamiento general)",
-   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
-   "revisar": true,
-   "comuna": "La Serena"
   },
   {
    "codigo": "2378-96-SE26",
@@ -840,6 +880,19 @@
    "comuna": "La Florida"
   },
   {
+   "codigo": "2760-106-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2760-106-SE26",
+   "nombre": "REAJUSTE POR IPC, CONCESIÓN DE LOS SERVICIOS DE GESTIÓN INTEGRAL DE RESIDUOS; ID 2760-63-LR20",
+   "proveedor": "SOLOVERDE S.A.",
+   "monto": 4783149106,
+   "fecha": "2026-10-13",
+   "tipo": "licitacion_publica",
+   "tema": "basura",
+   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
+   "revisar": true,
+   "comuna": "Coronel"
+  },
+  {
    "codigo": "3181-199-SE26",
    "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3181-199-SE26",
    "nombre": "SERVICIO DE MANTENCIÓN, CONSERVACIÓN, RESTAURACIÓN Y CONTRUCCIÓN DE ÁREAS VERDES, PLAZAS, BANDEJONES, AVENIDAS, Líneas 1,2 y 3, POR 48 MESES, A PARTIR DEL 01 DE",
@@ -866,19 +919,6 @@
    "comuna": "San Clemente"
   },
   {
-   "codigo": "1431841-349-SE25",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1431841-349-SE25",
-   "nombre": "SERV. GUARDIAS DEP. MUNI, DEP Y SALUD ID 1431841-29-LR25",
-   "proveedor": "INCAR SEGURIDAD LTDA.",
-   "monto": 4392722511,
-   "fecha": "2025-10-01",
-   "tipo": "licitacion_publica",
-   "tema": "seguridad",
-   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
-   "revisar": true,
-   "comuna": "Recoleta"
-  },
-  {
    "codigo": "1658-2292-SE26",
    "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1658-2292-SE26",
    "nombre": "ORDEN DE COMPRA DESDE 1658-148-LR26",
@@ -890,22 +930,21 @@
    "unidad": "I MUNICIPALIDAD DE TEMUCO",
    "revisar": true,
    "comuna": "Temuco"
-  },
-  {
-   "codigo": "2770-130-SE26",
-   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2770-130-SE26",
-   "nombre": "ORDEN DE COMPRA DESDE 2770-2-LR26 contrato 54_2026",
-   "proveedor": "AYRES SECURITY & COMPANIA LIMITADA",
-   "monto": 4374000000,
-   "fecha": "2026-05-07",
-   "tipo": "licitacion_publica",
-   "tema": "seguridad",
-   "unidad": "I MUNICIPALIDAD DE MAIPU",
-   "revisar": true,
-   "comuna": "Maipú"
   }
  ],
  "montos_dudosos": [
+  {
+   "codigo": "761987-4-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=761987-4-SE26",
+   "nombre": "ORDEN DE COMPRA DESDE 761987-1-LE26",
+   "proveedor": "KyC Industrial Ltda",
+   "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
+   "moneda": "UF",
+   "unidades": 4100841,
+   "monto_convertido": 168758337456,
+   "fecha": "2026-10-27",
+   "sector": "Legislativo y judicial"
+  },
   {
    "codigo": "2699-120-SE25",
    "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2699-120-SE25",
@@ -941,6 +980,18 @@
    "monto_convertido": 89946509020,
    "fecha": "2026-08-26",
    "sector": "Salud"
+  },
+  {
+   "codigo": "731159-9-SE26",
+   "link": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=731159-9-SE26",
+   "nombre": "ORDEN DE COMPRA DESDE 731159-1-L126",
+   "proveedor": "Persona natural o empresa individual",
+   "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
+   "moneda": "UF",
+   "unidades": 1656000,
+   "monto_convertido": 68147925469,
+   "fecha": "2026-10-27",
+   "sector": "Legislativo y judicial"
   }
  ],
  "ok": true,

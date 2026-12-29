@@ -1,8 +1,6 @@
 {
- "generado": "2026-10-23T16:10:39+00:00",
+ "generado": "2026-12-29T21:47:46+00:00",
  "periodo": [
-  "2025-10",
-  "2025-11",
   "2025-12",
   "2026-1",
   "2026-2",
@@ -12,7 +10,9 @@
   "2026-6",
   "2026-7",
   "2026-8",
-  "2026-9"
+  "2026-9",
+  "2026-10",
+  "2026-11"
  ],
  "unidad": "pesos, neto sin IVA",
  "definicion": "Órdenes de compra emitidas en Mercado Público (compromisos, no pagos). Monto neto sin IVA, sumando el valor de cada ítem.",
@@ -22,114 +22,114 @@
   "portal": "https://www.mercadopublico.cl"
  },
  "nacional_por_sector": {
-  "Salud": 5636109308189,
-  "Municipalidades": 3522749169746,
-  "Gob. Central, Universidades": 2668754588694,
-  "Obras Públicas": 958765485922,
-  "FFAA": 696287059062,
-  "NA": 329105746324,
-  "Otros": 237791290316,
-  "Legislativo y judicial": 81749382443
+  "Salud": 6066797627202,
+  "Municipalidades": 3503241229728,
+  "Gob. Central, Universidades": 2625817961804,
+  "Obras Públicas": 1000566571200,
+  "FFAA": 694191081089,
+  "NA": 344158194683,
+  "Otros": 234945160967,
+  "Legislativo y judicial": 87733509699
  },
- "municipal_total": 3522744660818,
+ "municipal_total": 3503236720801,
  "comunas_con_compras": 345,
  "tramos_mediana": {
-  "Entre 100 y 250 mil": 119054,
-  "Entre 30 y 100 mil": 173834,
-  "Entre 10 y 30 mil": 264458,
-  "Más de 250 mil": 141751,
-  "Menos de 10 mil habitantes": 519114
+  "Menos de 10 mil habitantes": 552693,
+  "Entre 30 y 100 mil": 176033,
+  "Entre 10 y 30 mil": 260312,
+  "Entre 100 y 250 mil": 123231,
+  "Más de 250 mil": 134972
  },
- "municipal_ordenes": 535071,
+ "municipal_ordenes": 520418,
  "municipal_temas": [
   {
    "id": "(funcionamiento general)",
    "nombre": "Funcionamiento del municipio",
-   "monto": 628735438211,
-   "pct": 17.8
-  },
-  {
-   "id": "basura",
-   "nombre": "Basura y reciclaje",
-   "monto": 588276281501,
-   "pct": 16.7
+   "monto": 644018990114,
+   "pct": 18.4
   },
   {
    "id": "(sin clasificar)",
    "nombre": "Sin clasificar",
-   "monto": 564654356605,
-   "pct": 16.0
+   "monto": 582164811628,
+   "pct": 16.6
+  },
+  {
+   "id": "basura",
+   "nombre": "Basura y reciclaje",
+   "monto": 483741818635,
+   "pct": 13.8
   },
   {
    "id": "salud",
    "nombre": "Salud",
-   "monto": 395649337726,
-   "pct": 11.2
+   "monto": 432434943148,
+   "pct": 12.3
   },
   {
    "id": "areas_verdes",
    "nombre": "Plazas y áreas verdes",
-   "monto": 316795894766,
-   "pct": 9.0
+   "monto": 336562784888,
+   "pct": 9.6
   },
   {
    "id": "educacion",
    "nombre": "Educación",
-   "monto": 240781993104,
-   "pct": 6.8
+   "monto": 226686431152,
+   "pct": 6.5
   },
   {
    "id": "calles",
    "nombre": "Calles y veredas",
-   "monto": 173938746826,
-   "pct": 4.9
+   "monto": 207806329835,
+   "pct": 5.9
   },
   {
    "id": "seguridad",
    "nombre": "Seguridad",
-   "monto": 168984660268,
-   "pct": 4.8
+   "monto": 154862955956,
+   "pct": 4.4
   },
   {
    "id": "cultura_deporte",
    "nombre": "Cultura y deporte",
-   "monto": 125093191211,
-   "pct": 3.6
+   "monto": 109668631376,
+   "pct": 3.1
   },
   {
    "id": "alumbrado",
    "nombre": "Alumbrado",
-   "monto": 86168388157,
-   "pct": 2.4
+   "monto": 87388979731,
+   "pct": 2.5
   },
   {
    "id": "transporte",
    "nombre": "Transporte",
-   "monto": 80305474885,
-   "pct": 2.3
+   "monto": 77635421073,
+   "pct": 2.2
   },
   {
    "id": "agua",
    "nombre": "Agua",
-   "monto": 62005756238,
+   "monto": 64014686914,
    "pct": 1.8
-  },
-  {
-   "id": "vivienda",
-   "nombre": "Vivienda y barrio",
-   "monto": 36424796518,
-   "pct": 1.0
   },
   {
    "id": "apoyo_social",
    "nombre": "Apoyo social",
-   "monto": 35768876066,
+   "monto": 43954712846,
+   "pct": 1.3
+  },
+  {
+   "id": "vivienda",
+   "nombre": "Vivienda y barrio",
+   "monto": 33408579753,
    "pct": 1.0
   },
   {
    "id": "animales",
    "nombre": "Animales",
-   "monto": 19161468737,
+   "monto": 18886643753,
    "pct": 0.5
   }
  ],
@@ -137,42 +137,42 @@
   {
    "id": "licitacion_publica",
    "nombre": "Licitación pública",
-   "monto": 2617108146048,
-   "pct": 74.3
+   "monto": 2580343829720,
+   "pct": 73.7
   },
   {
    "id": "compra_agil",
    "nombre": "Compra ágil",
-   "monto": 345790300846,
+   "monto": 342317202806,
    "pct": 9.8
   },
   {
    "id": "trato_directo",
    "nombre": "Trato directo",
-   "monto": 251949936100,
-   "pct": 7.2
+   "monto": 257812037663,
+   "pct": 7.4
   },
   {
    "id": "convenio_marco",
    "nombre": "Convenio marco",
-   "monto": 206505241354,
-   "pct": 5.9
+   "monto": 216199359541,
+   "pct": 6.2
   },
   {
    "id": "otros",
    "nombre": "Otras",
-   "monto": 58601935096,
+   "monto": 59502871092,
    "pct": 1.7
   },
   {
    "id": "licitacion_privada",
    "nombre": "Licitación privada",
-   "monto": 42789101375,
-   "pct": 1.2
+   "monto": 47061419979,
+   "pct": 1.3
   }
  ],
  "montos_dudosos": {
-  "ordenes": 3,
+  "ordenes": 5,
   "municipales": 1
  }
 }
