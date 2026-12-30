@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 10,
- "mes_nombre": "octubre",
- "publicado_fuente": "2026-11-30",
- "generado": "2026-12-29T20:38:20Z",
+ "mes": 11,
+ "mes_nombre": "noviembre",
+ "publicado_fuente": "2026-12-30",
+ "generado": "2026-12-30T23:34:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/755c3eb8-f822-452a-ac95-06e8bcb8597b/download/ejecucion-presupuestaria_nivel-nacional_a-noviembre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/b1019dca-71d3-4b73-82c2-524727e0515f/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-noviembre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/c4d66512-9ee5-4b05-a82c-b30f1084327a/download/ejecucion-presupuestaria_nivel-partida_a-noviembre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/4827f8c2-ad52-4015-b4dd-a2f3bde9d919/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-noviembre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/14ba8780-6735-4afc-8d79-630d5ce2955b/download/ejecucion-presupuestaria_nivel-programa_a-noviembre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/01d513ec-0745-42cd-9849-48a0706b0b8a/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-noviembre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,128 +29,128 @@
    "nombre_capitulo": "SERVIU REGIÓN METROPOLITANA DE SANTIAGO",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN METROPOLITANA DE SANTIAGO",
-   "vigente": 926854850000,
-   "ejecutado": 728368999000
+   "vigente": 930335196000,
+   "ejecutado": 797642288000
   },
   {
    "capitulo": "28",
    "nombre_capitulo": "SERVIU REGIÓN DEL BIOBÍO",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DEL BIOBÍO",
-   "vigente": 429831387000,
-   "ejecutado": 314184288000
+   "vigente": 430735091000,
+   "ejecutado": 363600876000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE VIVIENDA Y URBANISMO",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE VIVIENDA Y URBANISMO",
-   "vigente": 385805998000,
-   "ejecutado": 321705425000
+   "vigente": 382522762000,
+   "ejecutado": 348514087000
   },
   {
    "capitulo": "29",
    "nombre_capitulo": "SERVIU REGIÓN DE LA ARAUCANÍA",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE LA ARAUCANÍA",
-   "vigente": 297918495000,
-   "ejecutado": 243576110000
+   "vigente": 298477393000,
+   "ejecutado": 263757806000
   },
   {
    "capitulo": "27",
    "nombre_capitulo": "SERVIU REGIÓN DEL MAULE",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DEL MAULE",
-   "vigente": 294584670000,
-   "ejecutado": 238104344000
+   "vigente": 294152471000,
+   "ejecutado": 250857813000
   },
   {
    "capitulo": "25",
    "nombre_capitulo": "SERVIU REGIÓN DE VALPARAÍSO",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE VALPARAÍSO",
-   "vigente": 286707943000,
-   "ejecutado": 192075931000
+   "vigente": 288778606000,
+   "ejecutado": 215072600000
   },
   {
    "capitulo": "30",
    "nombre_capitulo": "SERVIU REGIÓN DE LOS LAGOS",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE LOS LAGOS",
-   "vigente": 285779744000,
-   "ejecutado": 245324677000
+   "vigente": 287846521000,
+   "ejecutado": 270958910000
   },
   {
    "capitulo": "26",
    "nombre_capitulo": "SERVIU REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS",
-   "vigente": 217121911000,
-   "ejecutado": 142273658000
+   "vigente": 217134621000,
+   "ejecutado": 150708099000
   },
   {
    "capitulo": "36",
    "nombre_capitulo": "SERVIU REGIÓN DE ÑUBLE",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE ÑUBLE",
-   "vigente": 196803996000,
-   "ejecutado": 177488366000
+   "vigente": 197029056000,
+   "ejecutado": 185496110000
   },
   {
    "capitulo": "24",
    "nombre_capitulo": "SERVIU REGIÓN DE COQUIMBO",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE COQUIMBO",
-   "vigente": 186413717000,
-   "ejecutado": 146192571000
+   "vigente": 186613717000,
+   "ejecutado": 154713389000
   },
   {
    "capitulo": "22",
    "nombre_capitulo": "SERVIU REGIÓN DE ANTOFAGASTA",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE ANTOFAGASTA",
-   "vigente": 143164629000,
-   "ejecutado": 109917048000
+   "vigente": 143185959000,
+   "ejecutado": 123109791000
   },
   {
    "capitulo": "21",
    "nombre_capitulo": "SERVIU REGIÓN DE TARAPACÁ",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE TARAPACÁ",
-   "vigente": 116656825000,
-   "ejecutado": 73819169000
+   "vigente": 117014901000,
+   "ejecutado": 82921166000
   },
   {
    "capitulo": "35",
    "nombre_capitulo": "SERVIU REGIÓN DE ARICA Y PARINACOTA",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE ARICA Y PARINACOTA",
-   "vigente": 110369747000,
-   "ejecutado": 81731524000
+   "vigente": 110487176000,
+   "ejecutado": 85141541000
   },
   {
    "capitulo": "23",
    "nombre_capitulo": "SERVIU REGIÓN DE ATACAMA",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE ATACAMA",
-   "vigente": 102954032000,
-   "ejecutado": 85306430000
+   "vigente": 103560404000,
+   "ejecutado": 95849847000
   },
   {
    "capitulo": "32",
    "nombre_capitulo": "SERVIU REGIÓN DE MAGALLANES Y DE LA ANTÁRTICA CHILENA",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE MAGALLANES Y DE LA ANTÁRTICA CHILENA",
-   "vigente": 102071959000,
-   "ejecutado": 55539109000
+   "vigente": 102398122000,
+   "ejecutado": 59161880000
   },
   {
    "capitulo": "34",
    "nombre_capitulo": "SERVIU REGIÓN DE LOS RÍOS",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE LOS RÍOS",
-   "vigente": 97052178000,
-   "ejecutado": 52709354000
+   "vigente": 97054510000,
+   "ejecutado": 58619964000
   },
   {
    "capitulo": "25",
@@ -158,55 +158,55 @@
    "programa": "60",
    "nombre_programa": "SERVIU REGIÓN DE VALPARAÍSO - FET - INCENDIOS",
    "vigente": 83392560000,
-   "ejecutado": 39735631000
+   "ejecutado": 44194068000
   },
   {
    "capitulo": "31",
    "nombre_capitulo": "SERVIU REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
    "programa": "01",
    "nombre_programa": "SERVIU REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
-   "vigente": 69761864000,
-   "ejecutado": 51541900000
+   "vigente": 70500062000,
+   "ejecutado": 62025039000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE VIVIENDA Y URBANISMO",
    "programa": "04",
    "nombre_programa": "RECUPERACIÓN DE BARRIOS",
-   "vigente": 51367848000,
-   "ejecutado": 10091120000
+   "vigente": 45593378000,
+   "ejecutado": 15819474000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "PARQUE METROPOLITANO",
    "programa": "01",
    "nombre_programa": "PARQUE METROPOLITANO",
-   "vigente": 45283161000,
-   "ejecutado": 31712596000
+   "vigente": 45533161000,
+   "ejecutado": 34235572000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE VIVIENDA Y URBANISMO",
    "programa": "02",
    "nombre_programa": "ASENTAMIENTOS PRECARIOS",
-   "vigente": 26080415000,
-   "ejecutado": 2540964000
+   "vigente": 25999775000,
+   "ejecutado": 3952589000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE VIVIENDA Y URBANISMO",
    "programa": "06",
    "nombre_programa": "PLAN DE EMERGENCIA HABITACIONAL",
-   "vigente": 1417894000,
-   "ejecutado": 978550000
+   "vigente": 1402228000,
+   "ejecutado": 1067734000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE VIVIENDA Y URBANISMO",
    "programa": "07",
    "nombre_programa": "PLAN DE RECONSTRUCCIÓN INCENDIOS",
-   "vigente": 654123000,
-   "ejecutado": 433608000
+   "vigente": 634794000,
+   "ejecutado": 472960000
   },
   {
    "capitulo": "01",
@@ -214,7 +214,7 @@
    "programa": "60",
    "nombre_programa": "SUBSECRETARÍA DE VIVIENDA Y URBANISMO - FET - INCENDIOS",
    "vigente": 566000000,
-   "ejecutado": 45494000
+   "ejecutado": 53960000
   }
  ],
  "nota": "Montos brutos: incluyen transferencias entre servicios del mismo ministerio."

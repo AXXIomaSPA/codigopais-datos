@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 10,
- "mes_nombre": "octubre",
- "publicado_fuente": "2026-11-30",
- "generado": "2026-12-29T20:38:20Z",
+ "mes": 11,
+ "mes_nombre": "noviembre",
+ "publicado_fuente": "2026-12-30",
+ "generado": "2026-12-30T23:34:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/755c3eb8-f822-452a-ac95-06e8bcb8597b/download/ejecucion-presupuestaria_nivel-nacional_a-noviembre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/b1019dca-71d3-4b73-82c2-524727e0515f/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-noviembre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/c4d66512-9ee5-4b05-a82c-b30f1084327a/download/ejecucion-presupuestaria_nivel-partida_a-noviembre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/4827f8c2-ad52-4015-b4dd-a2f3bde9d919/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-noviembre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/14ba8780-6735-4afc-8d79-630d5ce2955b/download/ejecucion-presupuestaria_nivel-programa_a-noviembre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/01d513ec-0745-42cd-9849-48a0706b0b8a/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-noviembre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,40 +29,40 @@
    "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN",
    "programa": "20",
    "nombre_programa": "SUBVENCIONES A LOS ESTABLECIMIENTOS EDUCACIONALES",
-   "vigente": 9041520921000,
-   "ejecutado": 7698886286000
+   "vigente": 9285997028000,
+   "ejecutado": 8478515301000
   },
   {
    "capitulo": "90",
    "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN SUPERIOR",
    "programa": "03",
    "nombre_programa": "EDUCACIÓN SUPERIOR",
-   "vigente": 3091434604000,
-   "ejecutado": 2373727213000
+   "vigente": 3068221743000,
+   "ejecutado": 2602451629000
   },
   {
    "capitulo": "95",
    "nombre_capitulo": "TRANSFERENCIAS A SERVICIOS LOCALES DE EDUCACIÓN PÚBLICA",
    "programa": "20",
    "nombre_programa": "TRANSFERENCIAS DE SUBVENCIONES",
-   "vigente": 2059684700000,
-   "ejecutado": 1707622562000
+   "vigente": 2074633140000,
+   "ejecutado": 1896046115000
   },
   {
    "capitulo": "09",
    "nombre_capitulo": "JUNTA NACIONAL DE AUXILIO ESCOLAR Y BECAS",
    "programa": "01",
    "nombre_programa": "JUNTA NACIONAL DE AUXILIO ESCOLAR Y BECAS",
-   "vigente": 1189071862000,
-   "ejecutado": 976010513000
+   "vigente": 1190322868000,
+   "ejecutado": 1085469931000
   },
   {
    "capitulo": "11",
    "nombre_capitulo": "JUNTA NACIONAL DE JARDINES INFANTILES",
    "programa": "01",
    "nombre_programa": "JUNTA NACIONAL DE JARDINES INFANTILES",
-   "vigente": 664952288000,
-   "ejecutado": 576766632000
+   "vigente": 706029544000,
+   "ejecutado": 636681900000
   },
   {
    "capitulo": "09",
@@ -70,23 +70,23 @@
    "programa": "03",
    "nombre_programa": "BECAS Y ASISTENCIALIDAD ESTUDIANTIL",
    "vigente": 496245469000,
-   "ejecutado": 409036160000
+   "ejecutado": 451790382000
   },
   {
    "capitulo": "17",
    "nombre_capitulo": "DIRECCIÓN DE EDUCACIÓN PÚBLICA",
    "programa": "02",
    "nombre_programa": "FORTALECIMIENTO DE LA EDUCACIÓN ESCOLAR PÚBLICA",
-   "vigente": 450662890000,
-   "ejecutado": 361442965000
+   "vigente": 451966835000,
+   "ejecutado": 400700126000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN PARVULARIA",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE EDUCACIÓN PARVULARIA",
-   "vigente": 443489853000,
-   "ejecutado": 387170428000
+   "vigente": 443568679000,
+   "ejecutado": 419661240000
   },
   {
    "capitulo": "90",
@@ -94,23 +94,23 @@
    "programa": "02",
    "nombre_programa": "FORTALECIMIENTO DE LA EDUCACIÓN SUPERIOR PÚBLICA",
    "vigente": 381394572000,
-   "ejecutado": 286711660000
+   "ejecutado": 320969486000
   },
   {
    "capitulo": "95",
    "nombre_capitulo": "TRANSFERENCIAS A SERVICIOS LOCALES DE EDUCACIÓN PÚBLICA",
    "programa": "17",
    "nombre_programa": "TRANSFERENCIAS DE DIRECCIÓN DE EDUCACIÓN PÚBLICA",
-   "vigente": 307447200000,
-   "ejecutado": 291253316000
+   "vigente": 307760034000,
+   "ejecutado": 297223936000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE EDUCACIÓN",
-   "vigente": 207872902000,
-   "ejecutado": 183725402000
+   "vigente": 214983066000,
+   "ejecutado": 195625631000
   },
   {
    "capitulo": "95",
@@ -118,319 +118,319 @@
    "programa": "11",
    "nombre_programa": "TRANSFERENCIAS DE JUNJI",
    "vigente": 130661073000,
-   "ejecutado": 113638684000
+   "ejecutado": 125052580000
   },
   {
    "capitulo": "52",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LOS ÁLAMOS",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO LOS ÁLAMOS",
-   "vigente": 121372975000,
-   "ejecutado": 98722775000
+   "vigente": 125483323000,
+   "ejecutado": 109263960000
   },
   {
    "capitulo": "43",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN DEL PINO",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO DEL PINO",
-   "vigente": 118832189000,
-   "ejecutado": 107845835000
+   "vigente": 123136957000,
+   "ejecutado": 119994178000
   },
   {
    "capitulo": "45",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN VALDIVIA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO VALDIVIA",
-   "vigente": 114234200000,
-   "ejecutado": 97666805000
-  },
-  {
-   "capitulo": "56",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CHILOÉ",
-   "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO CHILOÉ",
-   "vigente": 112426267000,
-   "ejecutado": 96432467000
-  },
-  {
-   "capitulo": "26",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ATACAMA",
-   "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO ATACAMA",
-   "vigente": 106836613000,
-   "ejecutado": 88829521000
-  },
-  {
-   "capitulo": "31",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LICANCABUR",
-   "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO LICANCABUR",
-   "vigente": 104275534000,
-   "ejecutado": 81967844000
+   "vigente": 117980924000,
+   "ejecutado": 107199145000
   },
   {
    "capitulo": "11",
    "nombre_capitulo": "JUNTA NACIONAL DE JARDINES INFANTILES",
    "programa": "04",
    "nombre_programa": "GASTOS ADMINISTRATIVOS JUNTA NACIONAL DE JARDINES INFANTILES",
-   "vigente": 103087635000,
-   "ejecutado": 90408658000
+   "vigente": 111564077000,
+   "ejecutado": 99173419000
+  },
+  {
+   "capitulo": "56",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CHILOÉ",
+   "programa": "02",
+   "nombre_programa": "SERVICIO EDUCATIVO CHILOÉ",
+   "vigente": 111285279000,
+   "ejecutado": 108028765000
+  },
+  {
+   "capitulo": "26",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ATACAMA",
+   "programa": "02",
+   "nombre_programa": "SERVICIO EDUCATIVO ATACAMA",
+   "vigente": 106435605000,
+   "ejecutado": 97528375000
+  },
+  {
+   "capitulo": "31",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LICANCABUR",
+   "programa": "02",
+   "nombre_programa": "SERVICIO EDUCATIVO LICANCABUR",
+   "vigente": 106104381000,
+   "ejecutado": 90591063000
   },
   {
    "capitulo": "42",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN SANTA CORINA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO SANTA CORINA",
-   "vigente": 101413603000,
-   "ejecutado": 83404809000
-  },
-  {
-   "capitulo": "55",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN VALLE DIGUILLÍN",
-   "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO VALLE DIGUILLÍN",
-   "vigente": 93268616000,
-   "ejecutado": 69719386000
-  },
-  {
-   "capitulo": "35",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAGALLANES",
-   "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO MAGALLANES",
-   "vigente": 90235623000,
-   "ejecutado": 74018297000
+   "vigente": 101556969000,
+   "ejecutado": 93705980000
   },
   {
    "capitulo": "44",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ANDALIÉN COSTA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO ANDALIÉN COSTA",
-   "vigente": 89563369000,
-   "ejecutado": 76065165000
+   "vigente": 93282724000,
+   "ejecutado": 84979010000
   },
   {
    "capitulo": "23",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CHINCHORRO",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO CHINCHORRO",
-   "vigente": 87243912000,
-   "ejecutado": 71361329000
+   "vigente": 88728878000,
+   "ejecutado": 78478196000
   },
   {
-   "capitulo": "51",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN SANTIAGO CENTRO",
+   "capitulo": "55",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN VALLE DIGUILLÍN",
    "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO SANTIAGO CENTRO",
-   "vigente": 85669263000,
-   "ejecutado": 68256856000
+   "nombre_programa": "SERVICIO EDUCATIVO VALLE DIGUILLÍN",
+   "vigente": 86583610000,
+   "ejecutado": 77233264000
   },
   {
    "capitulo": "38",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN COSTA CENTRAL",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO COSTA CENTRAL",
-   "vigente": 83963148000,
-   "ejecutado": 72129555000
+   "vigente": 85665740000,
+   "ejecutado": 80360647000
+  },
+  {
+   "capitulo": "35",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAGALLANES",
+   "programa": "02",
+   "nombre_programa": "SERVICIO EDUCATIVO MAGALLANES",
+   "vigente": 83783633000,
+   "ejecutado": 81464790000
+  },
+  {
+   "capitulo": "51",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN SANTIAGO CENTRO",
+   "programa": "02",
+   "nombre_programa": "SERVICIO EDUCATIVO SANTIAGO CENTRO",
+   "vigente": 83510680000,
+   "ejecutado": 76225255000
   },
   {
    "capitulo": "37",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ELQUI",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO ELQUI",
-   "vigente": 78126310000,
-   "ejecutado": 69131144000
-  },
-  {
-   "capitulo": "27",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN VALPARAÍSO",
-   "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO VALPARAÍSO",
-   "vigente": 73898416000,
-   "ejecutado": 62938933000
+   "vigente": 79854578000,
+   "ejecutado": 76365575000
   },
   {
    "capitulo": "30",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN IQUIQUE",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO IQUIQUE",
-   "vigente": 73864882000,
-   "ejecutado": 64353928000
+   "vigente": 79811874000,
+   "ejecutado": 72002120000
   },
   {
    "capitulo": "18",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN BARRANCAS",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO BARRANCAS",
-   "vigente": 73508890000,
-   "ejecutado": 61949894000
+   "vigente": 77628646000,
+   "ejecutado": 72192495000
+  },
+  {
+   "capitulo": "27",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN VALPARAÍSO",
+   "programa": "02",
+   "nombre_programa": "SERVICIO EDUCATIVO VALPARAÍSO",
+   "vigente": 75199373000,
+   "ejecutado": 69736737000
   },
   {
    "capitulo": "25",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ANDALIÉN SUR",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO ANDALIÉN SUR",
-   "vigente": 72328189000,
-   "ejecutado": 63704014000
+   "vigente": 73252236000,
+   "ejecutado": 71368720000
   },
   {
    "capitulo": "41",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN SANTA ROSA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO SANTA ROSA",
-   "vigente": 71608520000,
-   "ejecutado": 63325606000
+   "vigente": 72599217000,
+   "ejecutado": 71893763000
   },
   {
    "capitulo": "39",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MARGA MARGA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO MARGA MARGA",
-   "vigente": 70753292000,
-   "ejecutado": 56832370000
+   "vigente": 71252214000,
+   "ejecutado": 63289484000
   },
   {
    "capitulo": "34",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN AYSÉN",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO AYSÉN",
-   "vigente": 68439797000,
-   "ejecutado": 59397568000
+   "vigente": 69175651000,
+   "ejecutado": 65426602000
   },
   {
    "capitulo": "47",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ACONCAGUA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO ACONCAGUA",
-   "vigente": 64153956000,
-   "ejecutado": 50804445000
+   "vigente": 63838048000,
+   "ejecutado": 56340930000
   },
   {
    "capitulo": "32",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAULE COSTA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO MAULE COSTA",
-   "vigente": 63422796000,
-   "ejecutado": 53742471000
+   "vigente": 62689767000,
+   "ejecutado": 59519309000
   },
   {
    "capitulo": "33",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN PUNILLA CORDILLERA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO PUNILLA CORDILLERA",
-   "vigente": 62745020000,
-   "ejecutado": 51793327000
+   "vigente": 61784196000,
+   "ejecutado": 58899632000
   },
   {
    "capitulo": "19",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN PUERTO CORDILLERA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO PUERTO CORDILLERA",
-   "vigente": 55615167000,
-   "ejecutado": 47580324000
+   "vigente": 57851522000,
+   "ejecutado": 52581552000
   },
   {
    "capitulo": "50",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LOS PARQUES",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO LOS PARQUES",
-   "vigente": 55181197000,
-   "ejecutado": 45507456000
+   "vigente": 57022044000,
+   "ejecutado": 50313542000
   },
   {
    "capitulo": "24",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN GABRIELA MISTRAL",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO GABRIELA MISTRAL",
-   "vigente": 54093824000,
-   "ejecutado": 44690030000
-  },
-  {
-   "capitulo": "40",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LOS LIBERTADORES",
-   "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO LOS LIBERTADORES",
-   "vigente": 53748157000,
-   "ejecutado": 45256865000
-  },
-  {
-   "capitulo": "01",
-   "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN",
-   "programa": "11",
-   "nombre_programa": "RECURSOS EDUCATIVOS",
-   "vigente": 53602772000,
-   "ejecutado": 32530127000
+   "vigente": 55366845000,
+   "ejecutado": 50200711000
   },
   {
    "capitulo": "29",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LLANQUIHUE",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO LLANQUIHUE",
-   "vigente": 53237806000,
-   "ejecutado": 42458909000
+   "vigente": 54306921000,
+   "ejecutado": 47174446000
   },
   {
-   "capitulo": "21",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN HUASCO",
+   "capitulo": "40",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LOS LIBERTADORES",
    "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO HUASCO",
-   "vigente": 51131652000,
-   "ejecutado": 43729165000
+   "nombre_programa": "SERVICIO EDUCATIVO LOS LIBERTADORES",
+   "vigente": 54007792000,
+   "ejecutado": 51681508000
+  },
+  {
+   "capitulo": "01",
+   "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN",
+   "programa": "11",
+   "nombre_programa": "RECURSOS EDUCATIVOS",
+   "vigente": 53606646000,
+   "ejecutado": 36971957000
   },
   {
    "capitulo": "54",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN PUELCHE",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO PUELCHE",
-   "vigente": 48887149000,
-   "ejecutado": 39044145000
+   "vigente": 50066978000,
+   "ejecutado": 43394166000
+  },
+  {
+   "capitulo": "21",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN HUASCO",
+   "programa": "02",
+   "nombre_programa": "SERVICIO EDUCATIVO HUASCO",
+   "vigente": 49929353000,
+   "ejecutado": 48350011000
   },
   {
    "capitulo": "22",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN COSTA ARAUCANÍA",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO COSTA ARAUCANÍA",
-   "vigente": 47928462000,
-   "ejecutado": 39175640000
-  },
-  {
-   "capitulo": "28",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN COLCHAGUA",
-   "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO COLCHAGUA",
-   "vigente": 47418913000,
-   "ejecutado": 42032840000
+   "vigente": 47790142000,
+   "ejecutado": 44351739000
   },
   {
    "capitulo": "03",
    "nombre_capitulo": "AGENCIA DE CALIDAD DE LA EDUCACIÓN",
    "programa": "01",
    "nombre_programa": "AGENCIA DE CALIDAD DE LA EDUCACIÓN",
-   "vigente": 47252210000,
-   "ejecutado": 27255967000
+   "vigente": 47308610000,
+   "ejecutado": 33612506000
+  },
+  {
+   "capitulo": "28",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN COLCHAGUA",
+   "programa": "02",
+   "nombre_programa": "SERVICIO EDUCATIVO COLCHAGUA",
+   "vigente": 46617459000,
+   "ejecutado": 47885496000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "SUPERINTENDENCIA DE EDUCACIÓN",
    "programa": "01",
    "nombre_programa": "SUPERINTENDENCIA DE EDUCACIÓN",
-   "vigente": 42592232000,
-   "ejecutado": 35125687000
+   "vigente": 44692707000,
+   "ejecutado": 38589880000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN",
    "programa": "03",
    "nombre_programa": "MEJORAMIENTO DE LA CALIDAD DE LA EDUCACIÓN",
-   "vigente": 41993121000,
-   "ejecutado": 22370142000
+   "vigente": 42004954000,
+   "ejecutado": 25447203000
   },
   {
-   "capitulo": "49",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN PETORCA",
-   "programa": "02",
-   "nombre_programa": "SERVICIO EDUCATIVO PETORCA",
-   "vigente": 40576041000,
-   "ejecutado": 29973134000
+   "capitulo": "90",
+   "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN SUPERIOR",
+   "programa": "01",
+   "nombre_programa": "SUBSECRETARÍA DE EDUCACIÓN SUPERIOR",
+   "vigente": 40518613000,
+   "ejecutado": 35663989000
   },
   {
    "capitulo": "09",
@@ -438,47 +438,47 @@
    "programa": "02",
    "nombre_programa": "SALUD ESCOLAR",
    "vigente": 40167071000,
-   "ejecutado": 34162469000
+   "ejecutado": 36420938000
   },
   {
-   "capitulo": "90",
-   "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN SUPERIOR",
-   "programa": "01",
-   "nombre_programa": "SUBSECRETARÍA DE EDUCACIÓN SUPERIOR",
-   "vigente": 40006511000,
-   "ejecutado": 32709565000
+   "capitulo": "49",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN PETORCA",
+   "programa": "02",
+   "nombre_programa": "SERVICIO EDUCATIVO PETORCA",
+   "vigente": 38313110000,
+   "ejecutado": 33004482000
   },
   {
    "capitulo": "48",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LOS ANDES",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO LOS ANDES",
-   "vigente": 36522540000,
-   "ejecutado": 29151636000
+   "vigente": 35791484000,
+   "ejecutado": 32378965000
   },
   {
    "capitulo": "36",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN TAMARUGAL",
    "programa": "02",
    "nombre_programa": "SERVICIO EDUCATIVO TAMARUGAL",
-   "vigente": 32299861000,
-   "ejecutado": 25881509000
+   "vigente": 33357643000,
+   "ejecutado": 28564689000
   },
   {
    "capitulo": "11",
    "nombre_capitulo": "JUNTA NACIONAL DE JARDINES INFANTILES",
    "programa": "02",
    "nombre_programa": "PROGRAMAS ALTERNATIVOS DE ENSEÑANZA PRE-ESCOLAR",
-   "vigente": 25150945000,
-   "ejecutado": 20833715000
+   "vigente": 27337770000,
+   "ejecutado": 23026413000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE EDUCACIÓN",
    "programa": "04",
    "nombre_programa": "DESARROLLO PROFESIONAL DOCENTE Y DIRECTIVO",
-   "vigente": 24468612000,
-   "ejecutado": 13888078000
+   "vigente": 24472946000,
+   "ejecutado": 18117568000
   },
   {
    "capitulo": "17",
@@ -486,31 +486,31 @@
    "programa": "01",
    "nombre_programa": "DIRECCIÓN DE EDUCACIÓN PÚBLICA",
    "vigente": 11715474000,
-   "ejecutado": 8352665000
+   "ejecutado": 9271406000
   },
   {
    "capitulo": "56",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CHILOÉ",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS CHILOÉ",
-   "vigente": 5186260000,
-   "ejecutado": 4484458000
+   "vigente": 5593049000,
+   "ejecutado": 4880702000
   },
   {
    "capitulo": "55",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN VALLE DIGUILLÍN",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS VALLE DIGUILLÍN",
-   "vigente": 5064355000,
-   "ejecutado": 3968239000
+   "vigente": 5224372000,
+   "ejecutado": 4338438000
   },
   {
    "capitulo": "52",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LOS ÁLAMOS",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LOS ÁLAMOS",
-   "vigente": 4817080000,
-   "ejecutado": 3635660000
+   "vigente": 4893904000,
+   "ejecutado": 3993968000
   },
   {
    "capitulo": "46",
@@ -518,15 +518,31 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS ANTOFAGASTA",
    "vigente": 4764530000,
-   "ejecutado": 2535675000
+   "ejecutado": 2791202000
+  },
+  {
+   "capitulo": "95",
+   "nombre_capitulo": "TRANSFERENCIAS A SERVICIOS LOCALES DE EDUCACIÓN PÚBLICA",
+   "programa": "01",
+   "nombre_programa": "TRANSFERENCIAS DE SUBSECRETARÍA DE EDUCACIÓN",
+   "vigente": 4719596000,
+   "ejecutado": 4025174000
+  },
+  {
+   "capitulo": "31",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LICANCABUR",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS LICANCABUR",
+   "vigente": 4665516000,
+   "ejecutado": 3952913000
   },
   {
    "capitulo": "43",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN DEL PINO",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS DEL PINO",
-   "vigente": 4613769000,
-   "ejecutado": 3491792000
+   "vigente": 4633701000,
+   "ejecutado": 3804388000
   },
   {
    "capitulo": "44",
@@ -534,7 +550,15 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS ANDALIÉN COSTA",
    "vigente": 4526041000,
-   "ejecutado": 3302409000
+   "ejecutado": 3609909000
+  },
+  {
+   "capitulo": "91",
+   "nombre_capitulo": "SUPERINTENDENCIA DE EDUCACIÓN SUPERIOR",
+   "programa": "01",
+   "nombre_programa": "SUPERINTENDENCIA DE EDUCACIÓN SUPERIOR",
+   "vigente": 4480384000,
+   "ejecutado": 4099291000
   },
   {
    "capitulo": "45",
@@ -542,15 +566,31 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS VALDIVIA",
    "vigente": 4376867000,
-   "ejecutado": 3536834000
+   "ejecutado": 3785139000
   },
   {
-   "capitulo": "31",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LICANCABUR",
+   "capitulo": "39",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MARGA MARGA",
    "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS LICANCABUR",
-   "vigente": 4373246000,
-   "ejecutado": 3705536000
+   "nombre_programa": "GASTOS ADMINISTRATIVOS MARGA MARGA",
+   "vigente": 4368237000,
+   "ejecutado": 3721192000
+  },
+  {
+   "capitulo": "41",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN SANTA ROSA",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS SANTA ROSA",
+   "vigente": 4357011000,
+   "ejecutado": 3968196000
+  },
+  {
+   "capitulo": "42",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN SANTA CORINA",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS SANTA CORINA",
+   "vigente": 4349304000,
+   "ejecutado": 3792401000
   },
   {
    "capitulo": "34",
@@ -558,15 +598,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS AYSÉN",
    "vigente": 4346688000,
-   "ejecutado": 3475877000
-  },
-  {
-   "capitulo": "91",
-   "nombre_capitulo": "SUPERINTENDENCIA DE EDUCACIÓN SUPERIOR",
-   "programa": "01",
-   "nombre_programa": "SUPERINTENDENCIA DE EDUCACIÓN SUPERIOR",
-   "vigente": 4341076000,
-   "ejecutado": 3667564000
+   "ejecutado": 3776583000
   },
   {
    "capitulo": "51",
@@ -574,15 +606,15 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS SANTIAGO CENTRO",
    "vigente": 4328082000,
-   "ejecutado": 3281602000
+   "ejecutado": 3609687000
   },
   {
    "capitulo": "32",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAULE COSTA",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS MAULE COSTA",
-   "vigente": 4241225000,
-   "ejecutado": 3168096000
+   "vigente": 4309389000,
+   "ejecutado": 3464261000
   },
   {
    "capitulo": "53",
@@ -590,7 +622,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS VALLE CACHAPOAL",
    "vigente": 4233058000,
-   "ejecutado": 1828729000
+   "ejecutado": 2082944000
   },
   {
    "capitulo": "35",
@@ -598,15 +630,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS MAGALLANES",
    "vigente": 4231835000,
-   "ejecutado": 3159733000
-  },
-  {
-   "capitulo": "39",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MARGA MARGA",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS MARGA MARGA",
-   "vigente": 4202886000,
-   "ejecutado": 3401189000
+   "ejecutado": 3451861000
   },
   {
    "capitulo": "18",
@@ -614,7 +638,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS BARRANCAS",
    "vigente": 4163035000,
-   "ejecutado": 3238288000
+   "ejecutado": 3486419000
   },
   {
    "capitulo": "54",
@@ -622,23 +646,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS PUELCHE",
    "vigente": 4130770000,
-   "ejecutado": 2857178000
-  },
-  {
-   "capitulo": "42",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN SANTA CORINA",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS SANTA CORINA",
-   "vigente": 4083341000,
-   "ejecutado": 3444358000
-  },
-  {
-   "capitulo": "41",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN SANTA ROSA",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS SANTA ROSA",
-   "vigente": 4077746000,
-   "ejecutado": 3707926000
+   "ejecutado": 3130335000
   },
   {
    "capitulo": "38",
@@ -646,7 +654,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS COSTA CENTRAL",
    "vigente": 4049631000,
-   "ejecutado": 3093912000
+   "ejecutado": 3427563000
   },
   {
    "capitulo": "37",
@@ -654,7 +662,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS ELQUI",
    "vigente": 4009023000,
-   "ejecutado": 2870124000
+   "ejecutado": 3142577000
   },
   {
    "capitulo": "47",
@@ -662,7 +670,15 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS ACONCAGUA",
    "vigente": 4007101000,
-   "ejecutado": 2645737000
+   "ejecutado": 2879028000
+  },
+  {
+   "capitulo": "26",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ATACAMA",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS ATACAMA",
+   "vigente": 3962774000,
+   "ejecutado": 3443507000
   },
   {
    "capitulo": "23",
@@ -670,7 +686,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS CHINCHORRO",
    "vigente": 3917277000,
-   "ejecutado": 3115147000
+   "ejecutado": 3404396000
   },
   {
    "capitulo": "50",
@@ -678,31 +694,31 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LOS PARQUES",
    "vigente": 3892769000,
-   "ejecutado": 2817154000
+   "ejecutado": 3088076000
   },
   {
-   "capitulo": "95",
-   "nombre_capitulo": "TRANSFERENCIAS A SERVICIOS LOCALES DE EDUCACIÓN PÚBLICA",
+   "capitulo": "33",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN PUNILLA CORDILLERA",
    "programa": "01",
-   "nombre_programa": "TRANSFERENCIAS DE SUBSECRETARÍA DE EDUCACIÓN",
-   "vigente": 3862517000,
-   "ejecutado": 3335999000
+   "nombre_programa": "GASTOS ADMINISTRATIVOS PUNILLA CORDILLERA",
+   "vigente": 3856671000,
+   "ejecutado": 3431124000
   },
   {
    "capitulo": "30",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN IQUIQUE",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS IQUIQUE",
-   "vigente": 3757797000,
-   "ejecutado": 3068432000
+   "vigente": 3788846000,
+   "ejecutado": 3307659000
   },
   {
-   "capitulo": "26",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ATACAMA",
+   "capitulo": "25",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ANDALIÉN SUR",
    "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS ATACAMA",
-   "vigente": 3748977000,
-   "ejecutado": 3200312000
+   "nombre_programa": "GASTOS ADMINISTRATIVOS ANDALIÉN SUR",
+   "vigente": 3737607000,
+   "ejecutado": 3449042000
   },
   {
    "capitulo": "49",
@@ -710,31 +726,15 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS PETORCA",
    "vigente": 3731223000,
-   "ejecutado": 2751987000
-  },
-  {
-   "capitulo": "33",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN PUNILLA CORDILLERA",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS PUNILLA CORDILLERA",
-   "vigente": 3609222000,
-   "ejecutado": 3164680000
-  },
-  {
-   "capitulo": "25",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ANDALIÉN SUR",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS ANDALIÉN SUR",
-   "vigente": 3608788000,
-   "ejecutado": 3352464000
+   "ejecutado": 3014183000
   },
   {
    "capitulo": "40",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LOS LIBERTADORES",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LOS LIBERTADORES",
-   "vigente": 3587745000,
-   "ejecutado": 3038907000
+   "vigente": 3690428000,
+   "ejecutado": 3300682000
   },
   {
    "capitulo": "22",
@@ -742,31 +742,39 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS COSTA ARAUCANÍA",
    "vigente": 3497007000,
-   "ejecutado": 2792496000
+   "ejecutado": 3062352000
   },
   {
    "capitulo": "29",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LLANQUIHUE",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LLANQUIHUE",
-   "vigente": 3327568000,
-   "ejecutado": 2884681000
+   "vigente": 3451317000,
+   "ejecutado": 3107376000
   },
   {
    "capitulo": "27",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN VALPARAÍSO",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS VALPARAÍSO",
-   "vigente": 3294951000,
-   "ejecutado": 2839041000
+   "vigente": 3433861000,
+   "ejecutado": 3065197000
   },
   {
    "capitulo": "28",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN COLCHAGUA",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS COLCHAGUA",
-   "vigente": 3273227000,
-   "ejecutado": 2744444000
+   "vigente": 3377542000,
+   "ejecutado": 2991486000
+  },
+  {
+   "capitulo": "24",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN GABRIELA MISTRAL",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS GABRIELA MISTRAL",
+   "vigente": 3221536000,
+   "ejecutado": 2834922000
   },
   {
    "capitulo": "48",
@@ -774,15 +782,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LOS ANDES",
    "vigente": 3161007000,
-   "ejecutado": 2331024000
-  },
-  {
-   "capitulo": "24",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN GABRIELA MISTRAL",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS GABRIELA MISTRAL",
-   "vigente": 3159081000,
-   "ejecutado": 2626017000
+   "ejecutado": 2560810000
   },
   {
    "capitulo": "36",
@@ -790,7 +790,15 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS TAMARUGAL",
    "vigente": 3080555000,
-   "ejecutado": 2315025000
+   "ejecutado": 2535499000
+  },
+  {
+   "capitulo": "21",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN HUASCO",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS HUASCO",
+   "vigente": 3068889000,
+   "ejecutado": 2727872000
   },
   {
    "capitulo": "19",
@@ -798,15 +806,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS PUERTO CORDILLERA",
    "vigente": 3053546000,
-   "ejecutado": 2452246000
-  },
-  {
-   "capitulo": "21",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN HUASCO",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS HUASCO",
-   "vigente": 3008343000,
-   "ejecutado": 2517516000
+   "ejecutado": 2653143000
   },
   {
    "capitulo": "15",
@@ -814,7 +814,7 @@
    "programa": "01",
    "nombre_programa": "CONSEJO NACIONAL DE EDUCACIÓN",
    "vigente": 2225267000,
-   "ejecutado": 1722540000
+   "ejecutado": 1948998000
   },
   {
    "capitulo": "66",
@@ -822,7 +822,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS RELONCAVÍ",
    "vigente": 2161499000,
-   "ejecutado": 1132167000
+   "ejecutado": 1272758000
   },
   {
    "capitulo": "63",
@@ -830,7 +830,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LOS CEREZOS",
    "vigente": 2140982000,
-   "ejecutado": 1211401000
+   "ejecutado": 1330517000
   },
   {
    "capitulo": "59",
@@ -838,7 +838,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LA QUEBRADA",
    "vigente": 2089088000,
-   "ejecutado": 1034901000
+   "ejecutado": 1162420000
   },
   {
    "capitulo": "65",
@@ -846,7 +846,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LOS COPIHUES",
    "vigente": 2007418000,
-   "ejecutado": 1127322000
+   "ejecutado": 1268931000
   },
   {
    "capitulo": "57",
@@ -854,7 +854,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LITORAL",
    "vigente": 1901803000,
-   "ejecutado": 704235000
+   "ejecutado": 828615000
   },
   {
    "capitulo": "60",
@@ -862,23 +862,23 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS TALAGANTE",
    "vigente": 1886862000,
-   "ejecutado": 1050123000
+   "ejecutado": 1185305000
   },
   {
    "capitulo": "69",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CHACABUCO",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS CHACABUCO",
-   "vigente": 1392613000,
-   "ejecutado": 270313000
+   "vigente": 1310113000,
+   "ejecutado": 339045000
   },
   {
    "capitulo": "70",
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LOS VIÑEDOS",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LOS VIÑEDOS",
-   "vigente": 1351907000,
-   "ejecutado": 200655000
+   "vigente": 1271833000,
+   "ejecutado": 313543000
   },
   {
    "capitulo": "58",
@@ -886,15 +886,7 @@
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS HANGA ROA",
    "vigente": 954078000,
-   "ejecutado": 311704000
-  },
-  {
-   "capitulo": "64",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAULE VALLE",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS MAULE VALLE",
-   "vigente": 726825000,
-   "ejecutado": 0
+   "ejecutado": 421106000
   },
   {
    "capitulo": "13",
@@ -902,54 +894,14 @@
    "programa": "01",
    "nombre_programa": "CONSEJO DE RECTORES",
    "vigente": 517435000,
-   "ejecutado": 408418000
+   "ejecutado": 444085000
   },
   {
-   "capitulo": "62",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN COSTA COLCHAGUA",
+   "capitulo": "64",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAULE VALLE",
    "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS COSTA COLCHAGUA",
-   "vigente": 471080000,
-   "ejecutado": 0
-  },
-  {
-   "capitulo": "76",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CAUTÍN NORTE",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS CAUTÍN NORTE",
-   "vigente": 440339000,
-   "ejecutado": 0
-  },
-  {
-   "capitulo": "77",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CAUTÍN SUR",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS CAUTÍN SUR",
-   "vigente": 411422000,
-   "ejecutado": 0
-  },
-  {
-   "capitulo": "75",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ARAUCO NORTE",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS ARAUCO NORTE",
-   "vigente": 410431000,
-   "ejecutado": 0
-  },
-  {
-   "capitulo": "73",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CACHAPOAL NORTE",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS CACHAPOAL NORTE",
-   "vigente": 402150000,
-   "ejecutado": 0
-  },
-  {
-   "capitulo": "72",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAPOCHO",
-   "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS MAPOCHO",
-   "vigente": 401844000,
+   "nombre_programa": "GASTOS ADMINISTRATIVOS MAULE VALLE",
+   "vigente": 320890000,
    "ejecutado": 0
   },
   {
@@ -957,23 +909,39 @@
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CACHAPOAL COSTA",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS CACHAPOAL COSTA",
-   "vigente": 396972000,
+   "vigente": 210589000,
    "ejecutado": 0
   },
   {
-   "capitulo": "67",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CHOAPA",
+   "capitulo": "62",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN COSTA COLCHAGUA",
    "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS CHOAPA",
-   "vigente": 396824000,
+   "nombre_programa": "GASTOS ADMINISTRATIVOS COSTA COLCHAGUA",
+   "vigente": 176151000,
    "ejecutado": 0
   },
   {
-   "capitulo": "71",
-   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAIPO SUR",
+   "capitulo": "75",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN ARAUCO NORTE",
    "programa": "01",
-   "nombre_programa": "GASTOS ADMINISTRATIVOS MAIPO SUR",
-   "vigente": 386965000,
+   "nombre_programa": "GASTOS ADMINISTRATIVOS ARAUCO NORTE",
+   "vigente": 149532000,
+   "ejecutado": 0
+  },
+  {
+   "capitulo": "76",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CAUTÍN NORTE",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS CAUTÍN NORTE",
+   "vigente": 145798000,
+   "ejecutado": 0
+  },
+  {
+   "capitulo": "77",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CAUTÍN SUR",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS CAUTÍN SUR",
+   "vigente": 145798000,
    "ejecutado": 0
   },
   {
@@ -981,7 +949,39 @@
    "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN LIMARÍ",
    "programa": "01",
    "nombre_programa": "GASTOS ADMINISTRATIVOS LIMARÍ",
-   "vigente": 195002000,
+   "vigente": 145765000,
+   "ejecutado": 0
+  },
+  {
+   "capitulo": "72",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAPOCHO",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS MAPOCHO",
+   "vigente": 145461000,
+   "ejecutado": 0
+  },
+  {
+   "capitulo": "71",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN MAIPO SUR",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS MAIPO SUR",
+   "vigente": 139698000,
+   "ejecutado": 0
+  },
+  {
+   "capitulo": "73",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CACHAPOAL NORTE",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS CACHAPOAL NORTE",
+   "vigente": 137891000,
+   "ejecutado": 0
+  },
+  {
+   "capitulo": "67",
+   "nombre_capitulo": "SERVICIO LOCAL DE EDUCACIÓN CHOAPA",
+   "programa": "01",
+   "nombre_programa": "GASTOS ADMINISTRATIVOS CHOAPA",
+   "vigente": 136508000,
    "ejecutado": 0
   }
  ],

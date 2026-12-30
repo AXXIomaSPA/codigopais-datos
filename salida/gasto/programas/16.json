@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 10,
- "mes_nombre": "octubre",
- "publicado_fuente": "2026-11-30",
- "generado": "2026-12-29T20:38:20Z",
+ "mes": 11,
+ "mes_nombre": "noviembre",
+ "publicado_fuente": "2026-12-30",
+ "generado": "2026-12-30T23:34:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/755c3eb8-f822-452a-ac95-06e8bcb8597b/download/ejecucion-presupuestaria_nivel-nacional_a-noviembre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/b1019dca-71d3-4b73-82c2-524727e0515f/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-noviembre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/c4d66512-9ee5-4b05-a82c-b30f1084327a/download/ejecucion-presupuestaria_nivel-partida_a-noviembre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/4827f8c2-ad52-4015-b4dd-a2f3bde9d919/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-noviembre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/14ba8780-6735-4afc-8d79-630d5ce2955b/download/ejecucion-presupuestaria_nivel-programa_a-noviembre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/01d513ec-0745-42cd-9849-48a0706b0b8a/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-noviembre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,295 +29,295 @@
    "nombre_capitulo": "FONDO NACIONAL DE SALUD",
    "programa": "01",
    "nombre_programa": "FONDO NACIONAL DE SALUD",
-   "vigente": 17171389904000,
-   "ejecutado": 14558594775000
+   "vigente": 17266789620000,
+   "ejecutado": 15955447415000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "FONDO NACIONAL DE SALUD",
    "programa": "05",
    "nombre_programa": "FINANCIAMIENTO HOSPITALES POR GRUPO RELACIONADO DE DIAGNÓSTICO",
-   "vigente": 6570530533000,
-   "ejecutado": 6208562543000
+   "vigente": 6577982484000,
+   "ejecutado": 6421256289000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "FONDO NACIONAL DE SALUD",
    "programa": "04",
    "nombre_programa": "PROGRAMA DE PRESTACIONES INSTITUCIONALES",
-   "vigente": 3966154442000,
-   "ejecutado": 2737416528000
+   "vigente": 3971174941000,
+   "ejecutado": 3376364843000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "FONDO NACIONAL DE SALUD",
    "programa": "02",
    "nombre_programa": "PROGRAMA DE ATENCIÓN PRIMARIA",
-   "vigente": 3860113587000,
-   "ejecutado": 3218111163000
+   "vigente": 3859730313000,
+   "ejecutado": 3509545735000
   },
   {
    "capitulo": "47",
    "nombre_capitulo": "SERVICIO DE SALUD METROPOLITANO SUR-ORIENTE",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD METROPOLITANO SUR-ORIENTE",
-   "vigente": 1105499939000,
-   "ejecutado": 930873773000
-  },
-  {
-   "capitulo": "46",
-   "nombre_capitulo": "SERVICIO DE SALUD METROPOLITANO OCCIDENTE",
-   "programa": "01",
-   "nombre_programa": "SERVICIO DE SALUD METROPOLITANO OCCIDENTE",
-   "vigente": 980984696000,
-   "ejecutado": 819063535000
+   "vigente": 1124726847000,
+   "ejecutado": 1039266251000
   },
   {
    "capitulo": "09",
    "nombre_capitulo": "SUBSECRETARÍA DE SALUD PÚBLICA",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE SALUD PÚBLICA",
-   "vigente": 969613346000,
-   "ejecutado": 786673966000
+   "vigente": 1012080999000,
+   "ejecutado": 861816174000
+  },
+  {
+   "capitulo": "46",
+   "nombre_capitulo": "SERVICIO DE SALUD METROPOLITANO OCCIDENTE",
+   "programa": "01",
+   "nombre_programa": "SERVICIO DE SALUD METROPOLITANO OCCIDENTE",
+   "vigente": 983457314000,
+   "ejecutado": 895686372000
   },
   {
    "capitulo": "29",
    "nombre_capitulo": "SERVICIO DE SALUD MAULE",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD MAULE",
-   "vigente": 891601868000,
-   "ejecutado": 733312783000
+   "vigente": 891296734000,
+   "ejecutado": 807819307000
   },
   {
    "capitulo": "36",
    "nombre_capitulo": "SERVICIO DE SALUD ARAUCANÍA SUR",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD ARAUCANÍA SUR",
-   "vigente": 860237693000,
-   "ejecutado": 730227856000
+   "vigente": 859156421000,
+   "ejecutado": 798917421000
   },
   {
    "capitulo": "42",
    "nombre_capitulo": "SERVICIO DE SALUD METROPOLITANO ORIENTE",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD METROPOLITANO ORIENTE",
-   "vigente": 808335958000,
-   "ejecutado": 665140995000
+   "vigente": 811632657000,
+   "ejecutado": 725604251000
   },
   {
    "capitulo": "26",
    "nombre_capitulo": "SERVICIO DE SALUD VIÑA DEL MAR - QUILLOTA",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD VIÑA DEL MAR - QUILLOTA",
-   "vigente": 805480055000,
-   "ejecutado": 675219013000
+   "vigente": 799625419000,
+   "ejecutado": 739735710000
   },
   {
    "capitulo": "44",
    "nombre_capitulo": "SERVICIO DE SALUD METROPOLITANO SUR",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD METROPOLITANO SUR",
-   "vigente": 783202082000,
-   "ejecutado": 644915022000
+   "vigente": 783055570000,
+   "ejecutado": 707855845000
   },
   {
    "capitulo": "43",
    "nombre_capitulo": "SERVICIO DE SALUD METROPOLITANO CENTRAL",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD METROPOLITANO CENTRAL",
-   "vigente": 674350122000,
-   "ejecutado": 590739351000
+   "vigente": 677044872000,
+   "ejecutado": 642939474000
   },
   {
    "capitulo": "24",
    "nombre_capitulo": "SERVICIO DE SALUD COQUIMBO",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD COQUIMBO",
-   "vigente": 654117627000,
-   "ejecutado": 569033378000
+   "vigente": 653481267000,
+   "ejecutado": 613350870000
   },
   {
    "capitulo": "31",
    "nombre_capitulo": "SERVICIO DE SALUD CONCEPCIÓN",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD CONCEPCIÓN",
-   "vigente": 615088537000,
-   "ejecutado": 560379121000
+   "vigente": 617385927000,
+   "ejecutado": 595762027000
   },
   {
    "capitulo": "45",
    "nombre_capitulo": "SERVICIO DE SALUD METROPOLITANO NORTE",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD METROPOLITANO NORTE",
-   "vigente": 607587041000,
-   "ejecutado": 506463875000
+   "vigente": 607393718000,
+   "ejecutado": 555387848000
   },
   {
    "capitulo": "28",
    "nombre_capitulo": "SERVICIO DE SALUD O'HIGGINS",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD O'HIGGINS",
-   "vigente": 607023515000,
-   "ejecutado": 521703352000
+   "vigente": 604588223000,
+   "ejecutado": 572590089000
   },
   {
    "capitulo": "10",
    "nombre_capitulo": "SUBSECRETARÍA DE REDES ASISTENCIALES",
    "programa": "02",
    "nombre_programa": "INVERSIÓN SECTORIAL DE SALUD",
-   "vigente": 574008605000,
-   "ejecutado": 346690895000
+   "vigente": 565649461000,
+   "ejecutado": 393687966000
   },
   {
    "capitulo": "10",
    "nombre_capitulo": "SUBSECRETARÍA DE REDES ASISTENCIALES",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE REDES ASISTENCIALES",
-   "vigente": 530687774000,
-   "ejecutado": 280672841000
+   "vigente": 531440992000,
+   "ejecutado": 322545167000
   },
   {
    "capitulo": "30",
    "nombre_capitulo": "SERVICIO DE SALUD ÑUBLE",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD ÑUBLE",
-   "vigente": 490836438000,
-   "ejecutado": 418086101000
+   "vigente": 495700783000,
+   "ejecutado": 460636435000
   },
   {
    "capitulo": "25",
    "nombre_capitulo": "SERVICIO DE SALUD VALPARAÍSO - SAN ANTONIO",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD VALPARAÍSO - SAN ANTONIO",
-   "vigente": 460368738000,
-   "ejecutado": 388924095000
+   "vigente": 458795086000,
+   "ejecutado": 426220184000
   },
   {
    "capitulo": "22",
    "nombre_capitulo": "SERVICIO DE SALUD ANTOFAGASTA",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD ANTOFAGASTA",
-   "vigente": 457287148000,
-   "ejecutado": 376818701000
+   "vigente": 458377192000,
+   "ejecutado": 417944115000
   },
   {
    "capitulo": "39",
    "nombre_capitulo": "SERVICIO DE SALUD DEL RELONCAVÍ",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD DEL RELONCAVÍ",
-   "vigente": 454090751000,
-   "ejecutado": 398981416000
+   "vigente": 455097646000,
+   "ejecutado": 436087387000
   },
   {
    "capitulo": "32",
    "nombre_capitulo": "SERVICIO DE SALUD TALCAHUANO",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD TALCAHUANO",
-   "vigente": 419421368000,
-   "ejecutado": 351677196000
+   "vigente": 416117769000,
+   "ejecutado": 386166621000
   },
   {
    "capitulo": "37",
    "nombre_capitulo": "SERVICIO DE SALUD LOS RÍOS",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD LOS RÍOS",
-   "vigente": 389318208000,
-   "ejecutado": 334118315000
+   "vigente": 390008141000,
+   "ejecutado": 365561952000
   },
   {
    "capitulo": "33",
    "nombre_capitulo": "SERVICIO DE SALUD BIOBÍO",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD BIOBÍO",
-   "vigente": 368777986000,
-   "ejecutado": 326690535000
+   "vigente": 367352086000,
+   "ejecutado": 350665377000
   },
   {
    "capitulo": "21",
    "nombre_capitulo": "SERVICIO DE SALUD TARAPACÁ",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD TARAPACÁ",
-   "vigente": 337656315000,
-   "ejecutado": 278403311000
+   "vigente": 338901604000,
+   "ejecutado": 309939366000
   },
   {
    "capitulo": "35",
    "nombre_capitulo": "SERVICIO DE SALUD ARAUCANÍA NORTE",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD ARAUCANÍA NORTE",
-   "vigente": 265269908000,
-   "ejecutado": 216430481000
+   "vigente": 265358729000,
+   "ejecutado": 236703729000
   },
   {
    "capitulo": "53",
    "nombre_capitulo": "SERVICIO DE SALUD CHILOÉ",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD CHILOÉ",
-   "vigente": 264424448000,
-   "ejecutado": 215938107000
+   "vigente": 264567048000,
+   "ejecutado": 236748251000
   },
   {
    "capitulo": "23",
    "nombre_capitulo": "SERVICIO DE SALUD ATACAMA",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD ATACAMA",
-   "vigente": 261552295000,
-   "ejecutado": 209920374000
+   "vigente": 263395987000,
+   "ejecutado": 235184762000
   },
   {
    "capitulo": "38",
    "nombre_capitulo": "SERVICIO DE SALUD OSORNO",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD OSORNO",
-   "vigente": 252919699000,
-   "ejecutado": 220561868000
+   "vigente": 254607861000,
+   "ejecutado": 241381562000
   },
   {
    "capitulo": "41",
    "nombre_capitulo": "SERVICIO DE SALUD MAGALLANES",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD MAGALLANES",
-   "vigente": 234929979000,
-   "ejecutado": 203945031000
+   "vigente": 236207051000,
+   "ejecutado": 222439800000
   },
   {
    "capitulo": "40",
    "nombre_capitulo": "SERVICIO DE SALUD AYSÉN",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD AYSÉN",
-   "vigente": 233535196000,
-   "ejecutado": 198279631000
+   "vigente": 234253799000,
+   "ejecutado": 217270265000
   },
   {
    "capitulo": "27",
    "nombre_capitulo": "SERVICIO DE SALUD ACONCAGUA",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD ACONCAGUA",
-   "vigente": 230820286000,
-   "ejecutado": 191521896000
+   "vigente": 231761286000,
+   "ejecutado": 211895490000
   },
   {
    "capitulo": "34",
    "nombre_capitulo": "SERVICIO DE SALUD ARAUCO",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD ARAUCO",
-   "vigente": 189532019000,
-   "ejecutado": 167819829000
+   "vigente": 189953763000,
+   "ejecutado": 182097909000
   },
   {
    "capitulo": "20",
    "nombre_capitulo": "SERVICIO DE SALUD ARICA Y PARINACOTA",
    "programa": "01",
    "nombre_programa": "SERVICIO DE SALUD ARICA Y PARINACOTA",
-   "vigente": 187762482000,
-   "ejecutado": 155374598000
+   "vigente": 188064007000,
+   "ejecutado": 171372367000
   },
   {
    "capitulo": "49",
    "nombre_capitulo": "PROGRAMA CONTINGENCIAS OPERACIONALES",
    "programa": "01",
    "nombre_programa": "PROGRAMA CONTINGENCIAS OPERACIONALES",
-   "vigente": 113187912000,
+   "vigente": 94298613000,
    "ejecutado": 0
   },
   {
@@ -325,8 +325,16 @@
    "nombre_capitulo": "INSTITUTO DE SALUD PÚBLICA DE CHILE",
    "programa": "01",
    "nombre_programa": "INSTITUTO DE SALUD PÚBLICA DE CHILE",
-   "vigente": 57934030000,
-   "ejecutado": 48001542000
+   "vigente": 58313098000,
+   "ejecutado": 53224647000
+  },
+  {
+   "capitulo": "05",
+   "nombre_capitulo": "CENTRAL DE ABASTECIMIENTO DEL SISTEMA NACIONAL DE SERVICIOS DE SALUD",
+   "programa": "01",
+   "nombre_programa": "CENTRAL DE ABASTECIMIENTO DEL SISTEMA NACIONAL DE SERVICIOS DE SALUD",
+   "vigente": 21066451000,
+   "ejecutado": 17141438000
   },
   {
    "capitulo": "11",
@@ -334,23 +342,15 @@
    "programa": "01",
    "nombre_programa": "SUPERINTENDENCIA DE SALUD",
    "vigente": 21037405000,
-   "ejecutado": 17170273000
+   "ejecutado": 18657147000
   },
   {
    "capitulo": "52",
    "nombre_capitulo": "CENTRO DE REFERENCIA DE SALUD DE PEÑALOLÉN CORDILLERA ORIENTE",
    "programa": "01",
    "nombre_programa": "CENTRO DE REFERENCIA DE SALUD DE PEÑALOLÉN CORDILLERA ORIENTE",
-   "vigente": 18022047000,
-   "ejecutado": 16426132000
-  },
-  {
-   "capitulo": "05",
-   "nombre_capitulo": "CENTRAL DE ABASTECIMIENTO DEL SISTEMA NACIONAL DE SERVICIOS DE SALUD",
-   "programa": "01",
-   "nombre_programa": "CENTRAL DE ABASTECIMIENTO DEL SISTEMA NACIONAL DE SERVICIOS DE SALUD",
-   "vigente": 17741847000,
-   "ejecutado": 15631712000
+   "vigente": 18106099000,
+   "ejecutado": 17266505000
   },
   {
    "capitulo": "51",
@@ -358,7 +358,7 @@
    "programa": "01",
    "nombre_programa": "CENTRO DE REFERENCIA DE SALUD DE MAIPÚ",
    "vigente": 14654336000,
-   "ejecutado": 13564536000
+   "ejecutado": 14226204000
   }
  ],
  "nota": "Montos brutos: incluyen transferencias entre servicios del mismo ministerio."

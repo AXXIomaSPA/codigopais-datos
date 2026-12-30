@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 10,
- "mes_nombre": "octubre",
- "publicado_fuente": "2026-11-30",
- "generado": "2026-12-29T20:38:20Z",
+ "mes": 11,
+ "mes_nombre": "noviembre",
+ "publicado_fuente": "2026-12-30",
+ "generado": "2026-12-30T23:34:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/755c3eb8-f822-452a-ac95-06e8bcb8597b/download/ejecucion-presupuestaria_nivel-nacional_a-noviembre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/b1019dca-71d3-4b73-82c2-524727e0515f/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-noviembre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/c4d66512-9ee5-4b05-a82c-b30f1084327a/download/ejecucion-presupuestaria_nivel-partida_a-noviembre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/4827f8c2-ad52-4015-b4dd-a2f3bde9d919/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-noviembre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/14ba8780-6735-4afc-8d79-630d5ce2955b/download/ejecucion-presupuestaria_nivel-programa_a-noviembre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/01d513ec-0745-42cd-9849-48a0706b0b8a/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-noviembre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,16 +29,16 @@
    "nombre_capitulo": "SERVICIO DE IMPUESTOS INTERNOS",
    "programa": "01",
    "nombre_programa": "SERVICIO DE IMPUESTOS INTERNOS",
-   "vigente": 275920339000,
-   "ejecutado": 283944892000
+   "vigente": 336550110000,
+   "ejecutado": 307020311000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "SERVICIO NACIONAL DE ADUANAS",
    "programa": "01",
    "nombre_programa": "SERVICIO NACIONAL DE ADUANAS",
-   "vigente": 135293725000,
-   "ejecutado": 106678186000
+   "vigente": 135461245000,
+   "ejecutado": 116520672000
   },
   {
    "capitulo": "31",
@@ -46,111 +46,103 @@
    "programa": "01",
    "nombre_programa": "COMISIÓN PARA EL MERCADO FINANCIERO",
    "vigente": 121650063000,
-   "ejecutado": 98901828000
+   "ejecutado": 103002632000
   },
   {
    "capitulo": "05",
    "nombre_capitulo": "SERVICIO DE TESORERÍAS",
    "programa": "01",
    "nombre_programa": "SERVICIO DE TESORERÍAS",
-   "vigente": 104375583000,
-   "ejecutado": 89859288000
+   "vigente": 109994617000,
+   "ejecutado": 99259708000
   },
   {
    "capitulo": "30",
    "nombre_capitulo": "CONSEJO DE DEFENSA DEL ESTADO",
    "programa": "01",
    "nombre_programa": "CONSEJO DE DEFENSA DEL ESTADO",
-   "vigente": 34833228000,
-   "ejecutado": 30268850000
+   "vigente": 37700747000,
+   "ejecutado": 33640096000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN DE PRESUPUESTOS",
    "programa": "01",
    "nombre_programa": "DIRECCIÓN DE PRESUPUESTOS",
-   "vigente": 23444736000,
-   "ejecutado": 22148651000
+   "vigente": 26824608000,
+   "ejecutado": 23688338000
   },
   {
    "capitulo": "15",
    "nombre_capitulo": "DIRECCIÓN NACIONAL DEL SERVICIO CIVIL",
    "programa": "01",
    "nombre_programa": "DIRECCIÓN NACIONAL DEL SERVICIO CIVIL",
-   "vigente": 15662886000,
-   "ejecutado": 12865565000
-  },
-  {
-   "capitulo": "07",
-   "nombre_capitulo": "DIRECCIÓN DE COMPRAS Y CONTRATACIÓN PÚBLICA",
-   "programa": "01",
-   "nombre_programa": "DIRECCIÓN DE COMPRAS Y CONTRATACIÓN PÚBLICA",
-   "vigente": 14642009000,
-   "ejecutado": 12707263000
+   "vigente": 16015074000,
+   "ejecutado": 14320367000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SECRETARÍA Y ADMINISTRACIÓN GENERAL",
    "programa": "06",
    "nombre_programa": "UNIDAD ADMINISTRADORA DE TRIBUNALES TRIBUTARIOS Y ADUANEROS, Y TRIBUNAL DE CONTRATACIÓN PÚBLICA",
-   "vigente": 14245377000,
-   "ejecutado": 12683053000
+   "vigente": 15346424000,
+   "ejecutado": 13813106000
+  },
+  {
+   "capitulo": "07",
+   "nombre_capitulo": "DIRECCIÓN DE COMPRAS Y CONTRATACIÓN PÚBLICA",
+   "programa": "01",
+   "nombre_programa": "DIRECCIÓN DE COMPRAS Y CONTRATACIÓN PÚBLICA",
+   "vigente": 15247677000,
+   "ejecutado": 13829267000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SECRETARÍA Y ADMINISTRACIÓN GENERAL",
    "programa": "01",
    "nombre_programa": "SECRETARÍA Y ADMINISTRACIÓN GENERAL",
-   "vigente": 13908378000,
-   "ejecutado": 10951060000
+   "vigente": 14196254000,
+   "ejecutado": 11825934000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SECRETARÍA Y ADMINISTRACIÓN GENERAL",
    "programa": "12",
    "nombre_programa": "SECRETARÍA DE GOBIERNO DIGITAL",
-   "vigente": 11661655000,
-   "ejecutado": 7571466000
-  },
-  {
-   "capitulo": "16",
-   "nombre_capitulo": "UNIDAD DE ANÁLISIS FINANCIERO",
-   "programa": "01",
-   "nombre_programa": "UNIDAD DE ANÁLISIS FINANCIERO",
-   "vigente": 5499702000,
-   "ejecutado": 4353582000
+   "vigente": 11349178000,
+   "ejecutado": 8325317000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "DIRECCIÓN DE PRESUPUESTOS",
    "programa": "02",
    "nombre_programa": "SISTEMA DE GESTIÓN FINANCIERA DEL ESTADO",
-   "vigente": 5477548000,
-   "ejecutado": 4471465000
+   "vigente": 5844150000,
+   "ejecutado": 4838164000
   },
   {
-   "capitulo": "04",
-   "nombre_capitulo": "SERVICIO NACIONAL DE ADUANAS",
-   "programa": "02",
-   "nombre_programa": "AVANZADAS ADUANERAS",
-   "vigente": 5290825000,
-   "ejecutado": 1837860000
+   "capitulo": "16",
+   "nombre_capitulo": "UNIDAD DE ANÁLISIS FINANCIERO",
+   "programa": "01",
+   "nombre_programa": "UNIDAD DE ANÁLISIS FINANCIERO",
+   "vigente": 5668410000,
+   "ejecutado": 4855327000
   },
   {
    "capitulo": "17",
    "nombre_capitulo": "SUPERINTENDENCIA DE CASINOS DE JUEGO",
    "programa": "01",
    "nombre_programa": "SUPERINTENDENCIA DE CASINOS DE JUEGO",
-   "vigente": 5167801000,
-   "ejecutado": 4811196000
+   "vigente": 5565098000,
+   "ejecutado": 5189607000
   },
   {
    "capitulo": "33",
    "nombre_capitulo": "DEFENSORÍA DEL CONTRIBUYENTE",
    "programa": "01",
    "nombre_programa": "DEFENSORÍA DEL CONTRIBUYENTE",
-   "vigente": 4689876000,
-   "ejecutado": 4115575000
+   "vigente": 5153172000,
+   "ejecutado": 4498000000
   },
   {
    "capitulo": "07",
@@ -158,15 +150,15 @@
    "programa": "02",
    "nombre_programa": "PROGRAMA DE MEJORA DE LA CALIDAD DEL GASTO EN LAS COMPRAS PÚBLICAS",
    "vigente": 4252641000,
-   "ejecutado": 2482191000
+   "ejecutado": 2809317000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SECRETARÍA Y ADMINISTRACIÓN GENERAL",
    "programa": "08",
    "nombre_programa": "SECRETARÍA DE MODERNIZACIÓN DEL ESTADO",
-   "vigente": 4176103000,
-   "ejecutado": 2521931000
+   "vigente": 4197880000,
+   "ejecutado": 2987808000
   },
   {
    "capitulo": "01",
@@ -174,7 +166,7 @@
    "programa": "09",
    "nombre_programa": "PROGRAMA EXPORTACIÓN DE SERVICIOS",
    "vigente": 3076309000,
-   "ejecutado": 2253634000
+   "ejecutado": 2596724000
   },
   {
    "capitulo": "01",
@@ -182,15 +174,23 @@
    "programa": "07",
    "nombre_programa": "SISTEMA INTEGRADO DE COMERCIO EXTERIOR",
    "vigente": 3040444000,
-   "ejecutado": 2511702000
+   "ejecutado": 2814822000
+  },
+  {
+   "capitulo": "04",
+   "nombre_capitulo": "SERVICIO NACIONAL DE ADUANAS",
+   "programa": "02",
+   "nombre_programa": "AVANZADAS ADUANERAS",
+   "vigente": 2560825000,
+   "ejecutado": 2091789000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SECRETARÍA Y ADMINISTRACIÓN GENERAL",
    "programa": "11",
    "nombre_programa": "LABORATORIO DE GOBIERNO",
-   "vigente": 1603339000,
-   "ejecutado": 1301791000
+   "vigente": 1653463000,
+   "ejecutado": 1393468000
   },
   {
    "capitulo": "05",
@@ -198,7 +198,7 @@
    "programa": "06",
    "nombre_programa": "COBRANZA PREJUDICIAL - LEY N°21.735",
    "vigente": 308118000,
-   "ejecutado": 15425000
+   "ejecutado": 22819000
   }
  ],
  "nota": "Montos brutos: incluyen transferencias entre servicios del mismo ministerio."

@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 10,
- "mes_nombre": "octubre",
- "publicado_fuente": "2026-11-30",
- "generado": "2026-12-29T20:38:20Z",
+ "mes": 11,
+ "mes_nombre": "noviembre",
+ "publicado_fuente": "2026-12-30",
+ "generado": "2026-12-30T23:34:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/755c3eb8-f822-452a-ac95-06e8bcb8597b/download/ejecucion-presupuestaria_nivel-nacional_a-noviembre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/b1019dca-71d3-4b73-82c2-524727e0515f/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-noviembre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/c4d66512-9ee5-4b05-a82c-b30f1084327a/download/ejecucion-presupuestaria_nivel-partida_a-noviembre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/4827f8c2-ad52-4015-b4dd-a2f3bde9d919/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-noviembre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/14ba8780-6735-4afc-8d79-630d5ce2955b/download/ejecucion-presupuestaria_nivel-programa_a-noviembre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/01d513ec-0745-42cd-9849-48a0706b0b8a/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-noviembre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -27,16 +27,16 @@
    "codigo": "16",
    "nombre": "Ministerio de Salud",
    "ley_inicial": 17124556461000,
-   "vigente": 19079131151000,
-   "ejecutado": 15886375990000,
-   "porcentaje": 83.26572035313748,
-   "porcentaje_sin_integros": 83.20822159761927,
+   "vigente": 19221651072000,
+   "ejecutado": 17444555778000,
+   "porcentaje": 90.75472087520787,
+   "porcentaje_sin_integros": 90.68315628398659,
    "integros_al_fisco": {
-    "vigente": 134821199000,
-    "ejecutado": 123152585000
+    "vigente": 139154701000,
+    "ejecutado": 139945771000
    },
-   "ejecutado_anterior": 15145521021000,
-   "variacion_real": 0.37471575631145004,
+   "ejecutado_anterior": 16556166587000,
+   "variacion_real": 0.5399915674212608,
    "comparable": true,
    "aviso": null
   },
@@ -44,16 +44,16 @@
    "codigo": "09",
    "nombre": "Ministerio de Educación",
    "ley_inicial": 16574098300000,
-   "vigente": 16731998137000,
-   "ejecutado": 13814135420000,
-   "porcentaje": 82.56118191557984,
-   "porcentaje_sin_integros": 82.27459131876537,
+   "vigente": 17023675467000,
+   "ejecutado": 15237628749000,
+   "porcentaje": 89.50845414398195,
+   "porcentaje_sin_integros": 89.21333111131116,
    "integros_al_fisco": {
     "vigente": 4601340000,
-    "ejecutado": 51738067000
+    "ejecutado": 54345796000
    },
-   "ejecutado_anterior": 13006150580000,
-   "variacion_real": 1.6385921659658909,
+   "ejecutado_anterior": 14246453290000,
+   "variacion_real": 2.058539011574978,
    "comparable": true,
    "aviso": null
   },
@@ -61,16 +61,16 @@
    "codigo": "15",
    "nombre": "Ministerio del Trabajo y Previsión Social",
    "ley_inicial": 16427912334000,
-   "vigente": 16437687344000,
-   "ejecutado": 13712371021000,
-   "porcentaje": 83.4203177979609,
-   "porcentaje_sin_integros": 83.41526909153963,
+   "vigente": 16508086015000,
+   "ejecutado": 15138195258000,
+   "porcentaje": 91.7016984539864,
+   "porcentaje_sin_integros": 91.70200238246036,
    "integros_al_fisco": {
-    "vigente": 11118170000,
-    "ejecutado": 10104142000
+    "vigente": 11658008000,
+    "ejecutado": 10640454000
    },
-   "ejecutado_anterior": 12861176361000,
-   "variacion_real": 2.0271068227334155,
+   "ejecutado_anterior": 14140279395000,
+   "variacion_real": 2.1538712208388766,
    "comparable": true,
    "aviso": null
   },
@@ -78,16 +78,16 @@
    "codigo": "50",
    "nombre": "Tesoro Público",
    "ley_inicial": 10757225020000,
-   "vigente": 9072798378000,
-   "ejecutado": 7143636847000,
-   "porcentaje": 78.736863196719,
-   "porcentaje_sin_integros": 78.736863196719,
+   "vigente": 8497411350000,
+   "ejecutado": 7711633966000,
+   "porcentaje": 90.75274396360722,
+   "porcentaje_sin_integros": 90.75274396360722,
    "integros_al_fisco": {
     "vigente": 0,
     "ejecutado": 0
    },
-   "ejecutado_anterior": 7112024378000,
-   "variacion_real": -3.880867693911305,
+   "ejecutado_anterior": 7541099845000,
+   "variacion_real": -2.422332178122366,
    "comparable": true,
    "aviso": null
   },
@@ -95,16 +95,16 @@
    "codigo": "18",
    "nombre": "Ministerio de Vivienda y Urbanismo",
    "ley_inicial": 4414712244000,
-   "vigente": 4455996295000,
-   "ejecutado": 3344490454000,
-   "porcentaje": 75.0559523075187,
-   "porcentaje_sin_integros": 75.18142451725139,
+   "vigente": 4458100283000,
+   "ejecutado": 3666570361000,
+   "porcentaje": 82.24512972446296,
+   "porcentaje_sin_integros": 82.37823469119205,
    "integros_al_fisco": {
-    "vigente": 15456713000,
-    "ejecutado": 6029540000
+    "vigente": 15536713000,
+    "ejecutado": 6864917000
    },
-   "ejecutado_anterior": 3176226029000,
-   "variacion_real": 0.7632739216271833,
+   "ejecutado_anterior": 3426765786000,
+   "variacion_real": 2.097314469009781,
    "comparable": true,
    "aviso": null
   },
@@ -112,16 +112,16 @@
    "codigo": "12",
    "nombre": "Ministerio de Obras Públicas",
    "ley_inicial": 4389970078000,
-   "vigente": 4212281631000,
-   "ejecutado": 2956239161000,
-   "porcentaje": 70.18142232570014,
-   "porcentaje_sin_integros": 68.79279993322554,
+   "vigente": 4181547203000,
+   "ejecutado": 3350848014000,
+   "porcentaje": 80.13416688435264,
+   "porcentaje_sin_integros": 78.75632193505531,
    "integros_al_fisco": {
     "vigente": 8806615000,
     "ejecutado": 64551003000
    },
-   "ejecutado_anterior": 3409992715000,
-   "variacion_real": -17.03979355356925,
+   "ejecutado_anterior": 3759324908000,
+   "variacion_real": -14.948185181968176,
    "comparable": true,
    "aviso": null
   },
@@ -129,16 +129,16 @@
    "codigo": "32",
    "nombre": "Ministerio de Seguridad Pública",
    "ley_inicial": 2421224069000,
-   "vigente": 2441407023000,
-   "ejecutado": 1888103614000,
-   "porcentaje": 77.33669954303231,
-   "porcentaje_sin_integros": 77.2227276095731,
+   "vigente": 2452445608000,
+   "ejecutado": 2093101682000,
+   "porcentaje": 85.34752718560598,
+   "porcentaje_sin_integros": 85.46426302060158,
    "integros_al_fisco": {
-    "vigente": 10864285000,
-    "ejecutado": 11172216000
+    "vigente": 17010284000,
+    "ejecutado": 11674831000
    },
-   "ejecutado_anterior": 1307923008000,
-   "variacion_real": 38.14251341210533,
+   "ejecutado_anterior": 1509407568000,
+   "variacion_real": 32.31909470519583,
    "comparable": true,
    "aviso": null
   },
@@ -146,33 +146,16 @@
    "codigo": "11",
    "nombre": "Ministerio de Defensa Nacional",
    "ley_inicial": 2238625353000,
-   "vigente": 2283832907000,
-   "ejecutado": 1892913365000,
-   "porcentaje": 82.88318112932768,
-   "porcentaje_sin_integros": 82.38059219975707,
+   "vigente": 2286716488000,
+   "ejecutado": 2097807299000,
+   "porcentaje": 91.73884519609936,
+   "porcentaje_sin_integros": 91.51782303104771,
    "integros_al_fisco": {
     "vigente": 71430581000,
-    "ejecutado": 70323227000
+    "ejecutado": 70425863000
    },
-   "ejecutado_anterior": 1809579916000,
-   "variacion_real": 0.10059977269867293,
-   "comparable": true,
-   "aviso": null
-  },
-  {
-   "codigo": "31",
-   "nombre": "Financiamiento Gobiernos Regionales",
-   "ley_inicial": 1900047503000,
-   "vigente": 1847513379000,
-   "ejecutado": 1251918825000,
-   "porcentaje": 67.76236855603307,
-   "porcentaje_sin_integros": 67.76236855603307,
-   "integros_al_fisco": {
-    "vigente": 0,
-    "ejecutado": 0
-   },
-   "ejecutado_anterior": 1400493631000,
-   "variacion_real": -14.45812972953987,
+   "ejecutado_anterior": 2013630287000,
+   "variacion_real": -0.5912587395163205,
    "comparable": true,
    "aviso": null
   },
@@ -180,16 +163,33 @@
    "codigo": "19",
    "nombre": "Ministerio de Transportes y Telecomunicaciones",
    "ley_inicial": 1872061691000,
-   "vigente": 1797616240000,
-   "ejecutado": 1490324764000,
-   "porcentaje": 82.90561304675352,
-   "porcentaje_sin_integros": 82.91122661324238,
+   "vigente": 2000131189000,
+   "ejecutado": 1667932178000,
+   "porcentaje": 83.39113889993943,
+   "porcentaje_sin_integros": 82.73716703272717,
    "integros_al_fisco": {
     "vigente": 1578578000,
-    "ejecutado": 1207908000
+    "ejecutado": 14386366000
    },
-   "ejecutado_anterior": 1394788479000,
-   "variacion_real": 2.248342382639601,
+   "ejecutado_anterior": 1541094176000,
+   "variacion_real": 3.2732692506301175,
+   "comparable": true,
+   "aviso": null
+  },
+  {
+   "codigo": "31",
+   "nombre": "Financiamiento Gobiernos Regionales",
+   "ley_inicial": 1900047503000,
+   "vigente": 1788356591000,
+   "ejecutado": 1320939252000,
+   "porcentaje": 73.86330324990537,
+   "porcentaje_sin_integros": 73.86330324990537,
+   "integros_al_fisco": {
+    "vigente": 0,
+    "ejecutado": 0
+   },
+   "ejecutado_anterior": 1414962605000,
+   "variacion_real": -10.920740017913621,
    "comparable": true,
    "aviso": null
   },
@@ -197,16 +197,16 @@
    "codigo": "10",
    "nombre": "Ministerio de Justicia y Derechos Humanos",
    "ley_inicial": 1537414022000,
-   "vigente": 1686687299000,
-   "ejecutado": 1397145564000,
-   "porcentaje": 82.83370396091422,
-   "porcentaje_sin_integros": 82.98091407309002,
+   "vigente": 1713934039000,
+   "ejecutado": 1508441501000,
+   "porcentaje": 88.01047570536056,
+   "porcentaje_sin_integros": 87.98711844908492,
    "integros_al_fisco": {
     "vigente": 12746958000,
-    "ejecutado": 8094568000
+    "ejecutado": 11616009000
    },
-   "ejecutado_anterior": 1309207198000,
-   "variacion_real": 2.121452051238859,
+   "ejecutado_anterior": 1402995636000,
+   "variacion_real": 2.5913794994923522,
    "comparable": true,
    "aviso": null
   },
@@ -214,16 +214,16 @@
    "codigo": "21",
    "nombre": "Ministerio de Desarrollo Social y Familia",
    "ley_inicial": 1461014877000,
-   "vigente": 1425706967000,
-   "ejecutado": 1087584384000,
-   "porcentaje": 76.28386542071236,
-   "porcentaje_sin_integros": 75.5749360229401,
+   "vigente": 1427111001000,
+   "ejecutado": 1209871416000,
+   "porcentaje": 84.77766726990565,
+   "porcentaje_sin_integros": 84.04248941985828,
    "integros_al_fisco": {
     "vigente": 544571000,
-    "ejecutado": 10518815000
+    "ejecutado": 10949475000
    },
-   "ejecutado_anterior": 1034030840000,
-   "variacion_real": 0.6498613424880784,
+   "ejecutado_anterior": 1135946791000,
+   "variacion_real": 1.6295364502919796,
    "comparable": true,
    "aviso": null
   },
@@ -231,16 +231,16 @@
    "codigo": "05",
    "nombre": "Ministerio del Interior",
    "ley_inicial": 676173170000,
-   "vigente": 1154216505000,
-   "ejecutado": 895130373000,
-   "porcentaje": 77.55307337248655,
-   "porcentaje_sin_integros": 75.75747041742835,
+   "vigente": 1193882205000,
+   "ejecutado": 1023677738000,
+   "porcentaje": 85.74361303927802,
+   "porcentaje_sin_integros": 83.12221439891125,
    "integros_al_fisco": {
-    "vigente": 89958540000,
-    "ejecutado": 88875460000
+    "vigente": 90182132000,
+    "ejecutado": 106257797000
    },
-   "ejecutado_anterior": 1181579515000,
-   "variacion_real": -27.50516760649703,
+   "ejecutado_anterior": 1226347431000,
+   "variacion_real": -20.349510257764436,
    "comparable": true,
    "aviso": null
   },
@@ -248,16 +248,16 @@
    "codigo": "13",
    "nombre": "Ministerio de Agricultura",
    "ley_inicial": 884151068000,
-   "vigente": 1002551340000,
-   "ejecutado": 758541986000,
-   "porcentaje": 75.66116125284915,
-   "porcentaje_sin_integros": 77.43268192517162,
+   "vigente": 1013725553000,
+   "ejecutado": 839138794000,
+   "porcentaje": 82.7777095602127,
+   "porcentaje_sin_integros": 84.61953722455105,
    "integros_al_fisco": {
     "vigente": 33504020000,
-    "ejecutado": 8182657000
+    "ejecutado": 9679869000
    },
-   "ejecutado_anterior": 779450289000,
-   "variacion_real": -6.87315037167261,
+   "ejecutado_anterior": 850527627000,
+   "variacion_real": -5.857854502488702,
    "comparable": true,
    "aviso": null
   },
@@ -265,16 +265,16 @@
    "codigo": "07",
    "nombre": "Ministerio de Economía, Fomento y Turismo",
    "ley_inicial": 943285761000,
-   "vigente": 955462505000,
-   "ejecutado": 448110306000,
-   "porcentaje": 46.899831616103036,
-   "porcentaje_sin_integros": 66.94539849988718,
+   "vigente": 968419499000,
+   "ejecutado": 797996008000,
+   "porcentaje": 82.40189389247314,
+   "porcentaje_sin_integros": 76.35613706640372,
    "integros_al_fisco": {
-    "vigente": 316643353000,
-    "ejecutado": 20450279000
+    "vigente": 317982794000,
+    "ejecutado": 301347666000
    },
-   "ejecutado_anterior": 453216396000,
-   "variacion_real": -5.384338753677131,
+   "ejecutado_anterior": 846202803000,
+   "variacion_real": -10.016065910019922,
    "comparable": true,
    "aviso": null
   },
@@ -282,16 +282,16 @@
    "codigo": "08",
    "nombre": "Ministerio de Hacienda",
    "ley_inicial": 780890382000,
-   "vigente": 808133385000,
-   "ejecutado": 719169154000,
-   "porcentaje": 88.99139267708883,
-   "porcentaje_sin_integros": 89.91584988243888,
+   "vigente": 881569207000,
+   "ejecutado": 779256293000,
+   "porcentaje": 88.3942277943018,
+   "porcentaje_sin_integros": 88.74728086536766,
    "integros_al_fisco": {
-    "vigente": 80752583000,
-    "ejecutado": 65138524000
+    "vigente": 77838776000,
+    "ejecutado": 65967390000
    },
-   "ejecutado_anterior": 681815229000,
-   "variacion_real": 0.9364587496506482,
+   "ejecutado_anterior": 736990701000,
+   "variacion_real": 0.8920687964468543,
    "comparable": true,
    "aviso": null
   },
@@ -299,16 +299,16 @@
    "codigo": "03",
    "nombre": "Poder Judicial",
    "ley_inicial": 760961454000,
-   "vigente": 784219134000,
-   "ejecutado": 662483314000,
-   "porcentaje": 84.47681078895991,
-   "porcentaje_sin_integros": 84.47694274729959,
+   "vigente": 830447603000,
+   "ejecutado": 733855886000,
+   "porcentaje": 88.36871626204213,
+   "porcentaje_sin_integros": 88.36884661564505,
    "integros_al_fisco": {
     "vigente": 1225000,
     "ejecutado": 0
    },
-   "ejecutado_anterior": 640910049000,
-   "variacion_real": -1.0851327122951893,
+   "ejecutado_anterior": 700467507000,
+   "variacion_real": -0.03188455813206703,
    "comparable": true,
    "aviso": null
   },
@@ -316,16 +316,16 @@
    "codigo": "30",
    "nombre": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
    "ley_inicial": 588755895000,
-   "vigente": 570236404000,
-   "ejecutado": 403112822000,
-   "porcentaje": 70.69222855158156,
-   "porcentaje_sin_integros": 70.56470478488112,
+   "vigente": 573083397000,
+   "ejecutado": 516936956000,
+   "porcentaje": 90.20274513379421,
+   "porcentaje_sin_integros": 90.33042334699448,
    "integros_al_fisco": {
     "vigente": 7424155000,
-    "ejecutado": 5966020000
+    "ejecutado": 5974568000
    },
-   "ejecutado_anterior": 367642576000,
-   "variacion_real": 4.926339285229497,
+   "ejecutado_anterior": 402742714000,
+   "variacion_real": 22.475326567539923,
    "comparable": true,
    "aviso": null
   },
@@ -333,16 +333,16 @@
    "codigo": "29",
    "nombre": "Ministerio de las Culturas, las Artes y El Patrimonio",
    "ley_inicial": 527326090000,
-   "vigente": 470454863000,
-   "ejecutado": 364212676000,
-   "porcentaje": 77.41713491438603,
-   "porcentaje_sin_integros": 76.76669585976327,
+   "vigente": 464367683000,
+   "ejecutado": 394412529000,
+   "porcentaje": 84.93539568730067,
+   "porcentaje_sin_integros": 84.28380605116665,
    "integros_al_fisco": {
     "vigente": 3201702000,
-    "ejecutado": 5517863000
+    "ejecutado": 5724288000
    },
-   "ejecutado_anterior": 349450504000,
-   "variacion_real": -0.2637361899401003,
+   "ejecutado_anterior": 359905395000,
+   "variacion_real": 4.568544468544911,
    "comparable": true,
    "aviso": null
   },
@@ -350,16 +350,33 @@
    "codigo": "23",
    "nombre": "Ministerio Público",
    "ley_inicial": 295374845000,
-   "vigente": 305089710000,
-   "ejecutado": 263632895000,
-   "porcentaje": 86.41159841149674,
-   "porcentaje_sin_integros": 86.33591053559554,
+   "vigente": 333227471000,
+   "ejecutado": 290341931000,
+   "porcentaje": 87.13025073494016,
+   "porcentaje_sin_integros": 87.0609555284973,
    "integros_al_fisco": {
     "vigente": 863000,
-    "ejecutado": 231661000
+    "ejecutado": 231662000
    },
-   "ejecutado_anterior": 246714675000,
-   "variacion_real": 2.2558882225594212,
+   "ejecutado_anterior": 270070906000,
+   "variacion_real": 2.5818853994129753,
+   "comparable": true,
+   "aviso": null
+  },
+  {
+   "codigo": "02",
+   "nombre": "Congreso Nacional",
+   "ley_inicial": 178327426000,
+   "vigente": 192008701000,
+   "ejecutado": 162505378000,
+   "porcentaje": 84.63438227208255,
+   "porcentaje_sin_integros": 84.61213332870577,
+   "integros_al_fisco": {
+    "vigente": 115441000,
+    "ejecutado": 140397000
+   },
+   "ejecutado_anterior": 152779704000,
+   "variacion_real": 1.49409871077264,
    "comparable": true,
    "aviso": null
   },
@@ -368,32 +385,15 @@
    "nombre": "Ministerio del Deporte",
    "ley_inicial": 191442132000,
    "vigente": 188220745000,
-   "ejecutado": 139736834000,
-   "porcentaje": 74.24093130648272,
-   "porcentaje_sin_integros": 73.22163992409821,
+   "ejecutado": 160247666000,
+   "porcentaje": 85.138153076591,
+   "porcentaje_sin_integros": 84.13117253926997,
    "integros_al_fisco": {
     "vigente": 457055000,
-    "ejecutado": 2253181000
+    "ejecutado": 2279872000
    },
-   "ejecutado_anterior": 146367163000,
-   "variacion_real": -8.641080668342438,
-   "comparable": true,
-   "aviso": null
-  },
-  {
-   "codigo": "02",
-   "nombre": "Congreso Nacional",
-   "ley_inicial": 178327426000,
-   "vigente": 186993094000,
-   "ejecutado": 147913022000,
-   "porcentaje": 79.10079395766348,
-   "porcentaje_sin_integros": 79.08000374983305,
-   "integros_al_fisco": {
-    "vigente": 115441000,
-    "ejecutado": 130167000
-   },
-   "ejecutado_anterior": 140142142000,
-   "variacion_real": 0.9999987887212569,
+   "ejecutado_anterior": 168366066000,
+   "variacion_real": -9.181177729558154,
    "comparable": true,
    "aviso": null
   },
@@ -401,16 +401,16 @@
    "codigo": "24",
    "nombre": "Ministerio de Energía",
    "ley_inicial": 155706305000,
-   "vigente": 151926580000,
-   "ejecutado": 99319554000,
-   "porcentaje": 65.3733889093008,
-   "porcentaje_sin_integros": 65.42210542425055,
+   "vigente": 152568743000,
+   "ejecutado": 119644252000,
+   "porcentaje": 78.41989758020095,
+   "porcentaje_sin_integros": 78.54194724624301,
    "integros_al_fisco": {
     "vigente": 1212395000,
-    "ejecutado": 719161000
+    "ejecutado": 766029000
    },
-   "ejecutado_anterior": 116857878000,
-   "variacion_real": -18.66818306704271,
+   "ejecutado_anterior": 126409771000,
+   "variacion_real": -9.68707427258938,
    "comparable": true,
    "aviso": null
   },
@@ -418,16 +418,16 @@
    "codigo": "04",
    "nombre": "Contraloría General de la República",
    "ley_inicial": 117176328000,
-   "vigente": 134781711000,
-   "ejecutado": 106169699000,
-   "porcentaje": 78.77159164421053,
-   "porcentaje_sin_integros": 78.7722777387221,
+   "vigente": 134223583000,
+   "ejecutado": 115827278000,
+   "porcentaje": 86.2942825777494,
+   "porcentaje_sin_integros": 86.29495034481609,
    "integros_al_fisco": {
     "vigente": 4062000,
-    "ejecutado": 2275000
+    "ejecutado": 2609000
    },
-   "ejecutado_anterior": 101861410000,
-   "variacion_real": -0.25879468375276105,
+   "ejecutado_anterior": 112615965000,
+   "variacion_real": -1.8591974663085598,
    "comparable": true,
    "aviso": null
   },
@@ -435,16 +435,16 @@
    "codigo": "06",
    "nombre": "Ministerio de Relaciones Exteriores",
    "ley_inicial": 107791025000,
-   "vigente": 107679536000,
-   "ejecutado": 90090349000,
-   "porcentaje": 83.66524629155163,
-   "porcentaje_sin_integros": 84.60522877360822,
+   "vigente": 112022102000,
+   "ejecutado": 97256572000,
+   "porcentaje": 86.81909218236237,
+   "porcentaje_sin_integros": 87.59811644940496,
    "integros_al_fisco": {
-    "vigente": 2601703000,
-    "ejecutado": 1189008000
+    "vigente": 2638048000,
+    "ejecutado": 1438201000
    },
-   "ejecutado_anterior": 89631857000,
-   "variacion_real": -3.81671966577537,
+   "ejecutado_anterior": 96867194000,
+   "variacion_real": -4.196592585221404,
    "comparable": true,
    "aviso": null
   },
@@ -452,16 +452,16 @@
    "codigo": "25",
    "nombre": "Ministerio del Medio Ambiente",
    "ley_inicial": 96584069000,
-   "vigente": 96381006000,
-   "ejecutado": 72370643000,
-   "porcentaje": 75.08807596384706,
-   "porcentaje_sin_integros": 75.04530618238974,
+   "vigente": 96484148000,
+   "ejecutado": 80366864000,
+   "porcentaje": 83.29540724140509,
+   "porcentaje_sin_integros": 82.98419195351173,
    "integros_al_fisco": {
     "vigente": 120000,
-    "ejecutado": 41312000
+    "ejecutado": 300373000
    },
-   "ejecutado_anterior": 64781126000,
-   "variacion_real": 6.904909043648311,
+   "ejecutado_anterior": 72280490000,
+   "variacion_real": 6.09493506656873,
    "comparable": true,
    "aviso": null
   },
@@ -469,16 +469,16 @@
    "codigo": "27",
    "nombre": "Ministerio de la Mujer y la Equidad de Género",
    "ley_inicial": 91388490000,
-   "vigente": 90462129000,
-   "ejecutado": 80740643000,
-   "porcentaje": 89.25352950735882,
-   "porcentaje_sin_integros": 89.16590259906498,
+   "vigente": 90671225000,
+   "ejecutado": 84321212000,
+   "porcentaje": 92.99666128917967,
+   "porcentaje_sin_integros": 92.90923728211177,
    "integros_al_fisco": {
     "vigente": 20000,
     "ejecutado": 79287000
    },
-   "ejecutado_anterior": 81312907000,
-   "variacion_real": -4.9796938071078545,
+   "ejecutado_anterior": 84737989000,
+   "variacion_real": -5.049467534891361,
    "comparable": true,
    "aviso": null
   },
@@ -486,50 +486,33 @@
    "codigo": "14",
    "nombre": "Ministerio de Bienes Nacionales",
    "ley_inicial": 61603209000,
-   "vigente": 61747997000,
-   "ejecutado": 87289458000,
-   "porcentaje": 141.36403161385138,
-   "porcentaje_sin_integros": 77.0846670081705,
+   "vigente": 63268924000,
+   "ejecutado": 93170492000,
+   "porcentaje": 147.26106611201416,
+   "porcentaje_sin_integros": 82.53648456630222,
    "integros_al_fisco": {
     "vigente": 24830890000,
-    "ejecutado": 58832029000
+    "ejecutado": 61445090000
    },
-   "ejecutado_anterior": 60006359000,
-   "variacion_real": 39.20288317806755,
+   "ejecutado_anterior": 75637881000,
+   "variacion_real": 17.53785278751272,
    "comparable": true,
-   "aviso": "Supera lo presupuestado porque traspasó al Tesoro más ingresos de los previstos (íntegros al Fisco); sin ese traspaso lleva el 77 % de su presupuesto."
+   "aviso": "Supera lo presupuestado porque traspasó al Tesoro más ingresos de los previstos (íntegros al Fisco); sin ese traspaso lleva el 83 % de su presupuesto."
   },
   {
    "codigo": "17",
    "nombre": "Ministerio de Minería",
    "ley_inicial": 54782160000,
    "vigente": 54834072000,
-   "ejecutado": 42814059000,
-   "porcentaje": 78.07929894391211,
-   "porcentaje_sin_integros": 77.64953150178304,
+   "ejecutado": 47692885000,
+   "porcentaje": 86.97673410065188,
+   "porcentaje_sin_integros": 86.46876268266405,
    "integros_al_fisco": {
     "vigente": 278795000,
-    "ejecutado": 452142000
+    "ejecutado": 519612000
    },
-   "ejecutado_anterior": 44485915000,
-   "variacion_real": -7.902554353305291,
-   "comparable": true,
-   "aviso": null
-  },
-  {
-   "codigo": "20",
-   "nombre": "Ministerio Secretaría General de Gobierno",
-   "ley_inicial": 40881574000,
-   "vigente": 39468174000,
-   "ejecutado": 30198700000,
-   "porcentaje": 76.51405408317092,
-   "porcentaje_sin_integros": 76.61428812148202,
-   "integros_al_fisco": {
-    "vigente": 1308784000,
-    "ejecutado": 963155000
-   },
-   "ejecutado_anterior": 31865401000,
-   "variacion_real": -9.311426798107059,
+   "ejecutado_anterior": 48015701000,
+   "variacion_real": -5.221673107646363,
    "comparable": true,
    "aviso": null
   },
@@ -537,16 +520,33 @@
    "codigo": "28",
    "nombre": "Servicio Electoral",
    "ley_inicial": 39106287000,
-   "vigente": 38943076000,
-   "ejecutado": 32592129000,
-   "porcentaje": 83.69171711037926,
-   "porcentaje_sin_integros": 83.64618500595535,
+   "vigente": 40225896000,
+   "ejecutado": 35024505000,
+   "porcentaje": 87.0695459462233,
+   "porcentaje_sin_integros": 87.03464910704169,
    "integros_al_fisco": {
     "vigente": 109018000,
     "ejecutado": 108921000
    },
-   "ejecutado_anterior": 48694117000,
-   "variacion_real": -35.94988036976302,
+   "ejecutado_anterior": 56642750000,
+   "variacion_real": -40.99804617806642,
+   "comparable": false,
+   "aviso": "Variación mayor a ±40 %: puede deberse a cambios de estructura (un servicio nuevo, traspasado o fusionado). Requiere revisión editorial antes de mostrarse."
+  },
+  {
+   "codigo": "20",
+   "nombre": "Ministerio Secretaría General de Gobierno",
+   "ley_inicial": 40881574000,
+   "vigente": 39549942000,
+   "ejecutado": 32763964000,
+   "porcentaje": 82.8420026507245,
+   "porcentaje_sin_integros": 83.15859315766536,
+   "integros_al_fisco": {
+    "vigente": 1308784000,
+    "ejecutado": 963155000
+   },
+   "ejecutado_anterior": 34698263000,
+   "variacion_real": -9.899453965517191,
    "comparable": true,
    "aviso": null
   },
@@ -554,16 +554,16 @@
    "codigo": "01",
    "nombre": "Presidencia de la República",
    "ley_inicial": 23550007000,
-   "vigente": 23029059000,
-   "ejecutado": 19730907000,
-   "porcentaje": 85.67830322550304,
-   "porcentaje_sin_integros": 85.67646019598986,
+   "vigente": 24055361000,
+   "ejecutado": 21491213000,
+   "porcentaje": 89.34063803906331,
+   "porcentaje_sin_integros": 89.33887516336802,
    "integros_al_fisco": {
     "vigente": 10000,
     "ejecutado": 433000
    },
-   "ejecutado_anterior": 19653231000,
-   "variacion_real": -3.9280069638251924,
+   "ejecutado_anterior": 20973927000,
+   "variacion_real": -2.226785505700546,
    "comparable": true,
    "aviso": null
   },
@@ -571,16 +571,16 @@
    "codigo": "22",
    "nombre": "Ministerio Secretaría General de la Presidencia de la República",
    "ley_inicial": 12399788000,
-   "vigente": 11925398000,
-   "ejecutado": 9096920000,
-   "porcentaje": 76.28189851609145,
-   "porcentaje_sin_integros": 76.05594674180695,
+   "vigente": 12138328000,
+   "ejecutado": 9954470000,
+   "porcentaje": 82.00857646951046,
+   "porcentaje_sin_integros": 82.28620489481436,
    "integros_al_fisco": {
-    "vigente": 115309000,
-    "ejecutado": 114645000
+    "vigente": 202145000,
+    "ejecutado": 132638000
    },
-   "ejecutado_anterior": 11010629000,
-   "variacion_real": -20.938335104463025,
+   "ejecutado_anterior": 11787558000,
+   "variacion_real": -19.418932434216842,
    "comparable": true,
    "aviso": null
   }

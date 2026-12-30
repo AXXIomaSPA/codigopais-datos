@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 10,
- "mes_nombre": "octubre",
- "publicado_fuente": "2026-11-30",
- "generado": "2026-12-29T20:38:20Z",
+ "mes": 11,
+ "mes_nombre": "noviembre",
+ "publicado_fuente": "2026-12-30",
+ "generado": "2026-12-30T23:34:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/755c3eb8-f822-452a-ac95-06e8bcb8597b/download/ejecucion-presupuestaria_nivel-nacional_a-noviembre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/b1019dca-71d3-4b73-82c2-524727e0515f/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-noviembre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/c4d66512-9ee5-4b05-a82c-b30f1084327a/download/ejecucion-presupuestaria_nivel-partida_a-noviembre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/4827f8c2-ad52-4015-b4dd-a2f3bde9d919/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-noviembre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/14ba8780-6735-4afc-8d79-630d5ce2955b/download/ejecucion-presupuestaria_nivel-programa_a-noviembre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/01d513ec-0745-42cd-9849-48a0706b0b8a/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-noviembre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,64 +29,64 @@
    "nombre_capitulo": "CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN",
    "programa": "01",
    "nombre_programa": "CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN",
-   "vigente": 718328245000,
-   "ejecutado": 262009142000
+   "vigente": 725801933000,
+   "ejecutado": 598554025000
   },
   {
    "capitulo": "16",
    "nombre_capitulo": "SERVICIO DE COOPERACIÓN TÉCNICA",
    "programa": "01",
    "nombre_programa": "SERVICIO DE COOPERACIÓN TÉCNICA",
-   "vigente": 83980735000,
-   "ejecutado": 57119105000
+   "vigente": 85717599000,
+   "ejecutado": 68016631000
   },
   {
    "capitulo": "07",
    "nombre_capitulo": "INSTITUTO NACIONAL DE ESTADÍSTICAS",
    "programa": "01",
    "nombre_programa": "INSTITUTO NACIONAL DE ESTADÍSTICAS",
-   "vigente": 62794320000,
-   "ejecutado": 47151279000
-  },
-  {
-   "capitulo": "06",
-   "nombre_capitulo": "CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN",
-   "programa": "06",
-   "nombre_programa": "INVERSIÓN Y FINANCIAMIENTO",
-   "vigente": 55118864000,
-   "ejecutado": 30381985000
+   "vigente": 66138377000,
+   "ejecutado": 51816455000
   },
   {
    "capitulo": "04",
    "nombre_capitulo": "SERVICIO NACIONAL DE PESCA Y ACUICULTURA",
    "programa": "01",
    "nombre_programa": "SERVICIO NACIONAL DE PESCA Y ACUICULTURA",
-   "vigente": 50459460000,
-   "ejecutado": 38206605000
+   "vigente": 54728228000,
+   "ejecutado": 42263618000
+  },
+  {
+   "capitulo": "06",
+   "nombre_capitulo": "CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN",
+   "programa": "06",
+   "nombre_programa": "INVERSIÓN Y FINANCIAMIENTO",
+   "vigente": 52590991000,
+   "ejecutado": 35899816000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO",
-   "vigente": 41188751000,
-   "ejecutado": 34834446000
+   "vigente": 41631326000,
+   "ejecutado": 36000717000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO",
    "programa": "07",
    "nombre_programa": "FONDO DE INNOVACIÓN PARA LA COMPETITIVIDAD - EMPRENDIMIENTO",
-   "vigente": 39953994000,
-   "ejecutado": 28935489000
+   "vigente": 39959405000,
+   "ejecutado": 37965981000
   },
   {
    "capitulo": "03",
    "nombre_capitulo": "SUBSECRETARÍA DE PESCA Y ACUICULTURA",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE PESCA Y ACUICULTURA",
-   "vigente": 38617282000,
-   "ejecutado": 33860746000
+   "vigente": 39031345000,
+   "ejecutado": 35323366000
   },
   {
    "capitulo": "06",
@@ -94,7 +94,7 @@
    "programa": "07",
    "nombre_programa": "DESARROLLO PRODUCTIVO SOSTENIBLE",
    "vigente": 37745478000,
-   "ejecutado": 20339557000
+   "ejecutado": 23473095000
   },
   {
    "capitulo": "19",
@@ -102,7 +102,7 @@
    "programa": "01",
    "nombre_programa": "COMITÉ INNOVA CHILE",
    "vigente": 36586501000,
-   "ejecutado": 24335883000
+   "ejecutado": 26647376000
   },
   {
    "capitulo": "01",
@@ -110,103 +110,103 @@
    "programa": "13",
    "nombre_programa": "DESARROLLO PRODUCTIVO SOSTENIBLE",
    "vigente": 32282549000,
-   "ejecutado": 16598158000
+   "ejecutado": 28072023000
   },
   {
    "capitulo": "09",
    "nombre_capitulo": "SERVICIO NACIONAL DE TURISMO",
    "programa": "01",
    "nombre_programa": "SERVICIO NACIONAL DE TURISMO",
-   "vigente": 24543968000,
-   "ejecutado": 17459391000
+   "vigente": 25089909000,
+   "ejecutado": 19470689000
   },
   {
    "capitulo": "02",
    "nombre_capitulo": "SERVICIO NACIONAL DEL CONSUMIDOR",
    "programa": "01",
    "nombre_programa": "SERVICIO NACIONAL DEL CONSUMIDOR",
-   "vigente": 19739195000,
-   "ejecutado": 16585007000
+   "vigente": 20785335000,
+   "ejecutado": 18025115000
   },
   {
    "capitulo": "26",
    "nombre_capitulo": "INSTITUTO NACIONAL DESARROLLO SUSTENTABLE PESCA ARTESANAL Y ACUICULTURA",
    "programa": "01",
    "nombre_programa": "INSTITUTO NACIONAL DESARROLLO SUSTENTABLE PESCA ARTESANAL Y ACUICULTURA",
-   "vigente": 16776210000,
-   "ejecutado": 9067518000
+   "vigente": 16893986000,
+   "ejecutado": 11060630000
   },
   {
    "capitulo": "25",
    "nombre_capitulo": "SUPERINTENDENCIA DE INSOLVENCIA Y REEMPRENDIMIENTO",
    "programa": "01",
    "nombre_programa": "SUPERINTENDENCIA DE INSOLVENCIA Y REEMPRENDIMIENTO",
-   "vigente": 9605581000,
-   "ejecutado": 8254161000
+   "vigente": 9964666000,
+   "ejecutado": 9039909000
   },
   {
    "capitulo": "08",
    "nombre_capitulo": "FISCALÍA NACIONAL ECONÓMICA",
    "programa": "01",
    "nombre_programa": "FISCALÍA NACIONAL ECONÓMICA",
-   "vigente": 9192669000,
-   "ejecutado": 7343579000
+   "vigente": 9456548000,
+   "ejecutado": 8038114000
   },
   {
    "capitulo": "23",
    "nombre_capitulo": "INSTITUTO NACIONAL DE PROPIEDAD INDUSTRIAL",
    "programa": "01",
    "nombre_programa": "INSTITUTO NACIONAL DE PROPIEDAD INDUSTRIAL",
-   "vigente": 8835625000,
-   "ejecutado": 7649278000
+   "vigente": 9071625000,
+   "ejecutado": 8374029000
   },
   {
    "capitulo": "09",
    "nombre_capitulo": "SERVICIO NACIONAL DE TURISMO",
    "programa": "03",
    "nombre_programa": "PROGRAMA DE ATRACCIÓN TURÍSTICA",
-   "vigente": 7625835000,
-   "ejecutado": 3498498000
+   "vigente": 7574831000,
+   "ejecutado": 4490213000
   },
   {
    "capitulo": "07",
    "nombre_capitulo": "INSTITUTO NACIONAL DE ESTADÍSTICAS",
    "programa": "03",
    "nombre_programa": "ENCUESTAS EXTERNAS",
-   "vigente": 7030836000,
-   "ejecutado": 4726305000
+   "vigente": 7106737000,
+   "ejecutado": 5532102000
   },
   {
    "capitulo": "21",
    "nombre_capitulo": "AGENCIA DE PROMOCIÓN DE LA INVERSIÓN EXTRANJERA",
    "programa": "01",
    "nombre_programa": "AGENCIA DE PROMOCIÓN DE LA INVERSIÓN EXTRANJERA",
-   "vigente": 5909547000,
-   "ejecutado": 4609959000
+   "vigente": 5953774000,
+   "ejecutado": 5098491000
   },
   {
    "capitulo": "24",
    "nombre_capitulo": "SUBSECRETARÍA DE TURISMO",
    "programa": "01",
    "nombre_programa": "SUBSECRETARÍA DE TURISMO",
-   "vigente": 2751379000,
-   "ejecutado": 2096052000
+   "vigente": 2868105000,
+   "ejecutado": 2395276000
   },
   {
    "capitulo": "01",
    "nombre_capitulo": "SUBSECRETARÍA DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO",
    "programa": "14",
    "nombre_programa": "OFICINA DE AUTORIZACIONES SECTORIALES E INVERSIÓN DE LA LEY N°21.770",
-   "vigente": 2226289000,
-   "ejecutado": 1479824000
+   "vigente": 2259546000,
+   "ejecutado": 1679769000
   },
   {
    "capitulo": "07",
    "nombre_capitulo": "INSTITUTO NACIONAL DE ESTADÍSTICAS",
    "programa": "02",
    "nombre_programa": "PROGRAMA CENSOS",
-   "vigente": 1176818000,
-   "ejecutado": 909311000
+   "vigente": 1210047000,
+   "ejecutado": 977719000
   }
  ],
  "nota": "Montos brutos: incluyen transferencias entre servicios del mismo ministerio."

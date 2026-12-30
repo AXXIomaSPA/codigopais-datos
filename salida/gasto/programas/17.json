@@ -1,22 +1,22 @@
 {
  "anio": 2026,
- "mes": 10,
- "mes_nombre": "octubre",
- "publicado_fuente": "2026-11-30",
- "generado": "2026-12-29T20:38:20Z",
+ "mes": 11,
+ "mes_nombre": "noviembre",
+ "publicado_fuente": "2026-12-30",
+ "generado": "2026-12-30T23:34:51Z",
  "unidad": "pesos chilenos",
  "fuentes": {
   "organismo": "Dirección de Presupuestos (DIPRES)",
   "licencia": "CC0 1.0 (dominio público)",
-  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-octubre-de-2026-del-gobierno-central-total",
-  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-total",
+  "ejecucion": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-total",
+  "ley": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-total",
   "archivos": {
-   "ejecucion_nacional": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/05b49493-395a-480c-b0d2-7728804ee9e3/download/ejecucion-presupuestaria_nivel-nacional_a-octubre-2026.csv",
-   "ley_nacional": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/d829ae85-74b5-4b26-953a-46675f9d68f1/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
-   "ejecucion_partida": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/a83e9a22-6039-4b21-b68c-9bb052855d96/download/ejecucion-presupuestaria_nivel-partida_a-octubre-2026.csv",
-   "ley_partida": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/1100bd20-707c-4191-89a9-30723abf7b56/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
-   "ejecucion_programa": "https://datos.gob.cl/dataset/3a893b18-9807-4730-9bbd-bef6c3aa31ee/resource/ec1c2045-0da3-431d-83f0-d4ef916b9ae9/download/ejecucion-presupuestaria_nivel-programa_a-octubre-2026.csv",
-   "ley_programa": "https://datos.gob.cl/dataset/6f0bf1d4-a80c-49b2-a7d8-5acf8f2309d7/resource/17c5e6a1-aa1b-4989-9cf3-63ee3978525e/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-octubre-2026.csv"
+   "ejecucion_nacional": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/755c3eb8-f822-452a-ac95-06e8bcb8597b/download/ejecucion-presupuestaria_nivel-nacional_a-noviembre-2026.csv",
+   "ley_nacional": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/b1019dca-71d3-4b73-82c2-524727e0515f/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-noviembre-2026.csv",
+   "ejecucion_partida": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/c4d66512-9ee5-4b05-a82c-b30f1084327a/download/ejecucion-presupuestaria_nivel-partida_a-noviembre-2026.csv",
+   "ley_partida": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/4827f8c2-ad52-4015-b4dd-a2f3bde9d919/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-noviembre-2026.csv",
+   "ejecucion_programa": "https://datos.gob.cl/dataset/910ae378-cad2-435c-9c76-395b0b514d03/resource/14ba8780-6735-4afc-8d79-630d5ce2955b/download/ejecucion-presupuestaria_nivel-programa_a-noviembre-2026.csv",
+   "ley_programa": "https://datos.gob.cl/dataset/4899dce9-7c80-4910-bf5a-c06788f925ee/resource/01d513ec-0745-42cd-9849-48a0706b0b8a/download/ley-de-presupuestos-inicial-y-vigente_nivel-programa_a-noviembre-2026.csv"
   },
   "ipc": "Instituto Nacional de Estadísticas (INE), api-calculadora.ine.cl",
   "metodo": "https://github.com/AXXIomaSPA/codigopais-datos#reglas-de-cálculo"
@@ -29,8 +29,8 @@
    "nombre_capitulo": "SERVICIO NACIONAL DE GEOLOGÍA Y MINERÍA",
    "programa": "01",
    "nombre_programa": "SERVICIO NACIONAL DE GEOLOGÍA Y MINERÍA",
-   "vigente": 21683889000,
-   "ejecutado": 17111212000
+   "vigente": 21481385000,
+   "ejecutado": 18772344000
   },
   {
    "capitulo": "01",
@@ -38,7 +38,7 @@
    "programa": "01",
    "nombre_programa": "SECRETARÍA Y ADMINISTRACIÓN GENERAL",
    "vigente": 9735182000,
-   "ejecutado": 7368100000
+   "ejecutado": 8126029000
   },
   {
    "capitulo": "03",
@@ -46,7 +46,7 @@
    "programa": "04",
    "nombre_programa": "PROGRAMA DE SEGURIDAD MINERA",
    "vigente": 6753591000,
-   "ejecutado": 5446907000
+   "ejecutado": 5947432000
   },
   {
    "capitulo": "02",
@@ -54,23 +54,23 @@
    "programa": "01",
    "nombre_programa": "COMISIÓN CHILENA DEL COBRE",
    "vigente": 6329637000,
-   "ejecutado": 5105477000
+   "ejecutado": 5656437000
   },
   {
    "capitulo": "03",
    "nombre_capitulo": "SERVICIO NACIONAL DE GEOLOGÍA Y MINERÍA",
    "programa": "03",
    "nombre_programa": "PLAN NACIONAL DE GEOLOGÍA",
-   "vigente": 4396212000,
-   "ejecutado": 3740246000
+   "vigente": 4548716000,
+   "ejecutado": 4025147000
   },
   {
    "capitulo": "03",
    "nombre_capitulo": "SERVICIO NACIONAL DE GEOLOGÍA Y MINERÍA",
    "programa": "02",
    "nombre_programa": "RED NACIONAL DE VIGILANCIA VOLCÁNICA",
-   "vigente": 3597643000,
-   "ejecutado": 2881351000
+   "vigente": 3647643000,
+   "ejecutado": 3127611000
   },
   {
    "capitulo": "01",
@@ -78,7 +78,7 @@
    "programa": "02",
    "nombre_programa": "FOMENTO DE LA PEQUEÑA Y MEDIANA MINERÍA",
    "vigente": 2337918000,
-   "ejecutado": 1160766000
+   "ejecutado": 2037885000
   }
  ],
  "nota": "Montos brutos: incluyen transferencias entre servicios del mismo ministerio."
